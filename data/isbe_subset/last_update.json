@@ -1,0 +1,48 @@
+{
+ "started_at": "2026-12-02T04:40:52Z",
+ "new_committee_rows": "skip_until_full_pull",
+ "not_covered_committees": [],
+ "last_full_pull_at": "2026-12-02T04:40:34Z",
+ "files": [
+  {
+   "file": "Receipts.txt",
+   "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/Receipts.txt",
+   "server_bytes": 1065616108,
+   "last_modified": "Tue, 01 Dec 2026 14:14:49 GMT",
+   "compare_requests": 17,
+   "result": "updated",
+   "kept_from_offset": 1032000000,
+   "downloaded_bytes": 33616108,
+   "lines_dropped": 21100,
+   "lines_added": 21226,
+   "kept_lines": 182678
+  },
+  {
+   "file": "FiledDocs.txt",
+   "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/FiledDocs.txt",
+   "server_bytes": 143060999,
+   "last_modified": "Tue, 01 Dec 2026 14:13:44 GMT",
+   "compare_requests": 14,
+   "result": "updated",
+   "kept_from_offset": 137000000,
+   "downloaded_bytes": 6060999,
+   "lines_dropped": 2120,
+   "lines_added": 2146,
+   "kept_lines": 14380
+  },
+  {
+   "file": "D2Totals.txt",
+   "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/D2Totals.txt",
+   "server_bytes": 59191025,
+   "last_modified": "Tue, 01 Dec 2026 14:10:11 GMT",
+   "compare_requests": 13,
+   "result": "updated",
+   "kept_from_offset": 58000000,
+   "downloaded_bytes": 1191025,
+   "lines_dropped": 343,
+   "lines_added": 343,
+   "kept_lines": 4366
+  }
+ ],
+ "finished_at": "2026-12-02T04:46:15Z"
+}

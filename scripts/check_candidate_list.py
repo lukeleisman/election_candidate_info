@@ -64,12 +64,12 @@ OFFICE_HEADER_PREFIXES = ("Mayor", "Clerk", "Treasurer", "Alderperson", "Council
 # Everything after this line is referenda, not candidates.
 END_OF_CANDIDATES_LINE = "Referenda and Local Options"
 
-# Status words at the end of a candidate line. Seen on the 11/9/2026 list: Candidate, Challenged.
-# Both mean "on the list". OPEN QUESTION: how CBOE marks a removed / withdrawn candidate (name dropped,
-# or a new word such as "Removed" / "Withdrawn"). Until seen, any other word makes the line unreadable
-# and it is FLAGGED (never guessed). When a new word appears, add it to the right list here.
+# Status words at the end of a candidate line. Seen on the 11/9/2026 list: Candidate, Challenged (= on the list).
+# Seen on the 11/25/2026 list: Removed (8 of ours), Withdrawn (4); user 2026-12-01: both = off the ballot.
+# They matched the Electoral Board's Summary of Decisions of 11/24/2026 ("CANDIDATE OFF") exactly.
+# Any other word makes the line unreadable and it is FLAGGED (never guessed). Add new words to the right list.
 ON_LIST_STATUS_WORDS = ["Candidate", "Challenged"]
-OFF_LIST_STATUS_WORDS = []   # e.g. ["Removed", "Withdrawn"] once seen; such rows count as "not_on_list"
+OFF_LIST_STATUS_WORDS = ["Removed", "Withdrawn"]   # such rows count as "not_on_list" (greyed out on the page)
 KNOWN_STATUS_WORDS = ON_LIST_STATUS_WORDS + OFF_LIST_STATUS_WORDS
 
 # Lines that are neither candidates nor addresses and carry no information. Anything else unreadable is flagged.

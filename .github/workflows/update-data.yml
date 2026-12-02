@@ -1,0 +1,92 @@
+# Scheduled refresh of the live page (user, 2026-12-01). Model: ../chicago_council/.github/workflows/update-data.yml.
+#
+# Runs `make refresh` (Makefile): CBOE candidate documents + list check, small ISBE files, committee matching,
+# ISBE big files kept as only our committees' rows (data/isbe_subset/, scripts/isbe_subset.py: ~40 MB downloaded per
+# run instead of ~1.3 GB), finance, donor mix, endorsement matching, dashboard, then scripts/check_refresh.py.
+#   - build error or hard check failed -> nothing is published; the run fails (GitHub emails the repo owner)
+#   - otherwise -> docs/ + data/ are committed to the branch the run is on, if the page (docs/) or the ISBE
+#                  fingerprints (data/isbe_subset/state.json) changed. Pushing to main is what changes the live page.
+#   - soft warnings -> one open issue titled ISSUE_TITLE gets a new comment (or is opened)
+# The check report goes on the run's summary page every run.
+# Measured 2026-12-02 in a clean copy (only committed files): make refresh took 2 min 53 s (no ISBE changes that run).
+#
+# Not done here (local, now and then): `make isbe-full-pull` (full ISBE files -> rebuild data/isbe_subset; needed for
+# committees new to the crosswalk; the check reminds after FULL_PULL_REMINDER_DAYS), Google passes, follower counts,
+# fetch-endorsements. Pull before working locally: this workflow pushes commits.
+#
+# Schedule (user, 2026-12-02): every other day, 15:00 UTC (after ISBE posts its daily files ~14:10 UTC).
+# Cron "*/2" on the day of month = odd days (1, 3, 5, ...), so at a month end after the 31st two days in a row run
+# (31st, 1st). Plan 02 had suggested more often in the last ~2 weeks before Feb 23, 2027: change the cron then.
+# Scheduled runs only happen on the default branch (main).
+# OPEN QUESTION (from chicago_council): GitHub disables scheduled workflows in public repos after 60 days without
+# repo activity; unclear whether this workflow's own commits count. GitHub emails before disabling.
+
+name: Update data
+
+on:
+  schedule:
+    - cron: "0 15 */2 * *"
+  workflow_dispatch: {}   # "Run workflow" button on the Actions tab (can pick a branch, for testing)
+
+permissions:
+  contents: write   # commit docs/ and data/
+  issues: write     # soft warnings
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+env:
+  ISSUE_TITLE: Data update warnings
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash -el {0}   # login shell, so the micromamba environment is active
+    # No `exit` in run scripts (chicago_council, 2026-10-15: in a login shell it ran ~/.bash_logout, which returned 1).
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: environment.yml
+          cache-environment: true
+
+      - name: Refresh (download, rebuild, check)
+        run: make refresh PYTHON="python -u"
+
+      - name: Report on the summary page
+        if: always()
+        run: |
+          if [ -f data/refresh/check_report.md ]; then cat data/refresh/check_report.md >> "$GITHUB_STEP_SUMMARY"
+          else echo "No check report: the run stopped before the check step (see the log)." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Commit if the page or the ISBE fingerprints changed
+        run: |
+          if [ -z "$(git status --porcelain docs data/isbe_subset/state.json)" ]; then
+            echo "docs/ and ISBE fingerprints unchanged: no commit"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs data
+            git commit -m "Data update $(date -u +%Y-%m-%d): automated refresh"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Soft warnings to the issue
+        run: |
+          if [ ! -s data/refresh/soft_warnings.md ]; then
+            echo "no soft warnings"
+          else
+            echo "" >> data/refresh/soft_warnings.md
+            echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >> data/refresh/soft_warnings.md
+            number=$(gh issue list --state open --search "in:title \"$ISSUE_TITLE\"" --json number,title \
+                     --jq "map(select(.title == \"$ISSUE_TITLE\")) | .[0].number // empty")
+            if [ -n "$number" ]; then gh issue comment "$number" --body-file data/refresh/soft_warnings.md
+            else gh issue create --title "$ISSUE_TITLE" --body-file data/refresh/soft_warnings.md; fi
+          fi
