@@ -5,7 +5,7 @@ PYTHON ?= conda run --no-capture-output -n election-candidate-info python
 # Newest CBOE filing report on disk (file names carry a timestamp, so sort = newest last).
 FILING_REPORT = $(shell ls data/raw/cboe/documents/*/"Candidate Filing Report_"*.pdf 2>/dev/null | sort | tail -1)
 
-.PHONY: all candidates fetch-cboe candidate-list-check parse-candidates compare-lists ballot-status fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables fetch-ward-offices incumbents candidate-links social-accounts follower-counts fetch-endorsements endorsements dashboard
+.PHONY: refresh fetch-isbe-small isbe-subset-update isbe-subset-build isbe-full-pull check-refresh all candidates fetch-cboe candidate-list-check parse-candidates compare-lists ballot-status fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables fetch-ward-offices incumbents candidate-links social-accounts follower-counts fetch-endorsements endorsements dashboard
 
 all: candidates fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables incumbents candidate-links dashboard
 
@@ -100,3 +100,30 @@ fetch-endorsements:
 # Match endorsements_manual.csv rows to candidate_ids; build data/tables/endorsements_by_candidate.csv.
 endorsements:
 	$(PYTHON) scripts/match_endorsements.py
+
+## Automated refresh (user, 2026-12-01). Run by .github/workflows/update-data.yml; works from committed files + network
+## only (no data/raw/isbe full files, no Google raw files). Big ISBE files: only our committees' rows, kept up to date in
+## data/isbe_subset/ (scripts/isbe_subset.py). Not included (local, occasional): isbe-full-pull, Google passes,
+## social-accounts, follower-counts, fetch-endorsements.
+REFRESH_STEPS = candidates fetch-isbe-small committee-proposals isbe-review isbe-rule candidate-committee \
+                isbe-subset-update finance donor-mix endorsements dashboard check-refresh
+refresh: $(REFRESH_STEPS)
+
+# The small ISBE files (~16 MB together), downloaded whole. = fetch_isbe.py FILES_TO_FETCH minus the big three.
+ISBE_SMALL_FILES = CampaignDisclosureDataDictionary.txt Candidates.txt CanElections.txt CmteCandidateLinks.txt Committees.txt
+fetch-isbe-small:
+	$(PYTHON) scripts/fetch_isbe.py $(ISBE_SMALL_FILES)
+
+isbe-subset-update:
+	$(PYTHON) scripts/isbe_subset.py update
+
+# Hard / soft checks on the result (scripts/check_refresh.py); writes data/refresh/.
+check-refresh:
+	$(PYTHON) scripts/check_refresh.py
+
+## Local full pull (user, now and then): full ISBE files, then rebuild data/isbe_subset/ from them. Covers committees
+## new to the crosswalk (their older rows) and edits earlier in ISBE's files that an update can't see. Commit after.
+isbe-subset-build:
+	$(PYTHON) scripts/isbe_subset.py build
+
+isbe-full-pull: fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee isbe-subset-build finance donor-mix dashboard

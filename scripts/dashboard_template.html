@@ -489,6 +489,9 @@ function warningFlags(row) {
   else if (Number(row.committees_added) === 0) flags.push("No committee matched");
   if (Number(row.name_only_committees) > 0) flags.push(row.name_only_committees + " committee matched by name only");
   if (row.committees_cash_not_current) flags.push("Cash not current: " + row.committees_cash_not_current);
+  // New committee since the last full ISBE pull: only its recent filings are loaded (scripts/isbe_subset.py).
+  if (row.committees_partial_history)
+    flags.push("May be incomplete: new committee " + row.committees_partial_history + ", older filings not loaded yet");
   if (FLAG_NEGATIVE_CASH && (toNumber(row.cash_on_hand) ?? 0) < 0) flags.push("Committee reported negative funds available");
   return flags.map((text) => element("span", { className: "flag warn", text }));
 }

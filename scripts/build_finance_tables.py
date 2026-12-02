@@ -31,6 +31,7 @@ Usage:
   python scripts/build_finance_tables.py
 """
 
+import json
 import re
 from pathlib import Path
 
@@ -43,6 +44,15 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CROSSWALK_PATH = REPO_ROOT / "data" / "crosswalk" / "candidate_committee.csv"
 ISBE_DIR = REPO_ROOT / "data" / "raw" / "isbe"
+# Where the three big files are read from (user, 2026-12-01: the automated refresh keeps only our committees' rows):
+#   "subset"  data/isbe_subset/ (scripts/isbe_subset.py; committed; works without the full files)
+#   "raw"     the full files in data/raw/isbe/ (local only). Same results: only crosswalk committees' rows are used.
+BIG_FILES_SOURCE = "subset"
+ISBE_SUBSET_DIR = REPO_ROOT / "data" / "isbe_subset"
+ISBE_SUBSET_FILES = ["Receipts.txt", "FiledDocs.txt", "D2Totals.txt"]   # = scripts/isbe_subset.py SUBSET_FILES
+# Committees whose older ISBE rows are not in the subset yet (new since the last local full pull; isbe_subset.py
+# NEW_COMMITTEE_ROWS = "add_recent_rows"). Listed per candidate in committees_partial_history -> page flag.
+ISBE_SUBSET_STATE_PATH = ISBE_SUBSET_DIR / "state.json"
 TABLES_DIR = REPO_ROOT / "data" / "tables"
 REPORTS_OUTPUT_PATH = TABLES_DIR / "finance_reports.csv"
 BY_COMMITTEE_OUTPUT_PATH = TABLES_DIR / "finance_by_committee.csv"
@@ -164,7 +174,8 @@ BY_COMMITTEE_KEY = ["candidate_id", "committee_id"]
 
 def read_isbe(file_name, **options):
     """Read one ISBE tab-delimited file as strings (same settings as the other scripts)."""
-    return pd.read_csv(ISBE_DIR / file_name, sep="\t", dtype=str, keep_default_na=False,
+    directory = ISBE_SUBSET_DIR if BIG_FILES_SOURCE == "subset" and file_name in ISBE_SUBSET_FILES else ISBE_DIR
+    return pd.read_csv(directory / file_name, sep="\t", dtype=str, keep_default_na=False,
                        encoding=ISBE_FILE_ENCODING, on_bad_lines="skip", quoting=3, **options)
 
 
@@ -379,6 +390,10 @@ def main():
     summary["committees_cash_not_current"] = summed[summed["cash_on_hand_is_current"].eq(False)
                                                     & summed["cash_on_hand_report_end"].notna()].groupby(
         "candidate_id")["committee_id"].agg("; ".join)
+    partial_ids = (set(json.loads(ISBE_SUBSET_STATE_PATH.read_text()).get("partial_committee_ids", []))
+                   if BIG_FILES_SOURCE == "subset" else set())
+    summary["committees_partial_history"] = summed[summed["committee_id"].isin(partial_ids)].groupby(
+        "candidate_id")["committee_id"].agg("; ".join)
     slates = by_committee[by_committee["counts_toward"] == "slate_column"]
     summary = summary.join(slates.groupby("candidate_id")["committee_name"].agg("; ".join).rename(
         "slate_committees_not_added"), how="outer")
@@ -396,7 +411,7 @@ def main():
                 "a1_in_kind_since_last_report", "a1_own_committee_transfers_in"]
     summary = summary[["candidate_id", "office_code", "district_number", "ballot_name_raw", "cash_on_hand",
                        *window_order, *a1_order, *[f"{window}_raised_plus_a1_gifts" for window in WINDOWS_PLUS_A1_GIFTS], "committees_summed", "committees_with_no_d2_report",
-                       "committees_cash_not_current", "slate_committees_not_added"]]
+                       "committees_cash_not_current", "committees_partial_history", "slate_committees_not_added"]]
     summary.to_csv(SUMMARY_OUTPUT_PATH, index=False)
 
     print(f"candidates in summary: {len(summary)}; with a cash-on-hand figure: "

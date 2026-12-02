@@ -179,10 +179,13 @@ FEEDBACK_FORM_ITEM_PREFILL_URL = FEEDBACK_FORM_PREFILL_URL + "&entry.1172266679=
 GITHUB_ISSUES_URL = "https://github.com/lukeleisman/election_candidate_info/issues"
 CONTACT_EMAIL = "hello@lukeleisman.com"
 
-# Download date (changed 2026-11-12 from a hand-typed label): the newest retrieved_at of
-# this file in data/raw/isbe/manifest.json (scripts/fetch_isbe.py). Receipts.txt is the
-# file the money figures come from; the other ISBE files may have other dates.
-ISBE_MANIFEST_PATH = Path(__file__).resolve().parent.parent / "data" / "raw" / "isbe" / "manifest.json"
+# Download date (changed 2026-11-12 from a hand-typed label): when this ISBE file was last downloaded.
+# Receipts.txt is the file the money figures come from; the other ISBE files may have other dates.
+# Since 2026-12-01 the money is read from data/isbe_subset/ (scripts/isbe_subset.py), so the date comes from its
+# state.json, which works without the gitignored full files (automated refresh):
+#   last step "update" -> its updated_at; last step "build_from_full_copy" -> full_copy_retrieved_at
+#   (the retrieved_at of the local full copy in data/raw/isbe/manifest.json, as before).
+ISBE_SUBSET_STATE_PATH = Path(__file__).resolve().parent.parent / "data" / "isbe_subset" / "state.json"
 ISBE_DOWNLOAD_DATE_FILE = "Receipts.txt"
 
 
@@ -214,11 +217,11 @@ def candidate_list_checked_label():
 
 
 def isbe_download_label():
-    """'Nov 12, 2026': newest manifest download of ISBE_DOWNLOAD_DATE_FILE (UTC date)."""
+    """'Nov 12, 2026': when ISBE_DOWNLOAD_DATE_FILE was last downloaded (UTC date), from the subset state."""
     from datetime import datetime
-    downloads = [row["retrieved_at"] for row in json.loads(ISBE_MANIFEST_PATH.read_text())
-                 if row["file"] == ISBE_DOWNLOAD_DATE_FILE]
-    newest = datetime.strptime(max(downloads)[:10], "%Y-%m-%d")
+    file_state = json.loads(ISBE_SUBSET_STATE_PATH.read_text())["files"][ISBE_DOWNLOAD_DATE_FILE]
+    downloaded_at = file_state["updated_at"] if file_state["method"] == "update" else file_state["full_copy_retrieved_at"]
+    newest = datetime.strptime(downloaded_at[:10], "%Y-%m-%d")
     return f"{newest:%b} {newest.day}, {newest.year}"
 
 # Links to each committee's own pages, so visitors can explore beyond the dashboard (user,

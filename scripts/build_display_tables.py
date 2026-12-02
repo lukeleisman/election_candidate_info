@@ -109,6 +109,8 @@ def main():
     output["a1_gifts_since_last_report"] = output["candidate_id"].map(summary["a1_gifts_since_last_report"]).fillna("")
     output["committees_cash_not_current"] = output["candidate_id"].map(
         summary["committees_cash_not_current"]).fillna("")
+    output["committees_partial_history"] = output["candidate_id"].map(
+        summary["committees_partial_history"]).fillna("")
     output["slate_committees_not_added"] = output["candidate_id"].map(
         summary["slate_committees_not_added"]).fillna("")
 
