@@ -118,6 +118,10 @@ TOP_DONORS_OUTPUT_PATH = TABLES_DIR / "top_donors.csv"
 # (TOP_DONOR_NAME_SPELLING); a donor's receipts can spell these differently.
 TOP_DONOR_PUBLIC_FIELDS = ["donor_name", "donor_type", "city", "state", "employer", "occupation"]
 TOP_DONOR_NAME_SPELLING = "from_largest_receipt"
+# When a donor's largest receipts tie on amount (user, 2026-12-02): the most recent receipt (latest RcvDate), then the
+# highest ISBE receipt ID (entered last). Before this, pandas' default unstable sort picked one, and the choice differed
+# between pandas versions (GitHub runner vs local Mac).
+TOP_DONOR_TIE_BREAK_COLUMNS = ["amount", "received", "ID_number"]   # all sorted descending
 # Ties at the cutoff: donors with equal totals are ordered by name, then the first
 # TOP_DONOR_COUNT are kept (same dollar total as the share figure either way).
 
@@ -269,8 +273,10 @@ def top_donors(window_receipts, window_name):
     for candidate_id, receipts in donors.groupby("candidate_id"):
         grouped = receipts.groupby(key_columns)
         totals = grouped["amount"].agg(["sum", "count"]).reset_index()
-        # TOP_DONOR_NAME_SPELLING: fields from each donor's largest receipt.
-        largest = receipts.sort_values("amount", ascending=False).drop_duplicates(key_columns)
+        # TOP_DONOR_NAME_SPELLING: fields from each donor's largest receipt; ties: TOP_DONOR_TIE_BREAK_COLUMNS.
+        ordered = receipts.assign(ID_number=pd.to_numeric(receipts["ID"], errors="coerce"))
+        largest = ordered.sort_values(TOP_DONOR_TIE_BREAK_COLUMNS, ascending=False, kind="stable",
+                                      na_position="last").drop_duplicates(key_columns)
         totals = totals.merge(largest, on=key_columns, how="left")
         totals["donor_name"] = (totals["FirstName"].str.strip() + " " + totals["LastOnlyName"].str.strip()).str.strip()
         totals = totals.sort_values(["sum", "donor_name"], ascending=[False, True]).head(TOP_DONOR_COUNT)
