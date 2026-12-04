@@ -182677,3 +182677,15 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6726889	41192	1030680	1030680-1	Wilson	Willie	2026-11-30 00:00:00	100000	0	100000	Founder/CEO	Omar Supplies LLC	363 E. Wacker Drive	Suite 4906	Chicago	IL	60601     	3A		Wilson	Willie	363 E. Wacker Drive	Suite 4906	Chicago	IL	60601     	False		False
 6726923	41043	1030694		Tully	Matthew	2026-11-22 00:00:00	1500	0	0	Attorney	Tully & Associates	222 N LaSalle St, Suite 1925		Chicago	IL	60601     	1A							  	          	False		False
 6726924	41043	1030694		Beach Coast Properties, LLC		2026-11-22 00:00:00	7300	0	0			1 N Wacker Dr, Suite 3605		Chicago	IL	60606     	1A							  	          	False		False
+6726934	38623	1030706		Mavrek Inc		2026-11-25 00:00:00	1000	0	0			2211 N Elston Ave, Ste 306		Chicago	IL	60614     	1A							  	          	False		False
+6726935	38623	1030706		Sedler	Eric	2026-11-25 00:00:00	1000	0	0	management	Avoq	123 South Peoria Street		Chicago	IL	60607     	1A							  	          	False		False
+6726936	38623	1030706		Ferengul	Corey	2026-11-25 00:00:00	1000	0	0	Venture Capital	Aperiam Ventures	65 E Monroe Street Unit 4803		Chicago	IL	60603     	1A							  	          	False		False
+6726937	38623	1030706		Jackson	NIcholas	2026-11-25 00:00:00	1500	0	0	Consultant	DNA Strategy Group	1823 w superior		Chicago	IL	60622     	1A							  	          	False		False
+6726938	38623	1030706		Tully	Matthew	2026-11-25 00:00:00	2500	0	0	Attorney	Tully & Associates	222 North LaSalle St Suite 1925		Chicago	IL	60601     	1A							  	          	False		False
+6726939	38623	1030706		Filipowski	Travis	2026-11-25 00:00:00	2750	0	0	Sales	HM Watches Inc.	4509 N. Plainfield Ave.		Norridge	IL	60706     	1A							  	          	False		False
+6726940	40800	1030709		Gardner	Charles	2026-11-25 00:00:00	1000	0	0	Not Employed	Not Employed	440 McClurg Court #820		Chicago	IL	60611     	1A							  	          	False		False
+6726944	40876	1030713		Workbox		2026-12-01 00:00:00	7850	0	0			20 N Wacker Drive	Suite 1000	Chicago	IL	60606     	5A	Headquarters rent	Workbox		20 N Wacker Drive	Suite 1000	Chicago	IL	60606     	False		False
+6726957	38605	1030717		Chody Real Estate Corp		2026-11-30 00:00:00	7300	0	0			2970 Maria Ave, Ste 202		Northbrook	IL	60062     	1A							  	          	False		False
+6726977	38809	1030727		Georges and Synowiecki Ltd		2026-12-01 00:00:00	1000	0	0			20 S. Clark	STE 400	Chicago	IL	60603     	1A							  	          	False		False
+6726978	38809	1030727		Joseph	Justin	2026-12-01 00:00:00	2500	0	0	Manager	Swap O Rama	1132 S. Wabash Ave		Chicago	IL	60605     	1A							  	          	False		False
+6727004	41290	1030753		Johnson	Charles	2026-11-25 00:00:00	1000	0	0			4535 S. Lake Park		Chicago	IL	60653     	1A							  	          	False		False

@@ -13991,7 +13991,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1025621	41311	  	Quarterly	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:21:19	D													False		False
 1025641	26028	  	Quarterly	False		17	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:41:22.417000000	I	IDIS3	Napolitano	Anthony										False		False
 1025658	41236	  	Quarterly	False		5	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:56:20.073000000	I	IDIS3	Pendleton	Nathaniel	Pendleton	Nathaniel	8130 S Kingston Ave		Chicago	IL	60617	Pendleton	Nathaniel	False		False
-1025663	41149	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:58:03.297000000	I	IDIS3	Caputo	Joseph										False		False
+1025663	41149	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:58:03	I	IDIS3	Caputo	Joseph										False		False
 1025751	41269	  	A-1	False		2	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 16:37:13.057000000	I	IDIS3	Cornell	Nate										True		False
 1025778	41265	  	Quarterly	False		17	  	    	2026-07-08 00:00:00	2026-09-30 00:00:00	S	2026-10-14 17:09:07.967000000	I	IDIS3	Nee	Lisa	Goncharko	Oleksandra	216 S Jefferson St	Suite 602	Chicago	IL	60661	Nee	Lisa	False		False
 1025792	41291	  	Quarterly	False		4	  	    	2026-07-21 00:00:00	2026-09-30 00:00:00	S	2026-10-14 17:25:34	I	IDIS3	Gordils	Ramona										False		False
@@ -14091,7 +14091,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1027321	34975	  	Quarterly	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:44:29	I	IDIS3	Conyears-Ervin	Melissa										False		False
 1027322	25937	  	Quarterly	False		14	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:44:32	I	IDIS3	Taliaferro	Christopher										False		False
 1027330	41280	  	Quarterly	True		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:52:20	I	IDIS3	Phillips	Cher										False		False
-1027341	38925	  	Quarterly	False		10	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:00:37.010000000	I	IDIS3	Yancy	Desmon	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1027341	38925	  	Quarterly	False		10	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:00:37	I	IDIS3	Yancy	Desmon	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
 1027346	19898	  	Quarterly	True		16	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-10-15 23:04:38	I	IDIS3	Waguespack	Scott	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False	added missing employer/occupation info, and purpose	False
 1027352	19898	  	Quarterly	False		16	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:06:54	I	IDIS3	Waguespack	Scott	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
 1027354	35096	  	Quarterly	True		14	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:07:21	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Previous filing was premature and missing much data.	False
@@ -14380,3 +14380,9 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1030670	41208	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-11-30 12:56:03.097000000	I	IDIS3	Willman	Nubia	Brown	Jamie	500 S. Clinton		Chicago	IL	60607			False		False
 1030680	41192	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-11-30 14:28:20.180000000	I	IDIS3	Boykin	Richard										False		False
 1030694	41043	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-11-30 20:50:33.157000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
+1030706	38623	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 09:19:09.417000000	I	IDIS3	Conway	Bill	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1030709	40800	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 09:24:41.497000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1030713	40876	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 09:43:53.800000000	I	IDIS3	Holberg	Joe										False		False
+1030717	38605	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 11:26:09.867000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1030727	38809	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 14:27:10.333000000	I	IDIS3	Ramirez	Julia	Ramirez	Julia	3949 S Rockwell		Chicago	IL	60632			False		False
+1030753	41290	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-01 22:59:52.167000000	I	IDIS3	Lane	Cynthia	Lane	Cynthia	Redaction Requested							False		True
