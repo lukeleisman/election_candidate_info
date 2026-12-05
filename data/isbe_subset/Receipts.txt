@@ -182689,3 +182689,173 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6726977	38809	1030727		Georges and Synowiecki Ltd		2026-12-01 00:00:00	1000	0	0			20 S. Clark	STE 400	Chicago	IL	60603     	1A							  	          	False		False
 6726978	38809	1030727		Joseph	Justin	2026-12-01 00:00:00	2500	0	0	Manager	Swap O Rama	1132 S. Wabash Ave		Chicago	IL	60605     	1A							  	          	False		False
 6727004	41290	1030753		Johnson	Charles	2026-11-25 00:00:00	1000	0	0			4535 S. Lake Park		Chicago	IL	60653     	1A							  	          	False		False
+6727018	40942	1030762		Rich	Jerome	2026-11-30 00:00:00	5000	0	0	Owner	Rich Harvest Farms	7 S771 Dugan Rd		Sugar Grove	IL	60554     	1A							  	          	False		False
+6727019	40942	1030762		DiOrio	Patrick	2026-12-01 00:00:00	5000	0	0	President	Integrated Medical Systems,Inc	25437 N 113th Way		Scottsdale	AZ	85255     	1A							  	          	False		False
+6727023	38605	1030768		Wellman	David	2026-12-02 00:00:00	1000	0	0	Educator	DePaul University	1420 W Summerdale Ave		Chicago	IL	60640     	1A							  	          	False		False
+6727049	23127	1030783		PETERSON	TERRY	2026-12-02 00:00:00	1000	0	0	CONSULTING	CITY CHICAGO	10 E DELWARE		CHICAGO	IL	60611     	1A							  	          	False		False
+6727050	23127	1030783		Rogers	Larry	2026-12-02 00:00:00	1500	0	0	Attorney	Power Rogers llp	401 wabash ave		chicago	IL	60611     	1A							  	          	False		False
+6727054	16892	1030787		Sklyarova	Natalia	2026-12-02 00:00:00	2500	0	0	consultant	self employed	1210 S Indiana Ave		Chicago	IL	60605     	1A							  	          	False		False
+6727055	16892	1030787		Doig	David	2026-12-02 00:00:00	1000	0	0	Developer	CNI	1211 S Prairie Ave , 3803		Chicago	IL	60628     	1A							  	          	False		False
+6727056	34198	1030788		C&G Construction Supply Co.		2026-11-23 00:00:00	1000	2000	0			1593 Valencia Ct		Calumet City	IL	60409-5410	1A							  	          	False		False
+6727057	34198	1030788		Criswell	Bethany	2026-11-23 00:00:00	1000	1000	0	Business Owner	Cage Memorial Chapel	PO Box 5371		Pittsburgh	PA	15206-0371	1A							  	          	False		False
+6727058	34198	1030788		Ford	Edward R.	2026-11-23 00:00:00	2000	2000	0	Information Requested	Information Requested				ZZ	          	1A							  	          	False		False
+6727059	34198	1030788		Hawkins	Shena	2026-11-23 00:00:00	2500	3510	0	CEO	Just A Dash Catering	9722 Parkway Dr		Highland	IN	46322-2779	1A							  	          	False		False
+6727060	34198	1030788		Jaiton Consultants Agency Inc.		2026-11-23 00:00:00	1300	3300	0			Best Efforts		Best Efforts	ZZ	          	1A							  	          	False	United States	False
+6727061	34198	1030788		Kaali Construction Company		2026-11-23 00:00:00	10000	10000	0			469 N Canal St		Chicago	IL	60654-8800	1A							  	          	False		False
+6727062	34198	1030788		Knead Construction, Inc.		2026-11-23 00:00:00	10000	12500	0			1593 Valencia Ct		Calumet City	IL	60409-5410	1A							  	          	False		False
+6727063	34198	1030788		Lappin	Sean	2026-11-23 00:00:00	5000	5000	0	Co-Founder	Momentum Beverage Team	1637 N Bell Ave		Chicago	IL	60647-5427	1A							  	          	False		False
+6727064	34198	1030788		Lewis	Katrice D.	2026-11-23 00:00:00	1300	3325	0	Payroll Manager	Ashlaur Construction, Inc.	1264 E 169th St		South Holland	IL	60473-3170	1A							  	          	False		False
+6727065	34198	1030788		Merritt	Dustin	2026-11-23 00:00:00	2500	2750	0	Construction	Burling Builders	44 W 60th St		Chicago	IL	60621-3906	1A							  	          	False		False
+6727066	34198	1030788		Opportune Security Services		2026-11-23 00:00:00	1000	5500	0			8329 S Indiana Ave		Chicago	IL	60619-4726	1A							  	          	False		False
+6727067	34198	1030788		Pecoraro	Joe	2026-11-23 00:00:00	2500	2500	0	Project Executive	Skender Construction	1330 W Fulton St	Ste 200	Chicago	IL	60607-1137	1A							  	          	False		False
+6727068	34198	1030788		Salter	Toi	2026-11-23 00:00:00	5000	5000	0	Financial Manager	Salter Financial Management	PO Box 805149		Chicago	IL	60680-4113	1A							  	          	False		False
+6727069	34198	1030788		The Luci Lu Revocable Living Trust		2026-11-23 00:00:00	1500	1500	0			600 N Kingsbury St	Apt 506	Chicago	IL	60654-6584	1A							  	          	False		False
+6727070	34198	1030788		Yassa African Restaurant, Inc.		2026-11-23 00:00:00	1000	1000	0			3511 S King Dr		Chicago	IL	60653-1109	1A							  	          	False		False
+6727071	34198	1030788		Illinois Black Business Political Action Fund		2026-11-23 00:00:00	25000	83000	0			411 Hamilton Blvd	Ste 1404	Peoria	IL	61602-3102	2A							  	          	False		False
+6727072	34198	1030788		Lamont Robinson for Alderman		2026-11-23 00:00:00	20000	20000	0			5050 S Indiana Ave		Chicago	IL	60615-2119	2A							  	          	False		False
+6727095	40876	1030807		Nornes	Randy	2026-12-02 00:00:00	1000	0	0	Aon	Executive	1839 W Barry Ave		Chicago	IL	60657     	1A							  	          	False		False
+6727101	15622	1030811		Chicago Land Operators Joint Labor-Management PAC		2026-12-02 00:00:00	2500	0	0			6200 Joliet Road		Countryside	IL	60526     	2A							  	          	False		False
+6727102	15622	1030811		Citizens for Marty Quinn		2026-12-02 00:00:00	1000	0	0			6500 S Pulaski		Chicago	IL	60629     	2A							  	          	False		False
+6727107	26028	1030819		Peoples Gas Light & Coke		2026-12-03 00:00:00	1000	0	0			PO Box 2179		Milwaukee	WI	53201-4404	1A							  	          	False		False
+6727160	34345	1030844		UFCW Local 881 PAC		2026-11-27 00:00:00	1000	1000	0			1350 E Touhy Ave	Ste 300E	Des Plaines	IL	60018-3342	2A							  	          	False		False
+6727161	37143	1030845		Chicago Democratic Socialists of America		2026-12-03 00:00:00	1000	0	0			3411 W Diversey Avenue, #7		Chicago	IL	60647     	1A							  	          	False		False
+6727237	38623	1030861		Copans	Richard	2026-12-03 00:00:00	5000	0	0	Managing Director	Madison Dearborn Partners	2430 N Orchard St		Chicago	IL	60614     	1A							  	          	False		False
+6727238	38623	1030861		Casey	Robert	2026-12-02 00:00:00	1000	0	0	Partner	Partners Fund Capital	1432 N. State Pkwy		Chicago	IL	60610     	1A							  	          	False		False
+6727239	38623	1030861		Kabance	Greg	2026-12-02 00:00:00	1000	0	0	Not Employed	Not Employed	650 W. Fulton Unit C		Chicago	IL	60661     	1A							  	          	False		False
+6727263	40942	1030870		Baker	Robert	2026-12-03 00:00:00	1000	0	0	N/A	None	70 Shirley B James Dr		Savannah	GA	31408     	1A							  	          	False		False
+6727264	40942	1030870		Wolfe	James	2026-12-02 00:00:00	5000	0	0	retired	NA	221 N LaSalle St		Chicago	IL	60601     	1A							  	          	False		False
+6727265	40942	1030870		McCarthy	Timothy	2026-12-02 00:00:00	5000	0	0	President	Sentinel Security	8686 Butterfield Ln		Orland Park	IL	60462     	1A							  	          	False		False
+6727266	40942	1030870		Blitz	David	2026-12-02 00:00:00	2500	0	0	Gym Operator	Studio Three	2990 Coconut Ave		Miami	FL	33133     	1A							  	          	False		False
+6727267	40942	1030870		Capitanini	Pamella	2026-12-02 00:00:00	2500	0	0	Real Estate	Sotheby's	1515 N. Astor, Ste 18A		Chicago	IL	60610     	1A							  	          	False		False
+6727268	40942	1030870		Brennan	Michael	2026-12-02 00:00:00	100000	0	0	Principal	Self	33 E Bellevue Place	Unit 2E	Chicago	IL	60611     	1A							  	          	False		False
+6727269	40942	1030870		Marano	Damon	2026-12-03 00:00:00	1000	0	0	President	Damo LLC	232 E 14th St Unit 3		Chicago	IL	60605     	1A							  	          	False		False
+6727270	40942	1030870		Iozzo	Marc	2026-12-03 00:00:00	2500	0	0	Sales	Ogden Lincoln	100 W Ogden Ave		Westmont	IL	60559     	1A							  	          	False		False
+6727271	38925	1030871		Skyway Concession Company		2026-11-27 00:00:00	1500	0	0			205 N Michigan Ave	Suite 2501	Chicago	IL	60601     	1A							  	          	False		False
+6727272	41238	1030872		Bolton	Reid	2026-11-30 00:00:00	5000	5000	0	Attorney	Bartlit Beck LLP	2129 W Pierce Ave		Chicago	IL	60622-1822	1A							  	          	False		False
+6727273	41238	1030872		Chavin	Chase	2026-12-01 00:00:00	1035.25	1035.25	0	Self Employed	Self Employed	1201 S Prairie Ave	Apt 2501	Chicago	IL	60605-3426	1A							  	          	False		False
+6727274	41238	1030872		Murray	James	2026-11-30 00:00:00	2587.75	2587.75	0	Retired	Retired	65 E Monroe St	Unit 4323	Chicago	IL	60603-5739	1A							  	          	False		False
+6727308	16892	1030887		Liuna Chicago Area Laborers' Political League		2026-12-04 00:00:00	25000	0	0			999 Mcclintock Drive, Suite 300		Burr Ridge	IL	60527     	1A							  	          	False		False
+6727415	34374	1030890		Ehi	Nosa	2026-11-30 00:00:00	1500	0	0	President	BOWA	5200 Greenwood Ave		Chicago	IL	60615     	1A							  	          	False		False
+6727418	19323	1030892		819 W Fulton Market LLC		2026-12-04 00:00:00	2500	2500	0			940 W Adams St	Ste 200	Chicago	IL	60607-3751	1A							  	          	False		False
+6727419	19323	1030892		Abboud	Ghassan	2026-12-04 00:00:00	1000	1000	0	Dentist	Next Level Dentistry	6604 SW Woodham St		Palm City	FL	34990-5251	1A							  	          	False		False
+6727420	19323	1030892		Abrams	Wendy	2026-12-04 00:00:00	10000	10000	0	Not Employed	Not Employed	405 Sheridan Rd		Highland Park	IL	60035-5367	1A							  	          	False		False
+6727421	19323	1030892		Advision Mobile Billboards Inc.		2026-12-04 00:00:00	1000	1000	0			14007 S Bell Rd		Homer Glen	IL	60491-8463	1A							  	          	False		False
+6727422	19323	1030892		Antoniou	Andreas	2026-12-04 00:00:00	1000	1000	0	Business Owner	Self Employed	1244 N Stone St		Chicago	IL	60610-5266	1A							  	          	False		False
+6727423	19323	1030892		Arogeti	James	2026-12-04 00:00:00	1000	1000	0	Business Valuation	Corporate Valuation Services Inc.	125 S Wacker Dr		Chicago	IL	60606-4424	1A							  	          	False		False
+6727424	19323	1030892		Barron	Judd	2026-12-04 00:00:00	1000	1000	0	Real Estate	Barron Development LLC	1112 N Dearborn St	Apt 2	Chicago	IL	60610-3085	1A							  	          	False		False
+6727425	19323	1030892		Bayran	Edith	2026-12-04 00:00:00	1000	1500	0	Owner	833 W Chicago LLC	420 E Waterside Dr		Chicago	IL	60601-8001	1A							  	          	False		False
+6727426	19323	1030892		Berkowitz	Greg	2026-12-04 00:00:00	5000	5000	0	Real Estate Manager	Self	2618 W Fullerton Ave	Apt 4C	Chicago	IL	60647-4086	1A							  	          	False		False
+6727427	19323	1030892		Bernshtam	Gene	2026-12-04 00:00:00	1000	1000	0	CEO	Self	PO Box 477642		Chicago	IL	60647-0959	1A							  	          	False		False
+6727428	19323	1030892		Bond	Rob	2026-12-04 00:00:00	10000	10000	0	Real estate developer	Self	350 W Hubbard St	Ste 40	Chicago	IL	60654-5798	1A							  	          	False		False
+6727429	19323	1030892		Bradford	Brandon	2026-12-04 00:00:00	1000	1000	0	CEO	Brandon Bradford	404 Morrison St		Mount Pleasant	SC	29464-5317	1A							  	          	False		False
+6727430	19323	1030892		Braham	Craig	2026-12-04 00:00:00	1000	1000	0	Real Estate	Advocate Advisors	145 S Wells St	Ste 1400	Chicago	IL	60606-5159	1A							  	          	False		False
+6727431	19323	1030892		Brown	David T.	2026-12-04 00:00:00	5000	5000	0	Attorney	Much Shelist	191 N Wacker Dr		Chicago	IL	60606-1615	1A							  	          	False		False
+6727432	19323	1030892		Bunge	Jonathan	2026-12-04 00:00:00	10000	10000	0	Lawyer	Quinn Emanuel	339 White Oak Ln	IL60093	Winnetka	IL	60093-3631	1A							  	          	False		False
+6727433	19323	1030892		Chiampas	Efrosine	2026-12-04 00:00:00	5000	5000	0	Pharmacist	Lurie Children?s	2936 Indianwood Rd		Wilmette	IL	60091-1128	1A							  	          	False		False
+6727434	19323	1030892		Collens	Caralynn	2026-12-04 00:00:00	1000	1000	0	CEO	Dimension Inx	1733 N Honore St		Chicago	IL	60622-1331	1A							  	          	False		False
+6727435	19323	1030892		Dalesandro	Michael	2026-12-04 00:00:00	2500	2500	0	Manager	RockItCoin	6588 Serenity Fall Ln		Sarasota	FL	34240-2428	1A							  	          	False		False
+6727436	19323	1030892		Dann Schneider	Julie	2026-12-04 00:00:00	1000	1000	0	Insur Exec	Alliant Americas	349 Woodland Rd		Highland Park	IL	60035-5054	1A							  	          	False		False
+6727437	19323	1030892		Dellaportas	Peter	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	3030 Hunt Club Ln		Oak Brook	IL	60523-0917	1A							  	          	False		False
+6727438	19323	1030892		Fakhouri	Gus S	2026-12-04 00:00:00	2500	2500	0	Real Estate	Jameson Sothebys	347 W Chestnut St	Unit 2010	Chicago	IL	60610-3030	1A							  	          	False		False
+6727439	19323	1030892		Fakhouri	Ray	2026-12-04 00:00:00	2500	2500	0	Real Estate Investor	Self	837 S Western Ave		Chicago	IL	60612-4689	1A							  	          	False		False
+6727440	19323	1030892		Fakhouri	Suleiman	2026-12-04 00:00:00	5000	5000	0	Real Estate	Self-Employed	2427 Saranac Ln		Glenview	IL	60026-1099	1A							  	          	False		False
+6727441	19323	1030892		Feller	Lawrence	2026-12-04 00:00:00	1000	1000	0	Attorney	Much Shelist	1255 W Schubert Ave		Chicago	IL	60614-1246	1A							  	          	False		False
+6727442	19323	1030892		Friend	Linda	2026-12-04 00:00:00	5000	5000	0	Baker	Self	2134 N Hudson Ave		Chicago	IL	60614-4523	1A							  	          	False		False
+6727443	19323	1030892		Garon	Sally	2026-12-04 00:00:00	2000	2000	0	Not Employed	Not Employed	3021 N Clifton Ave		Chicago	IL	60657-4333	1A							  	          	False		False
+6727444	19323	1030892		Gas N Go Inc		2026-12-04 00:00:00	1000	1000	0			1535 W Grand Ave		Chicago	IL	60642-6335	1A							  	          	False		False
+6727445	19323	1030892		Gates	Lois	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	400 E Randolph St	Apt 3017	Chicago	IL	60601-7391	1A							  	          	False		False
+6727446	19323	1030892		Gewarges	Noel	2026-12-04 00:00:00	2000	2000	0	CPA	Gewarges & Associates	432 W Huron St		Chicago	IL	60654-8475	1A							  	          	False		False
+6727447	19323	1030892		Ginsburg	Allen	2026-12-04 00:00:00	2500	2500	0	Not Employed	Not Employed	1212 N Lake Shore Dr	# 22A	Chicago	IL	60610-2371	1A							  	          	False		False
+6727448	19323	1030892		Ginsburg	Jim	2026-12-04 00:00:00	5000	5000	0	Real Estate Developemt	Optima	885 Bluff St		Glencoe	IL	60022-1571	1A							  	          	False		False
+6727449	19323	1030892		Gloria	Joseph	2026-12-04 00:00:00	1000	1000	0	Realesate	TGMG Properties	1201 N Burning Bush Ln		Mt Prospect	IL	60056-1866	1A							  	          	False		False
+6727450	19323	1030892		Golder	David B	2026-12-04 00:00:00	1000	1000	0	Financial Manager	Golder Investment Management	254 Scott Ave		Winnetka	IL	60093-1560	1A							  	          	False		False
+6727451	19323	1030892		Gould M.D.	Steven A.	2026-12-04 00:00:00	1000	1000	0	Founder & Principal	The Gould Consulting Group LLC	11 E Walton St	Apt 3001	Chicago	IL	60611-5405	1A							  	          	False		False
+6727452	19323	1030892		Gutman	Brian	2026-12-04 00:00:00	1000	1000	0	Principal	Gerchen Capital Partners	1820 Elmwood Dr		Highland Park	IL	60035-2303	1A							  	          	False		False
+6727453	19323	1030892		Haller	Luke	2026-12-04 00:00:00	1000	1000	0	Attorney	Winston Taylor LLP	1656 W Huron St		Chicago	IL	60622-5606	1A							  	          	False		False
+6727454	19323	1030892		Hammes	Jeffrey	2026-11-27 00:00:00	100000	100000	0	Partner	Kirkland Ellis	725 Redwood Ln		Glencoe	IL	60022-2031	1A							  	          	False		False
+6727455	19323	1030892		Held	Robert	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	3142 Redwood Ct		Flossmoor	IL	60422-2267	1A							  	          	False		False
+6727456	19323	1030892		Hering	John	2026-12-04 00:00:00	2000	2000	0	Financial Advisor	John P Hering	1540 W Nelson St		Chicago	IL	60657-3104	1A							  	          	False		False
+6727457	19323	1030892		Hrywnak	Severko	2026-12-04 00:00:00	1000	1000	0	MD	Self	4958 W Irving Park Rd		Chicago	IL	60641-2640	1A							  	          	False		False
+6727458	19323	1030892		I Miller	Lee	2026-12-04 00:00:00	5000	5000	0	Operating Partner/Board Member	Abundant Venture Partners	11 E Walton St	Apt 3502	Chicago	IL	60611-5437	1A							  	          	False		False
+6727459	19323	1030892		Irving Petrolum Inc.		2026-12-04 00:00:00	1000	1000	0			5 W Irving Park Rd		Roselle	IL	60172-1117	1A							  	          	False		False
+6727460	19323	1030892		Isaacs	Dina	2026-12-04 00:00:00	1000	1000	0	Social Worker/Therapist	Cityscape Counseling	10 E Delaware Pl	Apt 33C	Chicago	IL	60611-1890	1A							  	          	False		False
+6727461	19323	1030892		Isho	Charles	2026-12-04 00:00:00	1000	1000	0	Self-Employed	Charles Carpets	3720 W Devon Ave		Lincolnwood	IL	60712-1102	1A							  	          	False		False
+6727462	19323	1030892		Istanbouli	Brahim	2026-12-04 00:00:00	1500	1500	0	Business Owner	Butterfield Market	22 W419 Glen Valley Dr		Glen Ellyn	IL	60137-6870	1A							  	          	False		False
+6727463	19323	1030892		Kaplan	Bennett	2026-12-04 00:00:00	1000	1000	0	Consultant	Axium Consulting LLC	442 W Wellington Ave	Unit 3W	Chicago	IL	60657-5804	1A							  	          	False		False
+6727464	19323	1030892		Karkalis	George	2026-12-04 00:00:00	3000	3000	0	Broker	Self	615 W Dickens Ave		Chicago	IL	60614-4401	1A							  	          	False		False
+6727465	19323	1030892		Katz & Stefani, LLC		2026-12-04 00:00:00	10000	10000	0			222 N La Salle St	Ste 2150	Chicago	IL	60601-1103	1A							  	          	False		False
+6727466	19323	1030892		Kauf	Michael	2026-12-04 00:00:00	2500	2500	0	Dr	Slef	1 E Delaware Pl	Ste 401	Chicago	IL	60611-5135	1A							  	          	False		False
+6727467	19323	1030892		Kennedy	Terrence	2026-12-04 00:00:00	5000	5000	0	Attorney	Self-employed	180 N Lasalle Street Av	Ste 2650	Chicago	IL	60601     	1A							  	          	False		False
+6727468	19323	1030892		Konstantinou	Yianni	2026-12-04 00:00:00	5000	5000	0	Real Estate Developer	Nikon Group	527 Sheridan Rd		Highland Park	IL	60035-5021	1A							  	          	False		False
+6727469	19323	1030892		Kopelman	Ian	2026-12-04 00:00:00	1000	1000	0	Partner	DLA Piper	1385 Trapp Ln		Winnetka	IL	60093-1632	1A							  	          	False		False
+6727470	19323	1030892		Koutso	Steve	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	220 N Green St		Chicago	IL	60607-1702	1A							  	          	False		False
+6727471	19323	1030892		Levin & Perconti		2026-12-04 00:00:00	10000	10000	0			325 N La Salle Dr	Ste 300	Chicago	IL	60654-3378	1A							  	          	False		False
+6727472	19323	1030892		Levin	Rob	2026-12-04 00:00:00	2500	2500	0	Investment Banker	Republic Partners	800 N Michigan Ave		Chicago	IL	60611-2105	1A							  	          	False		False
+6727473	19323	1030892		Levine	Adam	2026-12-04 00:00:00	5000	5500	0	Accountant	Citrin Cooperman	2970 Koepke Rd		Northbrook	IL	60062-5818	1A							  	          	False		False
+6727474	19323	1030892		Loukas	Anthony	2026-12-04 00:00:00	1000	1000	0	Principal	Loukas Development	845 W Junior Ter		Chicago	IL	60613-1607	1A							  	          	False		False
+6727475	19323	1030892		Marks	Michael	2026-12-04 00:00:00	2500	3500	0	Commercial Real Estate Broker	Cushman & Wakefield	159 E Walton Pl		Chicago	IL	60611-1971	1A							  	          	False		False
+6727476	19323	1030892		Martorana	Lisa	2026-12-04 00:00:00	2000	2000	0	Finance	IRA Club	67 E Madison St	Ste 1510	Chicago	IL	60603-3014	1A							  	          	False		False
+6727477	19323	1030892		Mayster	Courtney	2026-12-04 00:00:00	1000	1000	0	Attorney	Much Shelist P.C.	517 N Peoria St		Chicago	IL	60642-6740	1A							  	          	False		False
+6727478	19323	1030892		Melman	Jerrod W	2026-12-04 00:00:00	50000	50000	0	Executive	Lettuce Entertain You	1901 N Howe St		Chicago	IL	60614-5127	1A							  	          	False		False
+6727479	19323	1030892		Melman	Martha	2026-12-04 00:00:00	50000	50000	0	Not Employed	Self	20 Locust Rd		Winnetka	IL	60093-3726	1A							  	          	False		False
+6727480	19323	1030892		Melman	Molly	2026-12-04 00:00:00	50000	50000	0	Restaurateur	Lettuce Entertain You	1851 N Fremont St		Chicago	IL	60614-5004	1A							  	          	False		False
+6727481	19323	1030892		Melman	Richard	2026-12-04 00:00:00	100000	100000	0	Chairman	Lettuce Entertain You Enterprises, Inc.	20 Locust Rd		Winnetka	IL	60093-3726	1A							  	          	False		False
+6727482	19323	1030892		Mendelsohn	Susan	2026-12-04 00:00:00	2000	2000	0	Attorney/recruiter	Mendelsohn Legal Inc.	4 E Elm St	Unit	Chicago	IL	60611-1039	1A							  	          	False		False
+6727483	19323	1030892		Miller	Suzanne	2026-12-04 00:00:00	5000	5000	0	Psychologist	Self Employed	11 E Walton St	Apt 3502	Chicago	IL	60611-5437	1A							  	          	False		False
+6727484	19323	1030892		Move N Pick Convenience, Inc		2026-12-04 00:00:00	4000	4000	0			2000 W Chicago Ave		Chicago	IL	60622-5184	1A							  	          	False		False
+6727485	19323	1030892		Nikitas	Danny	2026-12-04 00:00:00	1000	1000	0	Real Estate	Avison Young	1427 Kaywood Ln		Glenview	IL	60025-2341	1A							  	          	False		False
+6727486	19323	1030892		Novak	Ted	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	618 W Deming Pl		Chicago	IL	60614-2618	1A							  	          	False		False
+6727487	19323	1030892		P Goodwillie	John	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	1833 W Evergreen Ave		Chicago	IL	60622-1924	1A							  	          	False		False
+6727488	19323	1030892		Paratech, Inc		2026-12-04 00:00:00	1000	1000	0			1025 Lambrecht Dr		Frankfort	IL	60423-1648	1A							  	          	False		False
+6727489	19323	1030892		Patel	Biran	2026-12-04 00:00:00	1000	1000	0	Rdh	DSIL	293 Dover Ln		Des Plaines	IL	60018-1142	1A							  	          	False		False
+6727490	19323	1030892		Patel	Rakesh	2026-12-04 00:00:00	1000	1000	0	Manager	Rqjq foods	3700 Rose St		Schiller Park	IL	60176-2157	1A							  	          	False		False
+6727491	19323	1030892		Petrol Chicago #4 Inc dba Augusta Gas		2026-12-04 00:00:00	4000	4000	0			1949 W Augusta Blvd		Chicago	IL	60622-4945	1A							  	          	False		False
+6727492	19323	1030892		Phillips	Greg	2026-12-04 00:00:00	50000	50000	0	Investor	Broadhaven	2507 Willowdale Dr		Carrollton	TX	75006-2032	1A							  	          	False		False
+6727493	19323	1030892		Pitsilos	George	2026-12-04 00:00:00	1000	1000	0	Physician	Premier Medical Care	3613 Fairview Ave		Oak Brook	IL	60523-2687	1A							  	          	False		False
+6727494	19323	1030892		Polyak	Yuri	2026-12-04 00:00:00	1000	1000	0	Dental	ADS Dental Solutions	845 N Michigan Ave	Ste 943W	Chicago	IL	60611-2211	1A							  	          	False		False
+6727495	19323	1030892		Potts	J Ryan	2026-12-04 00:00:00	2500	2500	0	Attorney	Brotschul Potts LLC	200 Exmoor Ave		Glen Ellyn	IL	60137-5429	1A							  	          	False		False
+6727496	19323	1030892		Prassas	George	2026-12-04 00:00:00	5000	5000	0	Financial Services	GP Financial	8747 W Bryn Mawr Ave	Apt 506	Chicago	IL	60631-3685	1A							  	          	False		False
+6727497	19323	1030892		Razny	Stan	2026-12-02 00:00:00	25000	25000	0	Self Employed	Nats Realty	3819 Nottingham Dr		Long Grove	IL	60047-5240	1A							  	          	False		False
+6727498	19323	1030892		Robbins	Mark	2026-12-04 00:00:00	2000	2000	0	Real Estate	Avision Young	458 Brierhill Rd		Deerfield	IL	60015-4402	1A							  	          	False		False
+6727499	19323	1030892		Rubin	Bradley	2026-12-04 00:00:00	1000	1000	0	Hospitality Management	Ehava Hospitality	1112 S Wabash Ave		Chicago	IL	60605-2358	1A							  	          	False		False
+6727500	19323	1030892		Samoylovich	Alex	2026-12-04 00:00:00	1000	1000	0	Founder	CEDARst Companies	151 W Huron St		Chicago	IL	60654-3606	1A							  	          	False		False
+6727501	19323	1030892		Scanlon	Peter	2026-12-04 00:00:00	10000	10000	0	Not Employed	Not Employed	11 E Walton St	Apt 4802	Chicago	IL	60611-5441	1A							  	          	False		False
+6727502	19323	1030892		Schrayer	Max	2026-12-04 00:00:00	10000	10000	0	Insurance	Associated Agencies	1535 Knollwood Ln		Highland Park	IL	60035-3405	1A							  	          	False		False
+6727503	19323	1030892		Sedler	Eric	2026-12-04 00:00:00	5000	5000	0	Management	Avoq	123 S Peoria St		Chicago	IL	60607-3149	1A							  	          	False		False
+6727504	19323	1030892		Sekula	Robert	2026-12-04 00:00:00	1000	1000	0	Real Estate Investor	North Park Ventures	1532 W Chicago Ave		Chicago	IL	60642-5484	1A							  	          	False		False
+6727505	19323	1030892		Sevim	Joanna	2026-12-04 00:00:00	10000	10000	0	Not Employed	Not Employed	2711 N Hartland Ct		Chicago	IL	60614-9264	1A							  	          	False		False
+6727506	19323	1030892		Star	James	2026-12-04 00:00:00	15000	15000	0	Investments	Star Investment Holdings	800 S Pointe Dr	Apt 1504	Miami Beach	FL	33139-7165	1A							  	          	False		False
+6727507	19323	1030892		Star	Sara	2026-12-04 00:00:00	2500	2500	0	Not Employed	Not Employed	1860 N Orchard St		Chicago	IL	60614-5106	1A							  	          	False		False
+6727508	19323	1030892		Stauber	Matthew	2026-12-04 00:00:00	1000	1000	0	Real Estate	Self	2249 N Magnolia Ave		Chicago	IL	60614-3103	1A							  	          	False		False
+6727509	19323	1030892		Sterling	Kevin	2026-12-04 00:00:00	1000	1000	0	Attorney	The Sterling Law Office	112 S Sangamon St	Ste 101	Chicago	IL	60607-2927	1A							  	          	False		False
+6727510	19323	1030892		Surraya Petroleum Inc		2026-12-04 00:00:00	1000	1000	0			11101 S Langley Ave		Chicago	IL	60628-4641	1A							  	          	False		False
+6727511	19323	1030892		Tadros	Gerese	2026-12-04 00:00:00	1000	1000	0	Real Estate Developer	Prime Capital Group LLC	7910 Calumet Ave		Munster	IN	46321-1216	1A							  	          	False		False
+6727512	19323	1030892		Tadros	Nicholas	2026-12-04 00:00:00	1000	1000	0	Real Estate Developer	Self	301 W Grand Ave		Chicago	IL	60654-4640	1A							  	          	False		False
+6727513	19323	1030892		Toliopoulos	Vasilios	2026-12-04 00:00:00	5000	5000	0	Attorney	Laurie Brennan LLP	450 S Hill Ave		Elmhurst	IL	60126-4039	1A							  	          	False		False
+6727514	19323	1030892		United Plus Financial Corp.		2026-12-04 00:00:00	2000	2000	0			410 Shadow Creek Dr		Palos Heights	IL	60463-2912	1A							  	          	False		False
+6727515	19323	1030892		Vlahos	Valerie	2026-12-04 00:00:00	1000	1000	0	Not Employed	Not Employed	1912 N Fremont St		Chicago	IL	60614-5017	1A							  	          	False		False
+6727516	19323	1030892		Walsh	Ryan	2026-12-04 00:00:00	1000	1000	0	Investor	Ryan Walsh	1641 N Hermitage Ave		Chicago	IL	60622-1402	1A							  	          	False		False
+6727517	19323	1030892		Washington/Green Building LLC		2026-12-04 00:00:00	2500	2500	0			940 W Adams St	Ste 200	Chicago	IL	60607-3751	1A							  	          	False		False
+6727518	19323	1030892		Weidenhammer	Bradley	2026-12-04 00:00:00	10000	10000	0	Attorney	Kirkland & Ellis	5447 N Lakewood Ave		Chicago	IL	60640-1302	1A							  	          	False		False
+6727519	19323	1030892		Weiler	William	2026-12-04 00:00:00	5000	5250	0	Attorney	Langhenry Gillen Lundquist & Johnson	417 S Argyle Ave		Elmhurst	IL	60126-3804	1A							  	          	False		False
+6727520	19323	1030892		Weinmann	Elizabeth	2026-12-04 00:00:00	5000	5000	0	Not Employed	Not Employed	1708 W Surf St		Chicago	IL	60657-6303	1A							  	          	False		False
+6727521	19323	1030892		Werner	Kevin	2026-12-04 00:00:00	5000	10000	0	Finance	Renovo	1843 N Fremont St		Chicago	IL	60614-5004	1A							  	          	False		False
+6727522	19323	1030892		Wiseman	Kevin	2026-12-04 00:00:00	1000	1000	0	Orthodontist	Metro Smiles	120 N Halsted St	Apt 3	Chicago	IL	60661-1041	1A							  	          	False		False
+6727523	19323	1030892		Workman	Eric	2026-12-04 00:00:00	2000	2000	0	Lending	Renovo Financial	222 N Laird St		Naperville	IL	60540-4335	1A							  	          	False		False
+6727524	19323	1030892		Yassan	Nicholas	2026-12-04 00:00:00	1000	1000	0	Real Estate	Rany Management	1931 W Montrose Ave		Chicago	IL	60613-1022	1A							  	          	False		False
+6727526	16892	1030894		Bailey	Curt	2026-12-04 00:00:00	1500	0	0			451 E Grand Ave, Unit #5809		Chicago	IL	60611     	1A							  	          	False		False
+6727527	16892	1030894		Mamon, Jr.	Mamon M	2026-12-04 00:00:00	1000	0	0	Executive	Self Employed	2636 W 15th Avenue		Gary	IN	46404     	1A							  	          	False		False
+6727528	16892	1030894		Grand Boulevard Plaza LLC		2026-12-04 00:00:00	1000	0	0			200 N Lasalle Street # 2350		Chicago	IL	60601     	1A							  	          	False	USA	False
+6727529	16892	1030894		Ujamaa Construction Inc		2026-12-04 00:00:00	1500	0	0			7744 S. Stony Island Ave		Chicago	IL	60649     	1A							  	          	False		False
+6727530	16892	1030894		Nicolay & Dart LLC		2026-12-04 00:00:00	1000	0	0			121 W Wacker Dr	Suite 1108	Chicago	IL	60601     	1A							  	          	False		False
+6727531	16892	1030894		Bertucci	Frank	2026-12-04 00:00:00	1500	0	0	consultant	self employment	600 N. Kingsbury St. Apt. 708		Chicago	IL	60654     	1A							  	          	False		False
+6727532	16892	1030894		State Street Car Wash		2026-12-04 00:00:00	1000	0	0			1701 S State Street		Chicago	IL	60616-1215	1A							  	          	False		False
+6727533	16892	1030894		Chicago Land Operators Joint Labor Management PAC		2026-12-04 00:00:00	2500	0	0			6200 Joliet Road		Countryside	IL	60525     	1A							  	          	False		False
+6727534	16892	1030894		South Loop Hand Carwash		2026-12-04 00:00:00	1000	0	0			2009 S. Wabash Ave.		Chicago	IL	60616     	1A							  	          	False		False
+6727535	16892	1030894		Fuller Park Beverage LLC		2026-12-04 00:00:00	1000	0	0			230 w root		chicago	IL	60609     	1A							  	          	False		False
+6727536	16892	1030894		Shawn Brown Enterprises, Inc.		2026-12-04 00:00:00	1000	0	0			1401 E 79th Street		Chicago	IL	60619     	1A							  	          	False		False
+6727537	16892	1030894		Community Roots Action Pac		2026-12-04 00:00:00	5000	0	0			7744 S Stony Island Ave		Chicago	IL	60649     	1A							  	          	False		False
+6727538	16892	1030894		Miller	Matthews	2026-12-04 00:00:00	1000	0	0			1219 Plymouth Ct		Chicago	IL	60605     	1A							  	          	False		False
+6727539	16892	1030894		ASA - Chicago Chapter		2026-12-04 00:00:00	1000	0	0			2250 E. Devon Ave Ste		Chicago	IL	60018     	1A							  	          	False		False
+6727540	16892	1030894		ASA - Chicago Chapter		2026-12-04 00:00:00	1000	0	0			2250 E. Devon Ave Ste		Chicago	IL	60018     	1A							  	          	False		False
+6727541	16892	1030894		Friends of Kim Dubuclet		2026-12-04 00:00:00	1000	0	0			1211 S Prairie Ave Apt 901		Chicago	IL	60605     	1A							  	          	False		False
