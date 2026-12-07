@@ -29,6 +29,16 @@ text, file name and link, so a page that adds only logos shows as changed, and l
 the snapshot (quote them as `[image alt text: ...]` or by file name, and say so in `notes`). Pages that fail (403, bot wall, page drawn by script,
 Facebook/Instagram login) go to the Chrome lane: open them in Chrome, one at a time.
 
+## 2b. Instagram and other script-drawn pages (Chrome lane)
+Many groups announce endorsements on Instagram first (2026-12-07: JCUA Votes' first three 2027 picks were only
+on instagram.com/jcua_votes). The fetcher can't read Instagram. In Claude in Chrome, screenshots are refused on
+instagram.com but page text works: on a profile, list the post links and image alt text ("Photo shared by X on
+<date> tagging @candidate"), then read each post's caption. Save what was read as
+`data/raw/endorsements/<source_id>/<UTC timestamp>_chrome.txt` (with the post URLs) and cite it as the row's
+`snapshot_file`; put the post URL in `url`. The same applies to pages whose lists are drawn by script or are
+images (Sunrise Chicago's 2027 cards): describe the card text in the snapshot and say so in `notes`.
+Facebook pages show one post without a login; ask the user for those.
+
 ## 3. Entering rows: `data/endorsements/endorsements_manual.csv`
 One row per endorser per candidate. The columns are listed and explained in `MANUAL_COLUMNS` at the
 top of `scripts/match_endorsements.py`. Rules:
