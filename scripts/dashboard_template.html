@@ -1019,8 +1019,9 @@ const SEARCH_NO_MATCH_TEXT = "No candidate by that name";
 //                 "son" does not).
 //   "substring"   every typed word may appear ANYWHERE in the name ("son" finds WILSON, JOHNSON, ...).
 const SEARCH_MATCH_RULE = "word_start";
-// Most names shown in the list at once (the list scrolls; typing more narrows it).
-const SEARCH_MAX_RESULTS = 20;  // user, 2026-12-07 (was 12)
+// Most names shown in the list at once (the list scrolls; typing more narrows it). null = no limit: every matching
+// name is listed (user, 2026-12-07; was 20, which hid names: one letter matches up to 37 of the 159 candidates).
+const SEARCH_MAX_RESULTS = null;
 // Fewest typed characters before the list opens.
 const SEARCH_MIN_CHARACTERS = 1;  // user, 2026-12-07 (was 2)
 // Candidates no longer on the ballot list (row.off_list) are still found, with the same tag as elsewhere on the page.
@@ -1070,7 +1071,7 @@ function setUpCandidateSearch() {
     const typed = input.value.trim();
     if (typed.length < SEARCH_MIN_CHARACTERS) { close(); return; }
     const typedWords = searchWords(typed);
-    matches = SEARCH_CANDIDATES.filter((entry) => searchMatches(entry.words, typedWords)).slice(0, SEARCH_MAX_RESULTS).map((entry) => entry.row);
+    matches = SEARCH_CANDIDATES.filter((entry) => searchMatches(entry.words, typedWords)).slice(0, SEARCH_MAX_RESULTS ?? Infinity).map((entry) => entry.row);
     list.replaceChildren(...(matches.length ? matches.map((row, index) => {
       const item = element("li", {}, [...nameWithIncumbent(row), element("span", { className: "race", text: row.race_label })]);
       item.id = "candidate-search-option-" + index;
