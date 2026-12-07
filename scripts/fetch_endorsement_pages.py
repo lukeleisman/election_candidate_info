@@ -14,7 +14,8 @@ approved for every registry row with a URL; ask before adding many pages on one 
 Usage (from the repo root):
   python scripts/fetch_endorsement_pages.py              fetch every approved row
   python scripts/fetch_endorsement_pages.py --list       show what would be fetched; send nothing
-  python scripts/fetch_endorsement_pages.py --only ID1,ID2   fetch just these source_ids
+  python scripts/fetch_endorsement_pages.py --only ID1,ID2   fetch just these source_ids (results go to
+                                                             last_run_only.csv; see ONLY_RUN_RESULTS)
 """
 
 import csv
@@ -37,6 +38,13 @@ REGISTRY_PATH = REPO / "config" / "endorsement_sources.csv"
 OUTPUT_DIR = REPO / "data" / "raw" / "endorsements"
 MANIFEST_PATH = OUTPUT_DIR / "manifest.json"
 LAST_RUN_PATH = OUTPUT_DIR / "last_run.csv"
+# Where an `--only` run writes its per-source results. Added 2026-12-07: before this, an --only run
+# overwrote last_run.csv, so the full run's "changed" list was lost (the Nov 24 list was overwritten by a
+# one-source BSC run). Options: "separate_file" (default: write LAST_RUN_ONLY_PATH, leave last_run.csv as
+# the last FULL run) | "overwrite" (the old behavior). OPEN QUESTION (user): or merge --only rows into
+# last_run.csv instead?
+ONLY_RUN_RESULTS = "separate_file"
+LAST_RUN_ONLY_PATH = OUTPUT_DIR / "last_run_only.csv"
 
 # Which registry rows to fetch: fetch_approved must equal this (user fills the column).
 APPROVED_VALUE = "yes"
@@ -237,7 +245,10 @@ def main():
         print(f"[{number}/{len(rows)}] {row['source_id']}: {run_row['result']} "
               f"{run_row.get('http_status', '')} changed={run_row.get('changed', '')}")
 
-    with open(LAST_RUN_PATH, "w", newline="") as handle:
+    # A full run always writes last_run.csv; an --only run writes it only if ONLY_RUN_RESULTS says so.
+    is_only_run = "--only" in sys.argv
+    results_path = LAST_RUN_ONLY_PATH if (is_only_run and ONLY_RUN_RESULTS == "separate_file") else LAST_RUN_PATH
+    with open(results_path, "w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=LAST_RUN_COLUMNS, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(run_rows)
@@ -247,7 +258,7 @@ def main():
         key = run_row["result"] if run_row["result"] != "ok" else f"ok/changed={run_row['changed']}"
         counts[key] = counts.get(key, 0) + 1
     print("summary:", counts)
-    print(f"per-source results: {LAST_RUN_PATH.relative_to(REPO)}")
+    print(f"per-source results: {results_path.relative_to(REPO)}")
 
 
 if __name__ == "__main__":

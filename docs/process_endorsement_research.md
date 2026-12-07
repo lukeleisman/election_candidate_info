@@ -20,7 +20,12 @@ One row per page that lists, or may list, endorsements. The user curates it.
 for the same host), with the repo's browser User-Agent (user, 2026-11-13). It saves the page and its
 visible text in `data/raw/endorsements/<source_id>/` (gitignored), logs every request in `manifest.json`,
 and writes `last_run.csv` with `changed` = first / yes / no (compared on visible text).
-**Read the pages with `changed` = first or yes.** Pages that fail (403, bot wall, page drawn by script,
+**Read the pages with `changed` = first or yes**, starting from the reading list of `make endorsement-leads`
+(`scripts/scan_endorsement_snapshots.py` → `data/endorsements/snapshot_name_leads.csv`: lines naming a
+candidate, plus every new line on candidate sites, in pages that changed). An `--only ID1,ID2` run writes
+`last_run_only.csv` and leaves `last_run.csv` as the last full run (`ONLY_RUN_RESULTS`).
+Change detection compares visible text, which has no image alt text: a page that adds only logos does
+not show as changed (seen 2026-12-07 on Fuentes' page). Pages that fail (403, bot wall, page drawn by script,
 Facebook/Instagram login) go to the Chrome lane: open them in Chrome, one at a time.
 
 ## 3. Entering rows: `data/endorsements/endorsements_manual.csv`
@@ -40,6 +45,15 @@ top of `scripts/match_endorsements.py`. Rules:
   judgment call. Otherwise leave it blank and fill `candidate_name_raw`, `office_raw` and `ward_raw`.
 - `entered_by` is `luke` or `claude_agent_<YYYY-MM-DD>`. New rows are `review_status = unreviewed`.
 - `endorsement_row_id` is `<short source>-<NNN>`. Never reuse or renumber one.
+
+## 3b. Parsers: `python scripts/run_endorsement_parsers.py` (built 2026-12-07)
+Sources whose registry `parser` column names a module in `scripts/endorsement_parsers/` are parsed from
+their newest snapshot. The default is a dry run: it writes `data/endorsements/endorsements_extracted.csv`
+and prints, per source, rows the parser finds that the manual CSV lacks, and hand rows the parser no longer
+finds (never deleted). `--append` adds only rows whose `DEDUP_KEY` is new, with `entered_by =
+parser:<source_id>`; it never changes existing rows. A new endorser on a candidate page gets a blank
+`endorser_type` (chosen by hand). `--snapshot-from-manual` re-checks a parser against the snapshots the
+hand rows cite. Details and open questions: `analysis/2026-12-07_endorsements/parsers.md`.
 
 ## 4. Matching: `make endorsements`
 `scripts/match_endorsements.py` writes `data/endorsements/endorsements.csv` with a proposed

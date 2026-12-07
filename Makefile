@@ -5,7 +5,7 @@ PYTHON ?= conda run --no-capture-output -n election-candidate-info python
 # Newest CBOE filing report on disk (file names carry a timestamp, so sort = newest last).
 FILING_REPORT = $(shell ls data/raw/cboe/documents/*/"Candidate Filing Report_"*.pdf 2>/dev/null | sort | tail -1)
 
-.PHONY: refresh fetch-isbe-small isbe-subset-update isbe-subset-build isbe-full-pull check-refresh all candidates fetch-cboe candidate-list-check parse-candidates compare-lists ballot-status fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables fetch-ward-offices incumbents candidate-links social-accounts follower-counts fetch-endorsements endorsements dashboard
+.PHONY: refresh fetch-isbe-small isbe-subset-update isbe-subset-build isbe-full-pull check-refresh all candidates fetch-cboe candidate-list-check parse-candidates compare-lists ballot-status fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables fetch-ward-offices incumbents candidate-links social-accounts follower-counts fetch-endorsements endorsement-leads endorsements dashboard
 
 all: candidates fetch-isbe committee-proposals isbe-review isbe-rule candidate-committee finance donor-mix display-tables incumbents candidate-links dashboard
 
@@ -96,6 +96,11 @@ dashboard: display-tables incumbents candidate-links
 # Snapshot every registry row with fetch_approved=yes; data/raw/endorsements/last_run.csv says what changed.
 fetch-endorsements:
 	$(PYTHON) scripts/fetch_endorsement_pages.py
+
+# Reading list after a fetch: lines naming a candidate (and new lines on candidate sites) in pages that
+# changed. Writes data/endorsements/snapshot_name_leads.csv; adds no endorsement rows. Run after `endorsements`.
+endorsement-leads:
+	$(PYTHON) scripts/scan_endorsement_snapshots.py
 
 # Match endorsements_manual.csv rows to candidate_ids; build data/tables/endorsements_by_candidate.csv.
 endorsements:
