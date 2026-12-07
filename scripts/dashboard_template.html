@@ -136,7 +136,22 @@
   /* Column descriptions sit inside each table's box, just above the table (user, 2026-11-14). */
   #candidates-app details.columns { margin: 0 0 12px; }
   #candidates-app code { font-size: 12px; }
+  /* Candidate search (toolbar): a text box and, under it, a list of matching candidates. */
+  #candidates-app .search-box { position: relative; }
+  #candidates-app .search-box input { font: 14px var(--font); padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+           background: var(--panel); color: var(--fg); width: 16rem; }
+  #candidates-app .search-box input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #candidates-app .search-results { position: absolute; top: 100%; left: 0; z-index: 10; margin: 2px 0 0; padding: 4px 0;
+           list-style: none; min-width: 100%; max-height: 22rem; overflow-y: auto; background: var(--surface);
+           border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+           text-transform: none; letter-spacing: normal; font-size: 13px; color: var(--fg); }
+  #candidates-app .search-results[hidden] { display: none; }
+  #candidates-app .search-results li { padding: 5px 10px; cursor: pointer; white-space: nowrap; }
+  #candidates-app .search-results li .race { color: var(--muted); margin-left: 8px; }
+  #candidates-app .search-results li.active, #candidates-app .search-results li:hover { background: var(--row-hover); color: var(--accent); }
+  #candidates-app .search-results li.none { color: var(--muted); cursor: default; }
   @media (max-width: 600px) { #candidates-app h1 { font-size: 24px; } #candidates-app select { min-width: 0; width: 100%; }
+    #candidates-app .search-box input { width: 100%; box-sizing: border-box; }
     #candidates-app .page > section, #candidates-app .page > details, #candidates-app .page > footer { padding: 14px; } }
   /* APP_CSS_END */
 </style>
@@ -157,6 +172,13 @@
 <div class="toolbar">
   <div class="inner">
     <div class="controls">
+      <!-- Candidate search (plans/00_refresh_handoff.md). Label and placeholder text: SEARCH_* in the script below. -->
+      <div class="search-box">
+        <label for="candidate-search"><span id="candidate-search-label"></span>
+          <input id="candidate-search" type="search" autocomplete="off" spellcheck="false" role="combobox"
+                 aria-autocomplete="list" aria-expanded="false" aria-controls="candidate-search-results"></label>
+        <ul class="search-results" id="candidate-search-results" role="listbox" hidden></ul>
+      </div>
       <label for="race-select">Race <select id="race-select"></select></label>
       <label for="window-select">Money raised <select id="window-select"></select></label>
     </div>
@@ -985,6 +1007,92 @@ function drawCommitteeTable() {
   ])));
 }
 
+// ----- candidate search (plans/00_refresh_handoff.md: "type a candidate's name, e.g. when you don't remember their
+// ward, and it opens the right race/page for that candidate") -----
+// Page text (approved by the user 2026-12-07).
+const SEARCH_LABEL_TEXT = "Find a candidate";
+const SEARCH_PLACEHOLDER_TEXT = "Type a name";
+const SEARCH_NO_MATCH_TEXT = "No candidate by that name";
+// How typed text matches a ballot name (both lowercased, accents removed, and split into words at anything that is
+// not a letter or digit, so "Gunn-Ward" is the words "gunn" and "ward", and "O'Shea" is "o" and "shea"):
+//   "word_start"  every typed word must be the START of some word in the name ("wil" finds WILLIE L. WILSON;
+//                 "son" does not).
+//   "substring"   every typed word may appear ANYWHERE in the name ("son" finds WILSON, JOHNSON, ...).
+const SEARCH_MATCH_RULE = "word_start";
+// Most names shown in the list at once (the list scrolls; typing more narrows it).
+const SEARCH_MAX_RESULTS = 20;  // user, 2026-12-07 (was 12)
+// Fewest typed characters before the list opens.
+const SEARCH_MIN_CHARACTERS = 1;  // user, 2026-12-07 (was 2)
+// Candidates no longer on the ballot list (row.off_list) are still found, with the same tag as elsewhere on the page.
+const SEARCH_INCLUDES_OFF_LIST = true;
+// Second filings by the same person (row.duplicate_filing_of) are left out, like the Summary table and money chart.
+const SEARCH_SKIPS_SECOND_FILINGS = true;
+// Order of the list: race order (Mayor, Clerk, Treasurer, Ward 1 ... 50, as in the Race picker), then ballot name.
+// Picking a name: switches the Race picker to that candidate's race (Money raised period unchanged) and scrolls to
+// the candidate's section, highlighted, as clicking a name in a table does (URL #race/window/candidate_id).
+
+// Lowercase, accents off (é -> e), split into words at anything that isn't a letter or digit.
+function searchWords(text) {
+  return text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+}
+function searchMatches(nameWords, typedWords) {
+  return typedWords.every((typed) => nameWords.some((word) =>
+    SEARCH_MATCH_RULE === "substring" ? word.includes(typed) : word.startsWith(typed)));
+}
+const SEARCH_CANDIDATES = DATA.candidates
+  .filter((row) => SEARCH_INCLUDES_OFF_LIST || !row.off_list)
+  .filter((row) => !(SEARCH_SKIPS_SECOND_FILINGS && row.duplicate_filing_of))
+  .map((row) => ({ row, words: searchWords(row.ballot_name_raw) }))
+  .sort((a, b) => Number(a.row.race_order) - Number(b.row.race_order) || a.row.ballot_name_raw.localeCompare(b.row.ballot_name_raw));
+
+function setUpCandidateSearch() {
+  const input = document.getElementById("candidate-search");
+  const list = document.getElementById("candidate-search-results");
+  document.getElementById("candidate-search-label").textContent = SEARCH_LABEL_TEXT;
+  input.placeholder = SEARCH_PLACEHOLDER_TEXT;
+  let matches = [];      // rows now in the list
+  let activeIndex = -1;  // the row picked with the arrow keys (-1 = none)
+
+  const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); activeIndex = -1; };
+  const choose = (row) => {
+    state.race = row.race_key; state.candidate = row.candidate_id;
+    raceSelect.value = state.race;
+    input.value = ""; close(); input.blur();  // cleared so the box doesn't look like a filter on the page
+    drawAll();  // redraws the race, writes the hash, scrolls to the candidate's section
+  };
+  const highlight = (index) => {
+    activeIndex = index;
+    [...list.children].forEach((item, i) => item.classList.toggle("active", i === index));
+    if (index >= 0) { list.children[index].scrollIntoView({ block: "nearest" }); input.setAttribute("aria-activedescendant", list.children[index].id); }
+    else input.removeAttribute("aria-activedescendant");
+  };
+  const update = () => {
+    const typed = input.value.trim();
+    if (typed.length < SEARCH_MIN_CHARACTERS) { close(); return; }
+    const typedWords = searchWords(typed);
+    matches = SEARCH_CANDIDATES.filter((entry) => searchMatches(entry.words, typedWords)).slice(0, SEARCH_MAX_RESULTS).map((entry) => entry.row);
+    list.replaceChildren(...(matches.length ? matches.map((row, index) => {
+      const item = element("li", {}, [...nameWithIncumbent(row), element("span", { className: "race", text: row.race_label })]);
+      item.id = "candidate-search-option-" + index;
+      item.setAttribute("role", "option");
+      // mousedown, not click: a click would first blur the box and close the list.
+      item.onmousedown = (event) => { event.preventDefault(); choose(row); };
+      return item;
+    }) : [element("li", { className: "none", text: SEARCH_NO_MATCH_TEXT })]));
+    list.hidden = false; input.setAttribute("aria-expanded", "true");
+    highlight(matches.length ? 0 : -1);  // first name is preselected, so Enter picks it
+  };
+  input.oninput = update;
+  input.onfocus = update;
+  input.onblur = close;
+  input.onkeydown = (event) => {
+    if (event.key === "ArrowDown" && matches.length) { event.preventDefault(); highlight((activeIndex + 1) % matches.length); }
+    else if (event.key === "ArrowUp" && matches.length) { event.preventDefault(); highlight((activeIndex - 1 + matches.length) % matches.length); }
+    else if (event.key === "Enter" && !list.hidden && activeIndex >= 0) { event.preventDefault(); choose(matches[activeIndex]); }
+    else if (event.key === "Escape") { close(); }
+  };
+}
+
 function drawAll() {
   writeHash(); drawSummaryTable(); drawMoneyChart(); drawCandidateTable(); drawSocialTable(); drawEndorsementTable(); drawCommitteeTable(); drawCards();
   document.querySelectorAll(".incumbent-legend").forEach((node) => {
@@ -1029,6 +1137,7 @@ windowSelect.value = state.window;
 raceSelect.onchange = () => { state.race = raceSelect.value; state.candidate = null; drawAll(); };
 windowSelect.onchange = () => { state.window = windowSelect.value; drawAll(); };
 window.addEventListener("hashchange", () => { readHash(); raceSelect.value = state.race; windowSelect.value = state.window; drawAll(); });
+setUpCandidateSearch();
 drawAll();
 // APP_SCRIPT_END
 </script>
