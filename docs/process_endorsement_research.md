@@ -24,8 +24,9 @@ and writes `last_run.csv` with `changed` = first / yes / no (compared on visible
 (`scripts/scan_endorsement_snapshots.py` → `data/endorsements/snapshot_name_leads.csv`: lines naming a
 candidate, plus every new line on candidate sites, in pages that changed). An `--only ID1,ID2` run writes
 `last_run_only.csv` and leaves `last_run.csv` as the last full run (`ONLY_RUN_RESULTS`).
-Change detection compares visible text, which has no image alt text: a page that adds only logos does
-not show as changed (seen 2026-12-07 on Fuentes' page). Pages that fail (403, bot wall, page drawn by script,
+Since 2026-12-07 the `.txt` ends with an image section (`IMAGE_ALT_TEXT`): one line per logo with its alt
+text, file name and link, so a page that adds only logos shows as changed, and logo lists can be read from
+the snapshot (quote them as `[image alt text: ...]` or by file name, and say so in `notes`). Pages that fail (403, bot wall, page drawn by script,
 Facebook/Instagram login) go to the Chrome lane: open them in Chrome, one at a time.
 
 ## 3. Entering rows: `data/endorsements/endorsements_manual.csv`

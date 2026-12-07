@@ -80,6 +80,23 @@ THIN_TEXT_CHARS = 300
 # Tags whose text is not "visible" page text.
 NON_VISIBLE_TAGS = ["script", "style", "noscript", "template", "svg"]
 
+# Image alt text in the saved .txt (added 2026-12-07, user). Endorsement lists are often logos only: on
+# 2026-12-07 Jessie Fuentes' page had added 6 logos (SEIU IL State Council, CFL, ...) since Nov 14 and the
+# fetcher said "unchanged", because visible text has no alt text. Options:
+#   "append_section" (default) - after the visible text, a section headed IMAGE_SECTION_HEADING with one line per
+#                                image: "[image alt text: ...] file: ... link: ..." (file = the image's file name,
+#                                URL-decoded; link = the enclosing <a href>, if any). The file name is there because
+#                                some sites (Squarespace) fill alt text in by script, so the raw HTML has alt="",
+#                                while the file name often names the endorser ("Anthony+Quezada+Political+Logo.png").
+#                                At the END, so quotes that join neighboring text lines (parsers) still match.
+#                                The change check (text sha256) then also sees added/removed logos.
+#   "off"                      - visible text only (the behavior before 2026-12-07).
+# First run after this change: every page with images shows changed = yes once (new section).
+IMAGE_ALT_TEXT = "append_section"
+IMAGE_SECTION_HEADING = "--- image alt text (added by fetch_endorsement_pages.py) ---"
+# Skip images that have neither alt text nor an enclosing link (spacers, decorations, photos): nothing to read.
+SKIP_IMAGES_WITHOUT_ALT_OR_LINK = True
+
 LAST_RUN_COLUMNS = ["source_id", "org_name", "url", "result", "http_status", "changed",
                     "try_chrome", "snapshot_file", "text_file", "text_chars", "error"]
 
@@ -118,13 +135,37 @@ def extension_for(content_type):
     return "bin"
 
 
+def image_lines(soup):
+    """One line per image: '[image alt text: ...] file: ... link: ...' (see IMAGE_ALT_TEXT)."""
+    lines = []
+    for image in soup.find_all("img"):
+        alt_text = " ".join((image.get("alt") or "").split())
+        link = image.find_parent("a")
+        href = (link.get("href") or "").strip() if link else ""
+        if SKIP_IMAGES_WITHOUT_ALT_OR_LINK and not alt_text and not href:
+            continue
+        # Lazy-loading sites put the real address in data-src; take the last path segment, without ?query.
+        source = image.get("src") or image.get("data-src") or ""
+        if source.startswith("data:"):
+            source = image.get("data-src") or ""
+        file_name = urllib.parse.unquote_plus(urllib.parse.urlparse(source).path.rsplit("/", 1)[-1])
+        lines.append(f"[image alt text: {alt_text}] file: {file_name} link: {href}")
+    return lines
+
+
 def visible_text(html_bytes):
-    """Page text a reader would see: non-visible tags dropped, one line per text block, blanks removed."""
+    """Page text a reader would see: non-visible tags dropped, one line per text block, blanks removed.
+    With IMAGE_ALT_TEXT = "append_section", image alt text and links follow in their own section."""
     soup = BeautifulSoup(html_bytes, "html.parser")
     for tag in soup(NON_VISIBLE_TAGS):
         tag.decompose()
-    lines = (line.strip() for line in soup.get_text("\n").splitlines())
-    return "\n".join(line for line in lines if line)
+    lines = [line.strip() for line in soup.get_text("\n").splitlines()]
+    text = "\n".join(line for line in lines if line)
+    if IMAGE_ALT_TEXT == "append_section":
+        extra_lines = image_lines(soup)
+        if extra_lines:
+            text += "\n" + IMAGE_SECTION_HEADING + "\n" + "\n".join(extra_lines)
+    return text
 
 
 def last_good_record(manifest, source_id):
