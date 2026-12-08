@@ -182859,3 +182859,7 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6727539	16892	1030894		ASA - Chicago Chapter		2026-12-04 00:00:00	1000	0	0			2250 E. Devon Ave Ste		Chicago	IL	60018     	1A							  	          	False		False
 6727540	16892	1030894		ASA - Chicago Chapter		2026-12-04 00:00:00	1000	0	0			2250 E. Devon Ave Ste		Chicago	IL	60018     	1A							  	          	False		False
 6727541	16892	1030894		Friends of Kim Dubuclet		2026-12-04 00:00:00	1000	0	0			1211 S Prairie Ave Apt 901		Chicago	IL	60605     	1A							  	          	False		False
+6727548	18308	1030900		Khouri	Ahlam	2026-12-01 00:00:00	1037.8	0	0	Director of Development	Chicago Housing Authority	440 N Mcclurg Crt	#322	Chicago	IL	60611     	1A							  	          	False		False
+6727549	18308	1030900		Malman	Steve	2026-12-01 00:00:00	1037.8	0	0	Lawyer	Malman Law	2624 Prince		Northbrook	IL	60062     	1A							  	          	False		False
+6727550	22816	1030901		Sutton	Kia	2026-12-03 00:00:00	1500	0	0	VP	BD Infrastructure Engineering Inc	1839 Ashland Ave		Evanston	IL	60201     	1A							  	          	False		False
+6727558	38831	1030906		La Caridad Clothing, Inc.		2026-12-06 00:00:00	1000	0	0			3039 N. Milwaukee Blvd.		Chicago	IL	60618     	1A							  	          	False		False

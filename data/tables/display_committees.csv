@@ -13,7 +13,7 @@ ALD-05-001,38925,Friends of Desmon Yancy,Candidate,A,candidate_sum,isbe_link,581
 ALD-05-001,39321,JCUA Votes,Political Action,A,slate_column,isbe_link,0.0,2026-09-30,0.0,5492.83,0.0,21145.17,23541.59,2023-01-01
 ALD-06-001,41290,Friends of Allyson,Candidate,A,candidate_sum,isbe_link,7857.34,2026-09-30,9000.0,20035.0,20035.0,20035.0,31540.0,2026-07-21
 ALD-06-003,38991,Friends of William Hall,Candidate,A,candidate_sum,isbe_link,921.52,2026-09-30,2500.0,7955.200000000001,1750.64,144517.01,450926.91000000003,2022-12-12
-ALD-07-001,22816,Friends of Greg Mitchell,Candidate,A,candidate_sum,isbe_link,178495.71,2026-09-30,27000.0,13800.0,500.0,87982.94,435754.81,2011-01-01
+ALD-07-001,22816,Friends of Greg Mitchell,Candidate,A,candidate_sum,isbe_link,178495.71,2026-09-30,28500.0,13800.0,500.0,87982.94,437254.81,2011-01-01
 ALD-07-001,32869,7th Ward New Democratic Organization,Political Party,F,candidate_sum,isbe_link,0.0,2018-08-02,0.0,,,,0.0,2017-04-01
 ALD-07-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
 ALD-07-002,41236,Friends Of Nate Pendleton,Candidate,A,candidate_sum,isbe_link,569.47,2026-09-30,0.0,1775.0,1675.0,1775.0,1995.0,2026-04-01
@@ -80,7 +80,7 @@ ALD-25-003,41174,The 25th Ward for Ian Watkins,Candidate,A,candidate_sum,isbe_li
 ALD-25-005,25956,Friends of Byron Sigcho Lopez,Candidate,A,candidate_sum,isbe_link,8133.94,2026-09-30,18500.0,53055.880000000005,39162.22,323448.14,1316628.6099999999,2014-04-01
 ALD-25-006,41298,Friends of Miguel Chacon,Candidate,A,candidate_sum,isbe_link,30375.0,2026-09-30,0.0,30375.0,30375.0,30375.0,31375.0,2026-07-21
 ALD-25-007,41208,Neighbors for Nubia,Candidate,A,candidate_sum,isbe_link,27704.19,2026-09-30,11300.0,54674.59,35359.95,54674.59,69554.13,2026-06-05
-ALD-26-001,38831,Friends of Jessie Fuentes,Candidate,A,candidate_sum,isbe_link,131704.52,2026-09-30,33085.0,174981.3,68622.0,416032.87,671634.09,2022-10-05
+ALD-26-001,38831,Friends of Jessie Fuentes,Candidate,A,candidate_sum,isbe_link,131704.52,2026-09-30,34085.0,174981.3,68622.0,416032.87,672634.09,2022-10-05
 ALD-26-002,34487,Friends for Angee Gonzalez Rodriguez,Candidate,F,candidate_sum,isbe_link,0.0,2024-01-22,0.0,,,38.68,30796.809999999998,2018-01-31
 ALD-27-001,40747,Friends of Walter Red Burnett,Candidate,A,candidate_sum,isbe_link,22139.73,2026-09-30,104000.0,220441.76,100469.76,406791.76,520747.89,2025-07-22
 ALD-27-003,41269,Citizens for Nathan F Cornell,Candidate,A,candidate_sum,isbe_link,26574.69,2026-09-30,13500.0,38005.0,38005.0,38005.0,52040.35,2026-07-07
@@ -160,7 +160,7 @@ MAYOR-00-005,19323,Citizens for Giannoulias,Candidate,A,candidate_sum,isbe_link,
 MAYOR-00-006,34198,Friends of Brandon Johnson,Candidate,A,candidate_sum,isbe_link,379471.57,2026-09-30,510700.0,407638.4,122980.36,1831343.04,16811833.9,2017-10-31
 MAYOR-00-006,39321,JCUA Votes,Political Action,A,slate_column,isbe_link,0.0,2026-09-30,0.0,5492.83,0.0,21145.17,23541.59,2023-01-01
 MAYOR-00-006,41580,Friends to Elect Brandon J. Johnson,Candidate,A,candidate_sum,name_only,,,0.0,,,,0.0,
-MAYOR-00-007,18308,Susana For Chicago,Candidate,A,candidate_sum,isbe_link,1728015.43,2026-09-30,219709.0,541688.43,276931.77,2284197.9,13008680.39,2011-01-01
+MAYOR-00-007,18308,Susana For Chicago,Candidate,A,candidate_sum,isbe_link,1728015.43,2026-09-30,221784.6,541688.43,276931.77,2284197.9,13010755.99,2011-01-01
 MAYOR-00-007,34953,Susana Mendoza For Mayor,Candidate,F,candidate_sum,isbe_link,0.0,2023-07-25,0.0,,,0.0,3288813.4899999998,2018-11-14
 MAYOR-00-008,41265,Lisa Nee for Chicago,Candidate,A,candidate_sum,isbe_link,50697.51,2026-09-30,0.0,89324.26,89324.26,89324.26,139324.26,2026-07-08
 MAYOR-00-009,41442,Quinlan for Chicago,Candidate,A,candidate_sum,isbe_link,204215.29,2026-09-30,24500.0,282431.0,282431.0,282431.0,306931.0,2026-07-01
