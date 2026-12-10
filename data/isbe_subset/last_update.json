@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-08T04:04:02Z",
+ "started_at": "2026-12-10T05:35:08Z",
  "new_committee_rows": "add_recent_rows",
  "not_covered_committees": [],
  "last_full_pull_at": "2026-12-02T04:56:33Z",
@@ -7,42 +7,42 @@
   {
    "file": "Receipts.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/Receipts.txt",
-   "server_bytes": 1065726124,
-   "last_modified": "Mon, 07 Dec 2026 14:15:01 GMT",
-   "compare_requests": 16,
+   "server_bytes": 1065840040,
+   "last_modified": "Wed, 09 Dec 2026 14:14:59 GMT",
+   "compare_requests": 17,
    "result": "updated",
-   "kept_from_offset": 976000000,
-   "downloaded_bytes": 89726124,
-   "lines_dropped": 43808,
-   "lines_added": 43812,
-   "kept_lines": 182864
+   "kept_from_offset": 1041000000,
+   "downloaded_bytes": 24840040,
+   "lines_dropped": 16774,
+   "lines_added": 16871,
+   "kept_lines": 182961
   },
   {
    "file": "FiledDocs.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/FiledDocs.txt",
-   "server_bytes": 143097978,
-   "last_modified": "Mon, 07 Dec 2026 14:13:59 GMT",
+   "server_bytes": 143118416,
+   "last_modified": "Wed, 09 Dec 2026 14:13:58 GMT",
    "compare_requests": 14,
    "result": "updated",
-   "kept_from_offset": 126000000,
-   "downloaded_bytes": 17097978,
-   "lines_dropped": 4468,
-   "lines_added": 4471,
-   "kept_lines": 14409
+   "kept_from_offset": 132000000,
+   "downloaded_bytes": 11118416,
+   "lines_dropped": 3319,
+   "lines_added": 3342,
+   "kept_lines": 14432
   },
   {
    "file": "D2Totals.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/D2Totals.txt",
-   "server_bytes": 59195158,
-   "last_modified": "Mon, 07 Dec 2026 14:10:12 GMT",
+   "server_bytes": 59198512,
+   "last_modified": "Wed, 09 Dec 2026 14:10:13 GMT",
    "compare_requests": 13,
    "result": "updated",
-   "kept_from_offset": 53000000,
-   "downloaded_bytes": 6195158,
-   "lines_dropped": 1248,
-   "lines_added": 1248,
+   "kept_from_offset": 55000000,
+   "downloaded_bytes": 4198512,
+   "lines_dropped": 875,
+   "lines_added": 875,
    "kept_lines": 4366
   }
  ],
- "finished_at": "2026-12-08T04:16:00Z"
+ "finished_at": "2026-12-10T05:40:08Z"
 }

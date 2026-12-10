@@ -1,4 +1,4 @@
-# Refresh check 2026-12-08T04:16:07Z
+# Refresh check 2026-12-10T05:40:21Z
 
 **Hard checks passed**; page changed: True
 
@@ -8,10 +8,10 @@
 
 ## Soft warnings
 
-- none
+- 1 Candidate List flag(s) for you in data/candidates/candidate_list_flags.csv (page not changed for them)
 
 ## Info
 
-- ISBE Receipts.txt: updated, 89,726,124 bytes downloaded
-- ISBE FiledDocs.txt: updated, 17,097,978 bytes downloaded
-- ISBE D2Totals.txt: updated, 6,195,158 bytes downloaded
+- ISBE Receipts.txt: updated, 24,840,040 bytes downloaded
+- ISBE FiledDocs.txt: updated, 11,118,416 bytes downloaded
+- ISBE D2Totals.txt: updated, 4,198,512 bytes downloaded
