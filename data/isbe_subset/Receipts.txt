@@ -182960,3 +182960,37 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6728259	38831	1031035		Aces Liquor & Tap		2026-12-09 00:00:00	6500	0	0			4441 W. Armitage Ave.		Chicago	IL	60639     	1A							  	          	False		False
 6728260	38831	1031035		SEIU Healthcare IL IN PAC		2026-12-09 00:00:00	10000	0	0			2229 South Halsted St		Chicago	IL	60608     	2A							  	          	False		False
 6728261	38831	1031035		2958 Boulevard, LLC (DBA Humbolt Haus)		2026-12-09 00:00:00	1000	0	0			2958 W. North Ave.		Chicago	IL	60647     	1A							  	          	False		False
+6728275	41192	1031052	1031052-1	Wilson	Willie	2026-12-09 00:00:00	300000	0	300000	Founder/CEO	Omar Supplies LLC	363 E. Wacker Drive	Suite 4906	Chicago	IL	60601     	3A		Wilson	Willie	363 E. Wacker Drive	Suite 4906	Chicago	IL	60601     	False		False
+6728276	14556	1031053		FRIENDS OF ROBERT BOB RITA		2026-12-08 00:00:00	2000	0	0			2030 HIGH STREET		BLUE ISLAND	IL	60406     	2A							  	          	False		False
+6728284	40800	1031061		Kiley	Roger	2026-12-09 00:00:00	1500	0	0	Not Employed	Not Employed	130 N Garland Ct	#4904	Chicago	IL	60602     	1A							  	          	False		False
+6728285	40800	1031061		Cole	Brian	2026-12-09 00:00:00	5000	0	0	Doctor	Midwest Orthopedics at Rush	2706 N Paulina Street		Chicago	IL	60614-1020	1A							  	          	False		False
+6728299	34202	1031066		SEIU HealthCare IL IN PAC		2026-12-09 00:00:00	10000	0	0			HCII PAC	2229 S Halsted St	Chicago	IL	60608     	2A							  	          	False		False
+6728300	38831	1031067		Barabakh	Andriy	2026-12-09 00:00:00	1000	0	0	General Contractor	Vam Development Inc.	2637 W. Haddon Ave.	Apt. 1	Chicago	IL	60622     	1A							  	          	False		False
+6728303	38916	1031070		Advantage Acura of Naperville		2026-12-08 00:00:00	7500	0	0			2275 Aurora Ave.		Naperville	IL	60540     	1A							  	          	False		False
+6728306	38916	1031072		BP Amoco Gas Station		2026-12-09 00:00:00	1000	0	0			342 E. 35th Street		Chicago	IL	60616     	1A							  	          	False		False
+6728307	34692	1031073		Eugene L. Griffin & Associates, Ltd.		2026-12-09 00:00:00	1000	1000	0			29 N Wacker Dr	Ste 650	Chicago	IL	60606-3215	1A							  	          	False		False
+6728308	34692	1031073		Kennedy Jr.	Terrence	2026-12-09 00:00:00	1000	1000	0	Attorney	Self	180 N La Salle St	Ste 2650	Chicago	IL	60601-2710	1A							  	          	False		False
+6728309	34692	1031073		Steven B. Pearlman Trust D/T/D 4-21-2006		2026-12-09 00:00:00	1000	1000	0			350 W Hubbard St	Ste 630	Chicago	IL	60654-6937	1A							  	          	False		False
+6728310	34692	1031073		Neighborhood Building Owners Alliance Political Action Committee		2026-12-09 00:00:00	2500	2500	0			4801 W Peterson Ave		Chicago	IL	60646-5713	2A							  	          	False		False
+6728326	40747	1031076		Ting	Wayne	2026-12-08 00:00:00	7300	0	0	CEO	Lime Co.	47 Thundercloud Rd.		Sante Fe	NM	87506     	1A							  	          	False		False
+6728327	40747	1031076		Segal	Jonathan	2026-12-08 00:00:00	2500	0	0	Retail	Self	8200 Hawthorne Ave.		Miami Beach	FL	33141     	1A							  	          	False		False
+6728328	40747	1031076		Segal	Jonathan	2026-12-08 00:00:00	2500	0	0	Retail	Self	8200 Hawthorne Ave.		Miami Beach	FL	33141     	1A							  	          	False		False
+6728329	40747	1031076		Swann	Robin	2026-12-08 00:00:00	6000	0	0	Not employed	Not employed	1040 N. Lake Street		Chicago	IL	60611     	1A							  	          	False		False
+6728330	40747	1031076		Airbnb		2026-12-08 00:00:00	1500	0	0			888 Brandon St.	46th Floor	San Fransciso	CA	94103     	1A							  	          	False		False
+6728331	40747	1031076		UTR E & R Towing, Inc.		2026-12-08 00:00:00	1000	0	0			1625 S. Crawford Ave.		Markham	IL	60426     	1A							  	          	False		False
+6728332	40747	1031076		Live Nation Worldwide, Inc.		2026-12-08 00:00:00	1000	0	0			9348 Civic Center Dr.		Beverly Hills	CA	90210     	1A							  	          	False		False
+6728333	40747	1031076		T-Mobile		2026-12-08 00:00:00	1000	0	0			12920 SE 38th Street		Bellevue	WA	98006-1350	1A							  	          	False		False
+6728334	40747	1031076		Distillers Distributing Company		2026-12-08 00:00:00	1000	0	0			680 North Lake Shore Dr.	Suite 1900	Chicago	IL	60611-3084	1A							  	          	False		False
+6728335	40747	1031076		Reinsdorf	Michael & Nancy	2026-12-08 00:00:00	1000	0	0	Owner	Chicago Bulls LP	695 Birch Road		Glencoe	IL	60022     	1A							  	          	False		False
+6728336	40747	1031076		Jackson	Akeem	2026-12-08 00:00:00	2500	0	0	Senior Relationship Manager	Northern Trust Bank	1415 N Halsted St, Apt 25		Chicago	IL	60642     	1A							  	          	False		False
+6728340	38925	1031080		LIUNA Chicago Laborers' District Council		2026-12-09 00:00:00	5000	0	0			999 McClintock Dr	Sute 300	Burr Rdige	IL	60527     	2A							  	          	False		False
+6728341	38925	1031080		SEIU HealthCare IL IN PAC		2026-12-09 00:00:00	10000	0	0			2229 S Halsted		Chicago	IL	60608     	2A							  	          	False		False
+6728342	38925	1031080		Citizens for Marty Quinn		2026-12-09 00:00:00	1000	0	0			6500 S Pulaski		Chicago	IL	60629     	2A							  	          	False		False
+6728571	40942	1031087		Zucker	Boruch	2026-12-07 00:00:00	1500	0	0	Real estate	Self	1364 E. 4th Street		Brooklyn	NY	11230     	1A							  	          	False		False
+6728572	40942	1031087		Lawlors Bar MTG Inc.		2026-12-09 00:00:00	5000	0	0			3908 W. 111th St		Chicago	IL	60655     	1A							  	          	False		False
+6728573	40942	1031087		Vrdolyak Law Group, LLC		2026-12-09 00:00:00	5000	0	0			9618 S. Commercial Ave		Chicago	IL	60617     	1A							  	          	False		False
+6728614	38605	1031106		Patel	Nick	2026-12-09 00:00:00	1000	0	0	Owner	Self	1355 W Devon Ave		Chicago	IL	60660     	1A							  	          	False		False
+6728615	38605	1031106		Sebacher	Jason	2026-12-09 00:00:00	1000	0	0	Publisher	Self	1303 W. Norwood St.		Chicago	IL	60660     	1A							  	          	False		False
+6728619	23100	1031109	1031109-1	Earls	Carmelita	2026-12-10 00:00:00	10000	0	10000		RETIRED	37 N. Long Ave		Chicago	IL	60644-3224	3A		Earls	Carmelita	37 N. Long Ave		Chicago	IL	60644-3224	False		False
+6728630	41550	1031118		Barr	Sanford	2026-12-10 00:00:00	1000	0	0			25 E Washington St		Chicago	IL	60602     	1A							  	          	False		False
+6728632	40747	1031120		Teamster Volunteers In Politics		2026-12-10 00:00:00	1000	0	0			160 Market Street		Willow Springs	IL	60480     	2A							  	          	False		False
