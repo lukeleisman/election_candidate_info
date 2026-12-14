@@ -182994,3 +182994,33 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6728619	23100	1031109	1031109-1	Earls	Carmelita	2026-12-10 00:00:00	10000	0	10000		RETIRED	37 N. Long Ave		Chicago	IL	60644-3224	3A		Earls	Carmelita	37 N. Long Ave		Chicago	IL	60644-3224	False		False
 6728630	41550	1031118		Barr	Sanford	2026-12-10 00:00:00	1000	0	0			25 E Washington St		Chicago	IL	60602     	1A							  	          	False		False
 6728632	40747	1031120		Teamster Volunteers In Politics		2026-12-10 00:00:00	1000	0	0			160 Market Street		Willow Springs	IL	60480     	2A							  	          	False		False
+6728641	38916	1031125		Redd	Ron	2026-12-10 00:00:00	1000	0	0	Not Employed	Not Employed	4458 S. Oakenwald		Chicago	IL	60653     	1A							  	          	False		False
+6728647	34345	1031128		Compass Health Center		2026-12-09 00:00:00	1000	1000	0			60 Revere Dr		Northbrook	IL	60062-1563	1A							  	          	False		False
+6728653	41290	1031132	1031132-1	Scrutchens	Allyson	2026-12-07 00:00:00	10000	0	10000	CEO	Forward Planning	7015 S. King Drive	2nd Floor	Chicago	IL	60637     	3A		Scrutchens	Allyson	7015 S. King Drive	2nd Floor	Chicago	IL	60637     	False		False
+6728654	38561	1031133		Chicago Land Operators Joint Labor Management PAC		2026-12-11 00:00:00	2500	0	0			6200 Joliet Rd		Countryside	IL	60525     	2A							  	          	False		False
+6728655	41238	1031135		Block	Christopher	2026-12-09 00:00:00	1035.25	1035.25	0	Retired	Retired	3500 N Lake Shore Dr		Chicago	IL	60657-1815	1A							  	          	False		False
+6728665	41523	1031143		Jakovljevic	Victor	2026-11-12 00:00:00	2500	0	0	founder	V3 Development group	1400 Park Ave		River Forest	IL	60305     	1A							  	          	False		False
+6728666	41523	1031143		A City That Works Pac		2026-11-27 00:00:00	5000	0	0			1745 w Cornelia Ave		Chicago	IL	60657     	2A							  	          	False		False
+6728667	41523	1031143	1031143-1	Morgan	James	2026-10-27 00:00:00	1800	0	1800	retired	retired	2016 N Nordica		Chicago	IL	60707     	3A		Morgan	James	2016 N Nordica		Chicago	IL	60707     	False		False
+6728674	22816	1031150		Townsend	Stuart	2026-12-08 00:00:00	1000	0	0			911 S Mill St		Aspen	CO	81611     	1A							  	          	False		False
+6728677	34198	1031153		Cisneros	Rebeca	2026-12-07 00:00:00	1000	1350	0	Not Employed	Not Employed	3246 S Hamlin Ave		Chicago	IL	60623-4909	1A							  	          	False		False
+6728678	34198	1031153		Decotiis	Michael	2026-12-07 00:00:00	3000	3000	0	Managing Partner	Decotiis Doyle LLP	531 Dorchester Dr		River Vale	NJ	07675-6158	1A							  	          	False		False
+6728679	34198	1031153		Fields	Scott	2026-12-07 00:00:00	2000	2000	0	President	Daybreak Express, Inc.	500 Avenue P		Newark	NJ	07105-4802	1A							  	          	False		False
+6728680	34198	1031153		Kapitan	Rima	2026-12-07 00:00:00	2000	2000	0	Attorney	Kapitan Gomaa Law	6061 N Kostner Ave		Chicago	IL	60646-5062	1A							  	          	False		False
+6728681	34198	1031153		Lembo	Armand	2026-12-07 00:00:00	1000	1000	0	President	Lemcor, Inc.	170 Frelinghuysen Ave		Newark	NJ	07114-1614	1A							  	          	False		False
+6728682	34198	1031153		Morris	Siree	2026-12-07 00:00:00	1000	1000	0	Managing Partner	MCI Property Management, LLC	136 Tiffany Blvd	Apt 335	Newark	NJ	07104-2471	1A							  	          	False		False
+6728683	34198	1031153		Oladapo	Dele	2026-12-07 00:00:00	1000	1000	0	Chief Operating Officer	BizGroPartners	6 Hilltop Pl		Montclair	NJ	07042-3100	1A							  	          	False		False
+6728684	34198	1031153		Soliman	Mona	2026-12-07 00:00:00	1000	1000	0	Director of Operations	Mayor Transportation	100 Park Ave	Apt PH1D	Fort Lee	NJ	07024-3812	1A							  	          	False		False
+6728696	40800	1031162		Alexander	James L	2026-12-10 00:00:00	3000	0	0	Attorney	Alexander & Alexander	208 S LaSalle	Suite 1660	Chicago	IL	60604-1226	1A							  	          	False		False
+6728697	40800	1031162		Spector	David	2026-12-10 00:00:00	1000	0	0	Partner	ArendtFox Schiff LLP	1418 N Lake Shore Drive Unit 10		Chicago	IL	60610     	1A							  	          	False		False
+6728710	41550	1031166		Rothner	Eric	2026-12-11 00:00:00	5000	0	0	Executive	Hunter Management	2201 Main Street		Evanston	IL	60202     	1A							  	          	False		False
+6728712	40876	1031168		Krauss	Brian	2026-12-10 00:00:00	2500	0	0	Not Employed	Not Employed	235 N Addison Ave.		Elmhurst	IL	60126     	1A							  	          	False		False
+6728713	40876	1031168		Smith	Shane	2026-12-09 00:00:00	1000	0	0	Marketing	Home Chef	306 Anthony St		Glen Ellyn	IL	60137     	1A							  	          	False		False
+6728714	26000	1031169		Reyes	Eduardo	2026-12-11 00:00:00	2500	0	0		Illinois State Police	2241 W. 23rd PL.		Chicago	IL	60608     	1A							  	          	False		False
+6728715	26000	1031169		Dolce Arte		2026-12-11 00:00:00	1000	0	0			3622 S. Morgan St.		Chicago	IL	60609     	1A							  	          	False		False
+6728785	38831	1031173		Masters	Sean	2026-12-11 00:00:00	1000	0	0	Real Estate	Self Employed	PO Box 15339		Chicago	IL	60615     	1A							  	          	False		False
+6728793	41043	1031177		Sidebar Advising LLC		2026-12-07 00:00:00	2500	0	0			2110 Vinewood Blvd		Ann Arbor	MI	48104     	1A							  	          	False		False
+6728794	41043	1031177		Meier	Steven	2026-12-07 00:00:00	1000	0	0	Attorney	Seyfarth Shaw	2141 W. Le Moyne Street		Chicago	IL	60622     	1A							  	          	False		False
+6728795	41043	1031177		Naccarato	Clay	2026-12-07 00:00:00	1000	0	0	Private Equity	Molto Capital	525 W Maple Street		Hinsdale	IL	60521     	1A							  	          	False		False
+6728800	15622	1031179		Liuna Chgo Laborers' District Council PAC		2026-12-10 00:00:00	25000	0	0			999 McClintock Dr #300		Burr Ridge	IL	60527     	2A							  	          	False		False
+6728801	15622	1031179		Walnut Street Properties Inc		2026-12-10 00:00:00	1000	0	0			1639 W Walnut St		Chicago	IL	60612     	1A							  	          	False		False
