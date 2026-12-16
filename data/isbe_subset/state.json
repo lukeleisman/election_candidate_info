@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1065934068,
-   "last_modified": "Sun, 13 Dec 2026 14:15:20 GMT",
+   "server_bytes": 1065958947,
+   "last_modified": "Tue, 15 Dec 2026 14:14:57 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1238,17 +1238,17 @@
     "46f66ee20c0a5c41",
     "abc65bf9b37b440a",
     "3ee699e10eb72449",
-    "665e575742e406af",
-    "9cf3125616014266"
+    "03fa8d2c0c9e7053",
+    "d15724bdebad76d3"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-14T05:33:51Z",
-   "kept_lines": 183025
+   "updated_at": "2026-12-16T07:21:50Z",
+   "kept_lines": 183046
   },
   "FiledDocs.txt": {
-   "server_bytes": 143143269,
-   "last_modified": "Sun, 13 Dec 2026 14:14:01 GMT",
+   "server_bytes": 143155150,
+   "last_modified": "Tue, 15 Dec 2026 14:13:55 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1390,19 +1390,19 @@
     "9135d7d91bdf2151",
     "069e8db854353dad",
     "464f52562749be59",
-    "f907a6eb00d0f25e",
-    "ffcbe628a28c2fe6",
-    "6c7e4187fdc2cf1d",
-    "43c363465191dcfa"
+    "df5280efef8606ec",
+    "3f176fa6c5873c82",
+    "2583f2246f4f24be",
+    "fc5e0903be8346b3"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-14T05:34:41Z",
-   "kept_lines": 14463
+   "updated_at": "2026-12-16T07:22:31Z",
+   "kept_lines": 14475
   },
   "D2Totals.txt": {
-   "server_bytes": 59200705,
-   "last_modified": "Sun, 13 Dec 2026 14:10:12 GMT",
+   "server_bytes": 59201750,
+   "last_modified": "Tue, 15 Dec 2026 14:10:13 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1463,11 +1463,11 @@
     "f979b5b1debbaabd",
     "99023a8a03f5089d",
     "d17f895c4271ff86",
-    "c1493e4a6885f5cd"
+    "1d3b12673cba7412"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-14T05:35:10Z",
+   "updated_at": "2026-12-16T07:22:55Z",
    "kept_lines": 4366
   }
  },

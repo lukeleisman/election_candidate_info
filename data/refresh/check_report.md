@@ -1,4 +1,4 @@
-# Refresh check 2026-12-14T05:35:21Z
+# Refresh check 2026-12-16T07:23:07Z
 
 **Hard checks passed**; page changed: True
 
@@ -13,6 +13,6 @@
 
 ## Info
 
-- ISBE Receipts.txt: updated, 21,934,068 bytes downloaded
-- ISBE FiledDocs.txt: updated, 5,143,269 bytes downloaded
-- ISBE D2Totals.txt: updated, 2,200,705 bytes downloaded
+- ISBE Receipts.txt: updated, 2,958,947 bytes downloaded
+- ISBE FiledDocs.txt: updated, 4,155,150 bytes downloaded
+- ISBE D2Totals.txt: updated, 1,201,750 bytes downloaded

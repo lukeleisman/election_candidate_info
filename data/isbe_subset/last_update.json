@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-14T05:31:17Z",
+ "started_at": "2026-12-16T07:21:12Z",
  "new_committee_rows": "add_recent_rows",
  "not_covered_committees": [],
  "last_full_pull_at": "2026-12-02T04:56:33Z",
@@ -7,42 +7,42 @@
   {
    "file": "Receipts.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/Receipts.txt",
-   "server_bytes": 1065934068,
-   "last_modified": "Sun, 13 Dec 2026 14:15:20 GMT",
+   "server_bytes": 1065958947,
+   "last_modified": "Tue, 15 Dec 2026 14:14:57 GMT",
    "compare_requests": 17,
    "result": "updated",
-   "kept_from_offset": 1044000000,
-   "downloaded_bytes": 21934068,
-   "lines_dropped": 15632,
-   "lines_added": 15662,
-   "kept_lines": 183025
+   "kept_from_offset": 1063000000,
+   "downloaded_bytes": 2958947,
+   "lines_dropped": 3447,
+   "lines_added": 3468,
+   "kept_lines": 183046
   },
   {
    "file": "FiledDocs.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/FiledDocs.txt",
-   "server_bytes": 143143269,
-   "last_modified": "Sun, 13 Dec 2026 14:14:01 GMT",
+   "server_bytes": 143155150,
+   "last_modified": "Tue, 15 Dec 2026 14:13:55 GMT",
    "compare_requests": 14,
    "result": "updated",
-   "kept_from_offset": 138000000,
-   "downloaded_bytes": 5143269,
-   "lines_dropped": 1922,
-   "lines_added": 1938,
-   "kept_lines": 14463
+   "kept_from_offset": 139000000,
+   "downloaded_bytes": 4155150,
+   "lines_dropped": 1724,
+   "lines_added": 1736,
+   "kept_lines": 14475
   },
   {
    "file": "D2Totals.txt",
    "url": "https://www.elections.il.gov/CampaignDisclosureDataFiles/D2Totals.txt",
-   "server_bytes": 59200705,
-   "last_modified": "Sun, 13 Dec 2026 14:10:12 GMT",
+   "server_bytes": 59201750,
+   "last_modified": "Tue, 15 Dec 2026 14:10:13 GMT",
    "compare_requests": 13,
    "result": "updated",
-   "kept_from_offset": 57000000,
-   "downloaded_bytes": 2200705,
-   "lines_dropped": 520,
-   "lines_added": 520,
+   "kept_from_offset": 58000000,
+   "downloaded_bytes": 1201750,
+   "lines_dropped": 343,
+   "lines_added": 343,
    "kept_lines": 4366
   }
  ],
- "finished_at": "2026-12-14T05:35:12Z"
+ "finished_at": "2026-12-16T07:22:57Z"
 }

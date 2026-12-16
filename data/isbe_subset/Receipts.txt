@@ -182996,7 +182996,7 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6728632	40747	1031120		Teamster Volunteers In Politics		2026-12-10 00:00:00	1000	0	0			160 Market Street		Willow Springs	IL	60480     	2A							  	          	False		False
 6728641	38916	1031125		Redd	Ron	2026-12-10 00:00:00	1000	0	0	Not Employed	Not Employed	4458 S. Oakenwald		Chicago	IL	60653     	1A							  	          	False		False
 6728647	34345	1031128		Compass Health Center		2026-12-09 00:00:00	1000	1000	0			60 Revere Dr		Northbrook	IL	60062-1563	1A							  	          	False		False
-6728653	41290	1031132	1031132-1	Scrutchens	Allyson	2026-12-07 00:00:00	10000	0	10000	CEO	Forward Planning	7015 S. King Drive	2nd Floor	Chicago	IL	60637     	3A		Scrutchens	Allyson	7015 S. King Drive	2nd Floor	Chicago	IL	60637     	False		False
+6728653	41290	1031132	1031132-1	Scrutchens	Allyson	2026-12-07 00:00:00	10000	0	10000	CEO	Forward Planning	Redaction Requested					3A		Scrutchens	Allyson	7015 S. King Drive	2nd Floor	Chicago	IL	60637     	False		True
 6728654	38561	1031133		Chicago Land Operators Joint Labor Management PAC		2026-12-11 00:00:00	2500	0	0			6200 Joliet Rd		Countryside	IL	60525     	2A							  	          	False		False
 6728655	41238	1031135		Block	Christopher	2026-12-09 00:00:00	1035.25	1035.25	0	Retired	Retired	3500 N Lake Shore Dr		Chicago	IL	60657-1815	1A							  	          	False		False
 6728665	41523	1031143		Jakovljevic	Victor	2026-11-12 00:00:00	2500	0	0	founder	V3 Development group	1400 Park Ave		River Forest	IL	60305     	1A							  	          	False		False
@@ -183024,3 +183024,24 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6728795	41043	1031177		Naccarato	Clay	2026-12-07 00:00:00	1000	0	0	Private Equity	Molto Capital	525 W Maple Street		Hinsdale	IL	60521     	1A							  	          	False		False
 6728800	15622	1031179		Liuna Chgo Laborers' District Council PAC		2026-12-10 00:00:00	25000	0	0			999 McClintock Dr #300		Burr Ridge	IL	60527     	2A							  	          	False		False
 6728801	15622	1031179		Walnut Street Properties Inc		2026-12-10 00:00:00	1000	0	0			1639 W Walnut St		Chicago	IL	60612     	1A							  	          	False		False
+6728825	41188	1031192		Meyerson	Nancy	2026-12-01 00:00:00	1000	0	0	Not Employed	Not Employed	833 West Gunnison Street		Chicago	IL	60640     	5A	Consulting	Meyerson	Nancy	833 West Gunnison Street		Chicago	IL	60640     	False		False
+6728826	41188	1031192		Counting House Bookkeeping, LLC		2026-12-13 00:00:00	1201.02	0	0			6252 N Lakewood Ave		Chicago	IL	60660     	5A	Accounting fees	Counting House Bookkeeping, LLC		6252 N Lakewood Ave		Chicago	IL	60660     	False		False
+6728827	41188	1031192		Postilion	Catherine	2026-12-01 00:00:00	1200	0	0	Attorney	Self Employed	1055 W Bryn Mawr Ave	Ste G	Chicago	IL	60660     	5A	Headquarters rent	Postilion	Catherine	1055 W Bryn Mawr Ave	Ste G	Chicago	IL	60660     	False		False
+6728844	16892	1031197		Lake Front Citgo		2026-12-13 00:00:00	1000	0	0			437 E. Pershing Rd		Chicago	IL	60653     	1A							  	          	False	USA	False
+6728845	16892	1031197		Sports Betting Alliance		2026-12-13 00:00:00	5000	0	0			5109 82nd St		Lubbock	TX	79424     	1A							  	          	False		False
+6728846	16892	1031197		LR Management Company LLC		2026-12-13 00:00:00	1500	0	0			350 West Hubbard Ste 300		Chicago	IL	60654     	1A							  	          	False		False
+6728847	16892	1031197		Redevelopment Services		2026-12-13 00:00:00	2500	0	0			P.O Box 53332		Chicago	IL	60653     	1A							  	          	False		False
+6728868	38699	1031218		John Bucksbaum Revocable Trust		2026-12-14 00:00:00	1000	0	0			One North Franklin St	Suite 625	Chicago	IL	60606     	1A							  	          	False		False
+6728869	38699	1031218		FedEx Corporation		2026-12-14 00:00:00	1000	0	0			942 South Shady Grove Rd		Memphis	TN	38120     	1A							  	          	False		False
+6728870	38699	1031218		El Bar		2026-12-14 00:00:00	1500	0	0			3209 N Halsted St		Chicago	IL	60657     	1A							  	          	False		False
+6728874	38706	1031225		Patel	Sanjaykumar	2026-12-12 00:00:00	1000	0	0			5835 W. Fullerton		Chicago	IL	60639     	1A							  	          	False		False
+6728884	38831	1031229		Dejuras	Jamie	2026-12-14 00:00:00	2500	0	0	Business Owner	Self Employed	131 Woodstock Ave.		Clarendon Hills	IL	60514     	1A							  	          	False		False
+6728885	38831	1031229		Szterlus	Alicja & Julia	2026-12-14 00:00:00	1000	0	0	Owners	Happy Cracovia Lounge	7704 W. Strong St.		Norridge	IL	60706-3313	1A							  	          	False		False
+6728891	34202	1031231		Teamsters Local Union No. 700 PAC		2026-12-14 00:00:00	1000	0	0			1300 West Higgins Road	Suite 301	Park Ridge	IL	60048     	2A							  	          	False		False
+6728892	34202	1031231		Honn	Thomas	2026-12-14 00:00:00	1000	0	0	Not Employed	Not Employed	1949 W Estes		Chicago	IL	60626     	1A							  	          	False		False
+6728925	18308	1031241		Shukurova	Nelly	2026-12-08 00:00:00	1037.8	0	0	Business Owner	Info Max Inc	2760 Forgue Dr	Suite 104	Naperville	IL	60564     	1A							  	          	False		False
+6728926	18308	1031242		Carlins	David	2026-12-10 00:00:00	85000	0	0	President	Magellan Development Group LLC	363 E Wacker Drive	Unit 6806	Chicago	IL	60601     	1A							  	          	False		False
+6728928	38991	1031244		Chicago Teachers Union PAC		2026-12-11 00:00:00	20000	0	0			1901 W Carroll Ave, 3rd Floor		Chicago	IL	60612     	2A							  	          	False		False
+6728929	38706	1031245		SEIU IL Council PAC Fund Operating Account		2026-12-14 00:00:00	20000	0	0			2229 S Halsted St		Chicago	IL	60608     	2A							  	          	False		False
+6728933	34777	1031249		Teamsters  Local 700 PAC		2026-12-09 00:00:00	1000	0	0			1300 West Higgins Rd	Suite 301	Park Ridge	IL	60048     	2A							  	          	False		False
+6728935	41257	1031252		Harvey	Ben	2026-12-11 00:00:00	1000	0	0	Full-stack Web Developer	Coates Group	429 W Roscoe St	Unit 202	Chicago	IL	60657     	1A							  	          	False		False
