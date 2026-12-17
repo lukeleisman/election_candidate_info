@@ -13193,7 +13193,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1012862	41265	  	Statement of Organization	False		2	  	    			S	2026-07-08 12:07:25	D													False		False
 1012874	34202	  	Quarterly	False		9	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-08 12:38:47	I	IDIS3	DeSelm	Karri										False		False
 1012897	34777	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-08 13:54:11	I	IDIS3	Flores	Areli										True		False
-1012940	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-08 15:20:54.180000000	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
+1012940	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-08 15:20:54	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
 1012995	19323	  	A-1	False		13	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-08 18:00:39.153000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren	Suite 105	Chicago	IL	60607			True		False
 1012999	19323	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-08 18:15:41.670000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren	Suite 105	Chicago	IL	60607			True		False
 1013020	25937	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-08 21:57:38.617000000	I	IDIS3	Taliaferro	Christopher										True		False
@@ -13272,7 +13272,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1015309	39065	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 10:28:13	I	IDIS3	Bedolla	Cristal	Bedolla	Cristal	2643 W 25th st, Apt 1		Chicago	IL	60608			False		False
 1015316	41149	  	Quarterly	True		13	  	    	2026-04-16 00:00:00	2026-06-30 00:00:00	S	2026-07-15 10:39:51	I	IDIS3	Caputo	Joseph	Caputo	Joseph	503 N Maple St		Prospect Heights	IL	60070			False	Amended Section B Expenditures for a $3.05 Bank Charge	False
 1015343	38623	  	Quarterly	False		9	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:04:32	I	IDIS3	Conway	Bill	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
-1015365	41174	  	Quarterly	False		3	  	    	2026-05-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:20:54.953000000	I	IDIS3	Larkin	Luke	Larkin	Luke	2304 W 21st St	Apt 3	Chicago	IL	60608			False		False
+1015365	41174	  	Quarterly	False		3	  	    	2026-05-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:20:54	I	IDIS3	Larkin	Luke	Larkin	Luke	2304 W 21st St	Apt 3	Chicago	IL	60608			False		False
 1015380	38699	  	Quarterly	False		20	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:32:38	I	IDIS3	Lawson	Bennett	Mitchell	Connor	2502 N Kedzie Blvd	Apt 1	Chicago	IL	60647	Lawson	Bennett	False		False
 1015408	23127	  	Quarterly	False		8	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:52:30	I	IDIS3	burris	steven										False		False
 1015409	34422	  	Quarterly	False		3	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 11:53:55	I	IDIS3	Burris	Steven										False		False
@@ -13294,7 +13294,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1015723	32443	  	Quarterly	False		3	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:37:24	I	IDIS3	Valencia	Anna	Murphy	Kelly Marie	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1015725	38788	  	Quarterly	False		13	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:39:25	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1015740	39903	  	Quarterly	False		2	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:51:35	I	IDIS3	Leon	Bruce										False		False
-1015751	41191	  	Quarterly	False		1	  	    	2026-05-21 00:00:00	2026-06-30 00:00:00	S	2026-07-15 16:02:29.663000000	I	IDIS3	Doran	Dennis										False		False
+1015751	41191	  	Quarterly	False		1	  	    	2026-05-21 00:00:00	2026-06-30 00:00:00	S	2026-07-15 16:02:29	I	IDIS3	Doran	Dennis										False		False
 1015764	34777	  	Quarterly	False		7	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 16:11:32	I	IDIS3	Flores	Areli										False		False
 1015768	38596	  	Quarterly	False		12	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 16:14:30	I	IDIS3	Knudsen	Timothy "Timmy"	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
 1015780	41236	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	C	2026-07-15 16:18:03	D													False		False
@@ -13335,10 +13335,10 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1016288	39705	  	Quarterly	False		2	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-16 00:23:16	I	IDIS3	Smith	Andre										False		False
 1016294	17290	  	Quarterly	False		8	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-16 04:12:08	I	IDIS3	Cardenas	Carlos										True		False
 1016297	41169	  	Quarterly	False		1	  	    	2026-05-04 00:00:00	2026-06-30 00:00:00	S	2026-07-16 05:01:42	I	IDIS3	Cardenas	Carlos R										False		False
-1016298	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 05:10:55.577000000	I	IDIS3	Cardenas	Carlos R										True		False
+1016298	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 05:10:55	I	IDIS3	Cardenas	Carlos R										True		False
 1016339	41039	  	Quarterly	False		1	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-07-15 09:49:50	D													False		False
 1016375	41280	  	Statement of Organization	False		2	  	    			S	2026-07-16 11:31:13	D													False		False
-1016386	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 11:54:01.513000000	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
+1016386	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 11:54:01	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
 1016412	40800	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 13:11:40.883000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			True		False
 1016428	37143	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 15:42:01	I	IDIS3	Brody	Joyce										True		False
 1016429	37143	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 15:44:01.833000000	I	IDIS3	Brody	Joyce										True		False
@@ -13347,8 +13347,8 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1016453	41208	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 19:30:23.670000000	I	IDIS3	Willman	Nubia										True		False
 1016460	38706	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 21:18:33.673000000	I	IDIS3	Villarreal	Alexandra										True		False
 1016463	23127	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 23:05:09	I	IDIS3	burris	steven										True		False
-1016466	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 23:53:34.247000000	I	IDIS3	Cardenas	Carlos R										True		False
-1016467	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-17 00:02:33.260000000	I	IDIS3	Cardenas	Carlos R										True		False
+1016466	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-16 23:53:34	I	IDIS3	Cardenas	Carlos R										True		False
+1016467	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-17 00:02:33	I	IDIS3	Cardenas	Carlos R										True		False
 1016472	41282	  	Statement of Organization	False		2	  	    			C	2026-07-17 08:02:45	D													False		False
 1016485	41280	  	Statement of Organization	True		2	  	    			S	2026-07-17 09:40:11	D													False		False
 1016497	41265	  	A-1	False		3	  	    	2026-07-08 00:00:00	2026-09-30 00:00:00	S	2026-07-17 10:39:57.340000000	I	IDIS3	Nee	Lisa	Wolfberg	David	216 South Jefferson Street	Suite 602	Chicago	IL	60661			True		False
@@ -13375,7 +13375,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1016797	38706	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-22 11:39:58.497000000	I	IDIS3	Villarreal	Alexandra										True		False
 1016801	40637	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-22 12:49:51.213000000	I	IDIS3	Tobon	Daniel	Tobon	Daniel	3524 W Belden Ave		CHICAGO	IL	60647			True		False
 1016819	41298	  	Statement of Organization	False		2	  	    			S	2026-07-22 14:57:09	D													False		False
-1016833	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-22 16:36:33.653000000	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
+1016833	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-22 16:36:33	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
 1016839	18308	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-22 17:53:42.267000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			True		False
 1016849	20016	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-23 06:50:44.327000000	I	IDIS3	Godwin	Yolanda G.										True		False
 1016850	38831	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-23 07:02:43.703000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			True		False
@@ -13436,18 +13436,18 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1017501	41257	  	A-1	False		1	  	    	2026-07-02 00:00:00	2026-09-30 00:00:00	S	2026-08-03 20:26:30.443000000	I	IDIS3	Welden	Zachary										True		False
 1017504	41265	  	A-1	False		1	  	    	2026-07-08 00:00:00	2026-09-30 00:00:00	S	2026-08-03 21:44:14.577000000	I	IDIS3	Nee	Lisa	Wolfberg	David	216 South Jefferson Street	Suite 602	Chicago	IL	60661			True		False
 1017505	34894	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-03 22:01:33.133000000	I	IDIS3	Gardiner	James	Gardiner	James	5941 N Mobile		Chicago	IL	60646			True		False
-1017512	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-03 23:55:30.710000000	I	IDIS3	Cardenas	Carlos R										True		False
-1017513	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 00:08:58.563000000	I	IDIS3	Cardenas	Carlos R										True		False
+1017512	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-03 23:55:30	I	IDIS3	Cardenas	Carlos R										True		False
+1017513	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 00:08:58	I	IDIS3	Cardenas	Carlos R										True		False
 1017514	20016	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 07:18:43.270000000	I	IDIS3	Godwin	Yolanda G.										True		False
 1017517	38561	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 09:45:36.867000000	I	IDIS3	Perry	Tiffany	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			True		False
 1017551	38916	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 17:12:28.680000000	I	IDIS3	Robinson	Mary	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			True		False
 1017555	19323	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-04 20:40:07.257000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren	Suite 105	Chicago	IL	60607			True		False
 1017589	38706	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-05 12:36:33.163000000	I	IDIS3	Villarreal	Alexandra										True		False
 1017606	40876	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-05 16:52:17.127000000	I	IDIS3	Holberg	Joe										True		False
-1017617	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 00:45:47.760000000	I	IDIS3	Cardenas	Carlos R										True		False
+1017617	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 00:45:47	I	IDIS3	Cardenas	Carlos R										True		False
 1017621	38804	  	Statement of Organization	False	Reactivating	2	  	    			S	2026-08-06 08:23:00	D													False		False
 1017631	38699	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 10:50:09.950000000	I	IDIS3	Lawson	Bennett	Mitchell	Connor	2502 N Kedzie Blvd	Apt 1	Chicago	IL	60647			True		False
-1017632	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 10:51:18.087000000	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
+1017632	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 10:51:18	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			True		False
 1017633	41198	  	Statement of Organization	True		2	  	    			S	2026-08-06 10:53:20	D													False		False
 1017636	38991	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 10:58:03.517000000	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			True		False
 1017657	41192	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-06 12:45:54.153000000	I	IDIS3	Boykin	Richard										True		False
@@ -13480,7 +13480,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1017910	14556	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 09:11:08.447000000	I	IDIS3	Beale	Anthony	MURRAY	TRACY	10734 S Champlain		Chicago	IL	60628			True		False
 1017914	41192	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 10:11:08.510000000	I	IDIS3	Boykin	Richard										True		False
 1017948	38916	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 15:16:10.940000000	I	IDIS3	Robinson	Mary	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			True		False
-1017950	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 16:11:25.417000000	I	IDIS3	Brewer	Matthew	Murphy	Kelly Marie	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1017950	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 16:11:25	I	IDIS3	Brewer	Matthew	Murphy	Kelly Marie	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1017952	34692	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 16:22:55.057000000	I	NGP VAN	Cardona	Felix	Craig	Katie	22 W. Washington Ave	Ste. 1500	Chicago	IL	60602			True		False
 1017957	37143	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 20:16:05.603000000	I	IDIS3	Brody	Joyce										True		False
 1017959	38706	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-12 23:02:50.787000000	I	IDIS3	Villarreal	Alexandra										True		False
@@ -13541,7 +13541,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1018417	39590	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 12:10:22.430000000	I	IDIS3	Yepez	Laura	Yepez	Laura	1326 N Wicker Park Ave	#1	Chicago	IL	60622			True		False
 1018449	38596	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 16:48:45.930000000	I	IDIS3	Knudsen	Timothy "Timmy"	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			True		False
 1018450	38788	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 16:56:35.543000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1018452	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 17:02:08.493000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1018452	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 17:02:08	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1018461	34374	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-21 22:48:04.143000000	I	IDIS3	Mitchell	Veraleka										True		False
 1018464	38916	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-22 07:16:32.843000000	I	IDIS3	Robinson	Mary	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			True		False
 1018504	18308	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-22 16:39:11.207000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			True		False
@@ -13585,7 +13585,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1018863	34345	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 14:58:31.520000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1018880	38788	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:03:33.487000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1018881	34524	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:05:01.570000000	I	IDIS3	Vasquez Jr.	Andres										True		False
-1018888	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:25:36.730000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1018888	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:25:36	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1018889	34616	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:28:48.373000000	I	IDIS3	La Spata	Daniel	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			True		False
 1018891	18308	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-28 16:39:06.220000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			True		False
 1018916	38748	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-08-29 13:03:35.713000000	I	IDIS3	Mosley	Ronnie	Dawson	Ebonee	9520 S Lowe Ave		Chicago	IL	60628			True		False
@@ -13619,8 +13619,8 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1019203	38671	  	Statement of Organization	True		2	  	    			S	2026-09-02 15:03:19	D													False		False
 1019210	41043	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-02 16:07:14.727000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			True		False
 1019217	19323	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-02 17:46:01.290000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			True		False
-1019229	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 07:59:18.380000000	I	IDIS3	Cardenas	Carlos R										True		False
-1019230	41169	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 08:28:35.630000000	I	IDIS3	Cardenas	Carlos R										True		False
+1019229	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 07:59:18	I	IDIS3	Cardenas	Carlos R										True		False
+1019230	41169	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 08:28:35	I	IDIS3	Cardenas	Carlos R										True		False
 1019235	41408	  	Statement of Organization	False		2	  	    			S	2026-09-03 09:46:03	D													False		False
 1019239	41409	  	Statement of Organization	False		2	  	    			S	2026-09-03 10:01:00	D													False		False
 1019245	41282	  	B-1	False	B-1	1	  	    	2026-08-29 00:00:00	2026-08-29 00:00:00	S	2026-09-03 10:59:28	D													True		False
@@ -13629,8 +13629,8 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1019259	34569	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 14:27:38.240000000	I	IDIS3	Nugent	Rory										True		False
 1019267	40800	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 16:36:03.420000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			True		False
 1019281	34345	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 19:26:56.860000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1019286	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 21:22:07.807000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1019291	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 23:46:46.917000000	I	IDIS3	Cardenas	Carlos R										True		False
+1019286	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 21:22:07	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1019291	41169	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-03 23:46:46	I	IDIS3	Cardenas	Carlos R										True		False
 1019292	17290	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-04 00:10:53	I	IDIS3	Cardenas	Carlos										True		False
 1019318	41198	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-04 11:54:01.663000000	I	IDIS3	Ma	Zoe	Ma	Zoe	340 E Randolph St	806	Chicago	IL	60601			True		False
 1019319	15622	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-04 12:06:10.323000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			True		False
@@ -13681,7 +13681,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1019789	19898	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 17:55:32.957000000	I	IDIS3	Waguespack	Scott	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			True		False
 1019790	34524	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 18:31:47.593000000	I	IDIS3	Vasquez Jr.	Andres	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			True		False
 1019804	38788	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 21:12:55.807000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1019805	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 21:25:11.330000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1019805	41238	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 21:25:11	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1019808	41043	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-11 22:35:14.900000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			True		False
 1019812	40747	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-12 09:30:05.930000000	I	IDIS3	Gianni	Pasquale	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			True		False
 1019821	34777	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-12 15:00:45	I	IDIS3	Flores	Areli										True		False
@@ -13725,7 +13725,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1020260	34422	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 12:42:33	I	IDIS3	Burris	Steven										True		False
 1020263	23127	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 13:02:03.167000000	I	IDIS3	burris	steven										True		False
 1020273	38699	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 13:57:55.897000000	I	IDIS3	Lawson	Bennett	Mitchell	Connor	2502 N Kedzie Blvd	Apt 1	Chicago	IL	60647			True		False
-1020307	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 19:49:04.823000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1020307	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 19:49:04	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1020308	38819	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 19:51:58.970000000	I	IDIS3	Chico	Joseph	Fattore Lazzaroni	Maria	11622 South Avenue N		Chicago	IL	60617			True		False
 1020310	34345	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 20:17:10.547000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1020314	38788	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-18 21:49:44.797000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
@@ -13780,7 +13780,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1020779	38605	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 13:13:41.517000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			True		False
 1020796	38596	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 15:14:17.660000000	I	IDIS3	Knudsen	Timothy "Timmy"	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			True		False
 1020827	34345	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 20:59:56.030000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1020830	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 21:09:32.977000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1020830	41238	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 21:09:32	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1020831	38788	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 21:47:25.230000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1020832	41043	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 22:26:31.950000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			True		False
 1020834	41241	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-09-25 23:32:35.543000000	I	IDIS3	Velez	Juritzy	Velez	Juritzy	2918 N Melvina		Chicago	IL	60634			True		False
@@ -13832,7 +13832,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1021575	41465	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	C	2026-09-30 12:06:21	D													False		False
 1021619	15622	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-01 13:23:00.267000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			True		False
 1021744	38831	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-01 18:24:22.893000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
-1021798	41169	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 00:09:54.323000000	I	IDIS3	Cardenas	Carlos R										True		False
+1021798	41169	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 00:09:54	I	IDIS3	Cardenas	Carlos R										True		False
 1021811	38791	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 07:37:25	I	IDIS3	Normand	Peter	Normand	Peter	2017 W Jarvis Ave	Apt 3	Chicago	IL	60645			False		False
 1021816	34336	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 08:01:45.790000000	I	IDIS3	Jackson	Denise										True		False
 1021830	41149	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 08:34:51.850000000	I	IDIS3	Caputo	Joseph										True		False
@@ -13847,7 +13847,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1022089	41442	  	A-1	False		5	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 17:37:18.793000000	I	NGP VAN	Burden	Kevin										True		False
 1022097	34345	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 18:32:46.817000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1022103	38788	  	A-1	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 18:54:14.167000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
-1022108	41238	  	A-1	False		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 19:08:44.247000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
+1022108	41238	  	A-1	False		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 19:08:44	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			True		False
 1022129	41208	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-02 21:32:23.117000000	I	IDIS3	Willman	Nubia	Brown	Jamie	500 S. Clinton		Chicago	IL	60607			False		False
 1022133	41126	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-02 21:58:02.147000000	I	IDIS3	Rosales	David										False		False
 1022134	19323	  	A-1	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-02 22:10:27.583000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			True		False
@@ -13934,7 +13934,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1024101	41499	  	Statement of Organization	False	via email	2	  	    			S	2026-10-09 14:25:52	D													False		False
 1024131	34336	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-09 15:34:45.890000000	I	IDIS3	Jackson	Denise										False		False
 1024171	41304	  	Quarterly	False		4	  	    	2026-07-24 00:00:00	2026-09-30 00:00:00	S	2026-10-09 18:41:50	I	IDIS3	Zaragoza	Alonso	Zaragoza	Alonso	5124 W Belden		Chicago	IL	60639	Zaragoza	Alonso	False		False
-1024175	41238	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-09 19:36:25.777000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1024175	41238	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-09 19:36:25	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1024330	22816	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-11 16:30:32.617000000	I	IDIS3	Robinson	Gwendolyn										False		False
 1024333	22816	  	Quarterly	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-11 16:44:32	I	IDIS3	Robinson	Gwendolyn										False		False
 1024343	23100	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-11 18:01:22.793000000	I	IDIS3	EARLS	AUBREY & CARMELITA P	EARLS	Aubrey	37 N Long Ave		Chicago	IL	60644			False		False
@@ -13984,15 +13984,15 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1025479	26217	  	Quarterly	False		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 12:02:56	I	IDIS3	Hinton	Tony										False		False
 1025498	31907	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 12:19:26	I	IDIS3	Harris	Michelle	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
 1025504	15622	  	Quarterly	False		12	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 12:24:56	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
-1025528	41269	  	A-1	False		1	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 12:46:13.177000000	I	IDIS3	Cornell	Nate										True		False
-1025529	41269	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 12:46:38.063000000	I	IDIS3	Cornell	Nate										False		False
+1025528	41269	  	A-1	False		1	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 12:46:13	I	IDIS3	Cornell	Nate										True		False
+1025529	41269	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 12:46:38	I	IDIS3	Cornell	Nate										False		False
 1025532	38788	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 12:48:08.850000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1025558	38819	  	Raffle Report	False		1	  	    			S	2026-10-14 00:00:00	D													False		False
 1025621	41311	  	Quarterly	False		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:21:19	D													False		False
 1025641	26028	  	Quarterly	False		17	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:41:22	I	IDIS3	Napolitano	Anthony										False		False
 1025658	41236	  	Quarterly	False		5	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:56:20.073000000	I	IDIS3	Pendleton	Nathaniel	Pendleton	Nathaniel	8130 S Kingston Ave		Chicago	IL	60617	Pendleton	Nathaniel	False		False
 1025663	41149	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 14:58:03	I	IDIS3	Caputo	Joseph										False		False
-1025751	41269	  	A-1	False		2	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 16:37:13.057000000	I	IDIS3	Cornell	Nate										True		False
+1025751	41269	  	A-1	False		2	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 16:37:13	I	IDIS3	Cornell	Nate										True		False
 1025778	41265	  	Quarterly	False		17	  	    	2026-07-08 00:00:00	2026-09-30 00:00:00	S	2026-10-14 17:09:07.967000000	I	IDIS3	Nee	Lisa	Goncharko	Oleksandra	216 S Jefferson St	Suite 602	Chicago	IL	60661	Nee	Lisa	False		False
 1025792	41291	  	Quarterly	False		4	  	    	2026-07-21 00:00:00	2026-09-30 00:00:00	S	2026-10-14 17:25:34	I	IDIS3	Gordils	Ramona										False		False
 1025796	38605	  	Quarterly	False		17	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 17:43:53.327000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
@@ -14002,7 +14002,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1025880	41126	  	Quarterly	False		9	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 20:11:27	I	IDIS3	Rosales	David										False		False
 1025905	16892	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 20:58:07.797000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616			False		False
 1025922	41282	  	Quarterly	False		8	  	    	2026-07-16 00:00:00	2026-09-30 00:00:00	S	2026-10-14 21:15:48.320000000	I	IDIS3	Palma	Alexandra	Palma	Alexandra	2806 S Union ave	3R	Chicago	IL	60616			False		False
-1025927	41269	  	Quarterly	False		9	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 21:23:54.453000000	I	IDIS3	Cornell	Nate										False		False
+1025927	41269	  	Quarterly	False		9	  	    	2026-07-07 00:00:00	2026-09-30 00:00:00	S	2026-10-14 21:23:54	I	IDIS3	Cornell	Nate										False		False
 1025928	38819	  	Quarterly	False		21	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-14 21:29:18	I	IDIS3	Chico	Joseph	Fattore Lazzaroni	Maria	11622 South Avenue N		Chicago	IL	60617			False		False
 1025939	6051	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-14 21:49:43.320000000	I	IDIS3	Freund	Paul										False		False
 1025980	41329	  	A-1	False		1	  	    	2026-07-23 00:00:00	2026-09-30 00:00:00	S	2026-10-14 22:57:13	I	IDIS3	McGruder	Donald	McGruder	Donald	7818 S. Ridgeland		Chicago	IL	60649			True		False
@@ -14023,7 +14023,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1026331	41280	  	Quarterly	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 11:00:24	D													True		False
 1026363	38991	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-15 11:24:29.977000000	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
 1026368	38991	  	Quarterly	False		5	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 11:25:37	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
-1026387	41174	  	Quarterly	False		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 11:38:24.067000000	I	IDIS3	Larkin	Luke										False		False
+1026387	41174	  	Quarterly	False		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 11:38:24	I	IDIS3	Larkin	Luke										False		False
 1026409	38699	  	Quarterly	False		18	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 11:56:59	I	IDIS3	Lawson	Bennett	Mitchell	Connor	3132 W North Ave	Apt 2	Chicago	IL	60647			False		False
 1026427	39736	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 12:10:07	I	IDIS3	Lopez	Hugo										False		False
 1026436	25956	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-15 12:20:30.090000000	I	IDIS3	Sigcho Lopez	Byron										False		False
@@ -14042,15 +14042,15 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1026704	40933	  	Quarterly	False		8	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 15:16:21	I	NGP VAN	Omoniyi-Shoyoola	Richard	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1026781	41442	  	Quarterly	False		16	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 15:59:13	I	NGP VAN	Burden	Kevin										False		False
 1026880	41335	  	Quarterly	False		1	  	    	2026-08-04 00:00:00	2026-09-30 00:00:00	S	2026-10-15 16:57:05	I	IDIS3	Barney	Kiisha	Smith	Kiisha	1851 S Harding Ave Unit 1		Chicago	IL	60623			False		False
-1026890	41169	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-15 17:04:00.490000000	I	IDIS3	Cardenas	Carlos R										False		False
-1026892	41169	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:04:40.480000000	I	IDIS3	Cardenas	Carlos R										False		False
+1026890	41169	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-15 17:04:00	I	IDIS3	Cardenas	Carlos R										False		False
+1026892	41169	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:04:40	I	IDIS3	Cardenas	Carlos R										False		False
 1026894	38809	  	Quarterly	False		12	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:08:51	I	IDIS3	Ramirez	Julia	Ramirez	Julia	3949 S. Rockwell		Chicago	IL	60632	Ramirez	Julia	False		False
 1026896	41234	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:10:47	I	IDIS3	Askew	Nina	Askew	Nina	5308 S Maryland Avenue	Unit 2	Chicago	IL	60615			False		False
 1026907	39544	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:22:14	I	IDIS3	Gilchrist	Rory										False		False
 1026911	35639	  	Quarterly	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:26:54	I	IDIS3	Thomas	Juan	Thomas	Juan	961 Wellington Cir		Aurora	IL	60506			False		False
 1026924	34198	  	A-1	False		3	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-10-15 17:41:26.807000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
 1026927	34198	  	Quarterly	False		37	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 17:42:54	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
-1026969	18308	  	Quarterly	False		34	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 18:16:44.363000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
+1026969	18308	  	Quarterly	False		34	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 18:16:44	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
 1026971	25956	  	Quarterly	False		13	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 18:17:36	I	IDIS3	Sigcho Lopez	Byron										False		False
 1026973	19830	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 18:18:10	I	IDIS3	Sposato	Diana										False		False
 1026975	41198	  	Quarterly	True		7	  	    	2026-05-28 00:00:00	2026-06-30 00:00:00	S	2026-10-15 18:21:49.403000000	I	IDIS3	Ma	Zoe	Ma	Zoe	340 E Randolph St	806	Chicago	IL	60601			False	fix address for Chinese American Alliance	False
@@ -14087,7 +14087,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1027270	34345	  	Quarterly	False		21	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:05:37	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1027274	38706	  	Quarterly	False		21	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:07:30	I	IDIS3	Villarreal	Alexandra										False		False
 1027302	41191	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:30:04.947000000	I	IDIS3	Doran	Dennis										True		False
-1027304	41191	  	Quarterly	False		9	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:30:31.830000000	I	IDIS3	Doran	Dennis										False		False
+1027304	41191	  	Quarterly	False		9	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:30:31	I	IDIS3	Doran	Dennis										False		False
 1027321	34975	  	Quarterly	False		2	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:44:29	I	IDIS3	Conyears-Ervin	Melissa										False		False
 1027322	25937	  	Quarterly	False		14	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:44:32	I	IDIS3	Taliaferro	Christopher										False		False
 1027330	41280	  	Quarterly	True		4	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:52:20	I	IDIS3	Phillips	Cher										False		False
@@ -14099,7 +14099,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1027362	39065	  	Quarterly	False		7	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:19:33	I	IDIS3	Bedolla	Cristal										False		False
 1027364	23112	  	Quarterly	False		11	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:20:55	I	IDIS3	Ervin	Jason C.										False		False
 1027376	40747	  	Quarterly	False		20	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:26:18	I	IDIS3	Gianni	Pasquale	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
-1027384	41238	  	Quarterly	False		22	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:29:15.477000000	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1027384	41238	  	Quarterly	False		22	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:29:15	I	NGP VAN	Brewer	Matt	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1027385	40637	  	Quarterly	False		9	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:29:34	I	IDIS3	Tobon	Daniel	Jacobs	Paul	730 S Clark St	APT 909	Chicago	IL	60605			True		False
 1027386	38748	  	Quarterly	False		20	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:29:37	I	IDIS3	Mosley	Ronnie	Dawson	Ebonee	9520 S Lowe Ave		Chicago	IL	60628			False		False
 1027395	40637	  	Quarterly	True		10	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 23:33:32	I	IDIS3	Tobon	Daniel	Jacobs	Paul	730 S Clark St	APT 909	Chicago	IL	60605			False	remove double counted actblue fees	False
@@ -14467,10 +14467,31 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1031218	38699	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 11:39:34.763000000	I	IDIS3	Lawson	Bennett	Mitchell	Connor	3132 W North Ave	Apt 2	Chicago	IL	60647			False		False
 1031225	38706	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 13:11:27.580000000	I	IDIS3	Villarreal	Alexandra										False		False
 1031229	38831	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 13:57:40.807000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
-1031231	34202	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 14:34:45.950000000	I	IDIS3	DeSelm	Karri										False		False
-1031241	18308	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 16:56:01.827000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
-1031242	18308	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:01:49.477000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
-1031244	38991	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:10:24.520000000	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
-1031245	38706	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:18:29.770000000	I	IDIS3	Villarreal	Alexandra										False		False
-1031249	34777	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 18:37:43.527000000	I	IDIS3	Flores	Areli										False		False
-1031252	41257	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 20:39:13.927000000	I	IDIS3	Welden	Zachary										False		False
+1031231	34202	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 14:34:45.950000000	I	IDIS3	DeSelm	Karri										False		False
+1031241	18308	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 16:56:01.827000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
+1031242	18308	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:01:49.477000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
+1031244	38991	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:10:24.520000000	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
+1031245	38706	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 17:18:29.770000000	I	IDIS3	Villarreal	Alexandra										False		False
+1031249	34777	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 18:37:43.527000000	I	IDIS3	Flores	Areli										False		False
+1031252	41257	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-14 20:39:13.927000000	I	IDIS3	Welden	Zachary										False		False
+1031259	41550	  	A-1	False		1	  	    	2026-10-22 00:00:00	2026-12-31 00:00:00	S	2026-12-15 08:32:53.777000000	I	IDIS3	Leon	Bruce	Leon	Bruce	2949 W. Fitch Ave		Chicago	IL	60645			False		False
+1031277	19263	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 11:33:27.707000000	I	NGP VAN	Storino	Donnie	Kearney	Robert	PO Box 10939		Chicago	IL	60610			False		False
+1031280	38605	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 12:05:57.573000000	I	IDIS3	Debner	Jennifer	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1031285	23100	  	Statement of Organization	True		3	  	    			S	2026-12-15 12:17:12	D													False		False
+1031299	38623	  	A-1	False		5	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 14:24:44.770000000	I	IDIS3	Conway	Bill	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031304	40876	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 14:44:03.977000000	I	IDIS3	Holberg	Joe										False		False
+1031310	22816	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 15:28:44.307000000	I	IDIS3	Robinson	Gwendolyn										False		False
+1031318	40747	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 16:30:12.653000000	I	IDIS3	Dugas	Taylor	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
+1031321	25956	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 18:53:30.203000000	I	IDIS3	Sigcho Lopez	Byron										False		False
+1031323	19323	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-15 19:55:22.187000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			False		False
+1031326	41617	  	Statement of Organization	False	SFS	2	  	    			S	2026-12-16 08:35:24	D													False		False
+1031331	15622	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 09:01:16.723000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031341	41192	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 11:47:26.020000000	I	IDIS3	Boykin	Richard										False		False
+1031350	34202	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 13:29:14.463000000	I	IDIS3	DeSelm	Karri										False		False
+1031356	39705	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 14:53:54.820000000	I	IDIS3	Smith	Andre										False		False
+1031359	38831	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 15:06:57.913000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
+1031360	41241	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 15:22:05.350000000	I	IDIS3	Velez	Juritzy										False		False
+1031367	41241	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 16:43:46.080000000	I	IDIS3	Velez	Juritzy										False		False
+1031371	41523	  	A-1	False		1	  	    	2026-10-20 00:00:00	2026-12-31 00:00:00	S	2026-12-16 20:01:24.243000000	I	IDIS3	Morgan	James	Morgan	James	2016 N Nordica		Chicago	IL	60707			False		False
+1031374	16892	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-16 23:03:57.497000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616			False		False
+1031378	38831	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-17 07:38:20.650000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
