@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066102844,
-   "last_modified": "Fri, 18 Dec 2026 14:15:07 GMT",
+   "server_bytes": 1066145058,
+   "last_modified": "Mon, 21 Dec 2026 14:15:22 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1231,25 +1231,25 @@
     "0164c86fca77e705",
     "463e5a5820e41b15",
     "b669eda0669a5929",
-    "1df78afaea2b1ba7",
-    "36036f291a15a1f3",
-    "dd1c49bf54c2f535",
-    "0d9c0bfe0bd8598c",
-    "de02f2bef6da2470",
-    "801bf883a65a03bd",
-    "665cc605906cf735",
-    "e280d67719d488f8",
-    "1a56e642465dfb0d",
-    "55b331e937afa299"
+    "f1adf34fa5373105",
+    "d9eeda49585b6d9d",
+    "e46dfecd1166b227",
+    "b987c1a1882ec53b",
+    "253d734f41a8e9ef",
+    "9b9485b77241ea4d",
+    "2a6896e415e60641",
+    "67754b98a18d250c",
+    "03aa25452b7365f7",
+    "323b3051790bef56"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-19T19:07:13Z",
-   "kept_lines": 183150
+   "updated_at": "2026-12-21T22:29:01Z",
+   "kept_lines": 183218
   },
   "FiledDocs.txt": {
-   "server_bytes": 143184850,
-   "last_modified": "Fri, 18 Dec 2026 14:14:01 GMT",
+   "server_bytes": 143199026,
+   "last_modified": "Mon, 21 Dec 2026 14:14:07 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1389,21 +1389,21 @@
     "acda1e16ec1beb93",
     "e700d6784a1a6ff2",
     "9b571adb1ffaf0a1",
-    "3bb23b2e1586d670",
-    "dfd00f1e626c0af4",
-    "870e41655f806bcd",
-    "9ef847d182254094",
-    "8e18368296319482",
-    "c50fc142ee7c3a3f"
+    "eaf8fb1872cf4bc2",
+    "a4204fd98911060e",
+    "527aa320b61deff7",
+    "53f22fb0fabecd0b",
+    "4737ca2d98e17777",
+    "f28141504d439501"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-19T19:08:12Z",
-   "kept_lines": 14507
+   "updated_at": "2026-12-21T22:29:53Z",
+   "kept_lines": 14527
   },
   "D2Totals.txt": {
-   "server_bytes": 59204518,
-   "last_modified": "Sat, 19 Dec 2026 14:10:13 GMT",
+   "server_bytes": 59204661,
+   "last_modified": "Mon, 21 Dec 2026 14:10:14 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1468,7 +1468,7 @@
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-19T19:08:40Z",
+   "updated_at": "2026-12-21T22:30:07Z",
    "kept_lines": 4366
   }
  },
