@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066193210,
-   "last_modified": "Wed, 23 Dec 2026 14:15:07 GMT",
+   "server_bytes": 1066253645,
+   "last_modified": "Fri, 25 Dec 2026 14:15:00 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1217,39 +1217,39 @@
     "b279734fda1ee0b7",
     "be2af17ec8e6b4ee",
     "094bbc3ca43ce21d",
-    "532167c643e34d0a",
-    "fe5eca0efdd50627",
-    "ac66683a60fc7a9c",
-    "e889eb2f3947fee8",
-    "744a88cacf0329a2",
-    "5191b6a2f8984a50",
-    "0dd3ac07b17eeda8",
-    "2179a6730fe318b3",
-    "f2d5eccec4544995",
-    "3be6e38556a0ac39",
-    "64ef203eaafba03d",
-    "10489f5f4160ab9f",
-    "3254d0d3d041fc64",
-    "f192cfc3b58fbf8b",
-    "9218b5777946b430",
-    "7aaf389af345ebc2",
-    "f424c766f6933193",
-    "9e129c6819323aff",
-    "3665b40921b612cc",
-    "2c1dc539ff31a013",
-    "956f9e4d7c19b7b0",
-    "dcd0d9f102fd1f17",
-    "d92b811c93126375",
-    "c1129aeecb106568"
+    "4cd7f1fece0ccaf6",
+    "ba1ac3d8d5f7d8bd",
+    "bc734fbd20c0a3ac",
+    "ebbb819c336fa3b0",
+    "d2dbe9cdcd753a4d",
+    "ad96e231957d508d",
+    "020ffcd4c524a38c",
+    "9b99f5023fe67343",
+    "c7af43487a6a4079",
+    "d716fbf23f04c72d",
+    "7d0e54870f79e4a2",
+    "35cdef526cc71e63",
+    "1dfa0428aa1554a1",
+    "3c1f80bc14ea0c23",
+    "c35466a738391ca3",
+    "7babb045492eca38",
+    "71eaaab6088f8d4e",
+    "5034a7b46745750f",
+    "a6ccfd02a3a1f88f",
+    "3f4102487b54cb7b",
+    "2972aa7b9d3a6164",
+    "d79512c4191e1dfc",
+    "b66cedaf326557f1",
+    "536e176a29359116"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-23T21:02:40Z",
-   "kept_lines": 183329
+   "updated_at": "2026-12-25T20:31:24Z",
+   "kept_lines": 183472
   },
   "FiledDocs.txt": {
-   "server_bytes": 143221523,
-   "last_modified": "Wed, 23 Dec 2026 14:14:06 GMT",
+   "server_bytes": 143234002,
+   "last_modified": "Fri, 25 Dec 2026 14:13:56 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1390,20 +1390,20 @@
     "e700d6784a1a6ff2",
     "9b571adb1ffaf0a1",
     "eaf8fb1872cf4bc2",
-    "a4204fd98911060e",
-    "527aa320b61deff7",
-    "53f22fb0fabecd0b",
-    "c18c2166214ad51f",
-    "11de630bcb3431e5"
+    "c6989b9ae2f8a16a",
+    "f5e8a7c0186d6fcd",
+    "cbb712bdfe161f95",
+    "63c8f7def44f9265",
+    "2ab7261a488abb91"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-23T21:03:09Z",
-   "kept_lines": 14553
+   "updated_at": "2026-12-25T20:32:12Z",
+   "kept_lines": 14568
   },
   "D2Totals.txt": {
-   "server_bytes": 59205804,
-   "last_modified": "Wed, 23 Dec 2026 14:10:12 GMT",
+   "server_bytes": 59206571,
+   "last_modified": "Fri, 25 Dec 2026 14:10:13 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1463,13 +1463,13 @@
     "ff73f05b4a4cf53c",
     "f979b5b1debbaabd",
     "99023a8a03f5089d",
-    "f066234ea45dee3f",
-    "f5f0be6f3e71d102"
+    "3c361871d566de11",
+    "cd7cf4a9c39a4fcd"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-23T21:03:22Z",
-   "kept_lines": 4366
+   "updated_at": "2026-12-25T20:32:40Z",
+   "kept_lines": 4368
   }
  },
  "partial_committee_ids": [

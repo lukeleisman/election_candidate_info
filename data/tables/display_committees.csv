@@ -1,6 +1,6 @@
 candidate_id,committee_id,committee_name,committee_type,committee_status,counts_toward,link_basis,cash_on_hand,cash_on_hand_report_end,a1_gifts_since_last_report,since_2026_01_01_raised,latest_quarter_raised,since_2023_07_01_raised,sunshine_style_total,sunshine_style_first_report_begin
-ALD-01-001,34616,Neighbors for Daniel La Spata,Candidate,A,candidate_sum,isbe_link,136709.07,2026-09-30,7500.0,93765.0,37783.0,250171.0,835642.6,2018-06-07
-ALD-01-002,41043,Neighbors for Bill,Candidate,A,candidate_sum,isbe_link,262596.34,2026-09-30,43300.0,315465.0,47587.0,315465.0,374665.0,2026-01-16
+ALD-01-001,34616,Neighbors for Daniel La Spata,Candidate,A,candidate_sum,isbe_link,136709.07,2026-09-30,20500.0,93765.0,37783.0,250171.0,848642.6,2018-06-07
+ALD-01-002,41043,Neighbors for Bill,Candidate,A,candidate_sum,isbe_link,262596.34,2026-09-30,56300.0,315465.0,47587.0,315465.0,387665.0,2026-01-16
 ALD-01-003,39590,Friends of Laura Yepez,Candidate,A,candidate_sum,isbe_link,139045.75,2026-09-30,9750.0,51995.0,23155.0,102927.84,266750.02999999997,2023-10-15
 ALD-02-001,25653,Hopkins for Chicago,Candidate,A,candidate_sum,isbe_link,544319.7,2026-09-30,129900.0,146458.8,56890.8,802424.56,4268305.140000001,2013-11-08
 ALD-02-002,40933,Friends Of Richard Omoniyi-Shoyoola,Candidate,A,candidate_sum,isbe_link,18622.9,2026-09-30,2000.0,42320.06,10397.12,51820.06,55413.06,2025-10-24
@@ -27,7 +27,7 @@ ALD-08-002,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_co
 ALD-08-003,41311,Friends of JD Jones,Candidate,A,candidate_sum,isbe_link,,,0.0,,,,0.0,
 ALD-08-004,41338,Friends of Ruthie Moore,Candidate,A,candidate_sum,isbe_link,610.74,2026-09-30,0.0,5193.02,5193.02,5193.02,6332.650000000001,2026-08-03
 ALD-08-005,41542,Grassroots for Brittney Gault,Candidate,A,candidate_sum,isbe_link,,,0.0,,,,0.0,
-ALD-09-001,14556,Citizens to Elect Anthony Beale,Candidate,A,candidate_sum,isbe_link,128271.1079,2026-09-30,9500.0,156180.71,27208.62,290473.17,1553135.54,2011-01-01
+ALD-09-001,14556,Citizens to Elect Anthony Beale,Candidate,A,candidate_sum,isbe_link,128271.1079,2026-09-30,35500.0,156180.71,27208.62,290473.17,1579135.54,2011-01-01
 ALD-09-001,24366,9th Ward Democratic Organization,Political Action,F,candidate_sum,isbe_link,0.0,2015-01-15,0.0,,,,426.27,2012-05-08
 ALD-09-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
 ALD-09-002,41329,Friends of Cecelia Harrison,Candidate,A,candidate_sum,isbe_link,1446.67,2026-09-30,0.0,2235.0,2235.0,2235.0,2235.0,2026-07-23
@@ -48,7 +48,7 @@ ALD-16-001,34374,Friends of Stephanie Coleman,Candidate,A,candidate_sum,isbe_lin
 ALD-16-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
 ALD-16-002,41499,Friends for Fletcher,Candidate,A,candidate_sum,isbe_link,,,0.0,,,,0.0,
 ALD-16-004,31950,Friends of Eddie Johnson III,Candidate,A,candidate_sum,isbe_link,291.04,2026-09-30,0.0,0.0,0.0,0.0,10447.0,2016-01-01
-ALD-17-001,23127,Citizens to Elect David Moore,Candidate,A,candidate_sum,isbe_link,130101.25,2026-09-30,4000.0,58971.0,19515.0,271505.0,958612.11,2011-01-01
+ALD-17-001,23127,Citizens to Elect David Moore,Candidate,A,candidate_sum,isbe_link,130101.25,2026-09-30,17500.0,58971.0,19515.0,271505.0,972112.11,2011-01-01
 ALD-17-001,34422,Seventeenth Ward Democratic Organization,Political Party,A,candidate_sum,isbe_link,48960.84,2026-09-30,1400.0,24900.0,11400.0,75884.0,145828.81,2018-01-30
 ALD-17-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
 ALD-17-002,35006,Raynetta Greenleaf For  Alderma 17th Ward,Candidate,A,candidate_sum,isbe_link,0.0,2019-08-30,0.0,,,,14186.28,2018-10-01
@@ -67,7 +67,7 @@ ALD-20-004,25869,The Friends of Andre Smith,Candidate,F,candidate_sum,isbe_link,
 ALD-20-004,34655,Friends of Andre Smith,Candidate,F,candidate_sum,isbe_link,0.0,2019-07-17,0.0,,,,35535.0,2018-07-03
 ALD-20-004,39269,The Friends of Andre Smith,Candidate,F,candidate_sum,isbe_link,0.0,2023-09-11,0.0,,,0.0,14866.0,2023-02-10
 ALD-20-004,39705,Friends of Andre Smith,Candidate,A,candidate_sum,isbe_link,7965.77,2026-09-30,2422.0,10846.5,3700.0,67145.04000000001,80863.54000000001,2024-01-22
-ALD-20-005,41382,Friends of Jarquetta Egeston,Candidate,A,candidate_sum,isbe_link,62683.26,2026-09-30,4500.0,12920.27,12920.27,12920.27,75739.65,2026-08-17
+ALD-20-005,41382,Friends of Jarquetta Egeston,Candidate,A,candidate_sum,isbe_link,62683.26,2026-09-30,14500.0,12920.27,12920.27,12920.27,85739.65,2026-08-17
 ALD-21-001,38748,Friends of Ronnie Mosley,Candidate,A,candidate_sum,isbe_link,65730.05,2026-09-30,0.0,107594.73,52331.729999999996,202584.14,572143.9400000001,2022-09-08
 ALD-22-001,39065,Friends of Elianne Bahena,Candidate,A,candidate_sum,isbe_link,47912.18,2026-09-30,18000.0,51035.0,51035.0,51035.0,81680.0,2023-01-11
 ALD-23-001,41359,Friends of Leonardo Rojas-Banda,Candidate,A,candidate_sum,isbe_link,,,1000.0,,,,1000.0,
@@ -108,11 +108,11 @@ ALD-33-003,41525,Friends of Michael Mogan,Candidate,A,candidate_sum,isbe_link,,,
 ALD-34-001,38623,New Day Bill Conway,Candidate,A,candidate_sum,isbe_link,1091967.38,2026-09-30,172550.0,124047.94,15277.94,1132258.46,2690082.86,2022-08-09
 ALD-34-002,38804,Friends of Nathan Bean,Candidate,A,candidate_sum,isbe_link,15050.0,2026-09-30,3000.0,15050.0,15050.0,15050.0,20600.0,2022-07-01
 ALD-35-001,40637,People for Daniel Tobon,Candidate,A,candidate_sum,isbe_link,38889.15,2026-09-30,3500.0,51375.0,44175.0,58967.5,63807.5,2025-04-17
-ALD-35-002,37143,People for Anthony,Candidate,A,candidate_sum,isbe_link,38880.33,2026-09-30,47282.68,59833.0,41385.0,197149.12,420677.41,2022-01-21
+ALD-35-002,37143,People for Anthony,Candidate,A,candidate_sum,isbe_link,38880.33,2026-09-30,50282.68,59833.0,41385.0,197149.12,423677.41,2022-01-21
 ALD-35-003,41254,Neighbors for Omari,Candidate,A,candidate_sum,isbe_link,23777.13,2026-09-30,0.0,24129.0,24129.0,24129.0,24129.0,2026-07-03
-ALD-36-001,26023,Friends of Gilbert Villegas for Alderman,Candidate,A,candidate_sum,isbe_link,267332.967,2026-09-30,187550.0,304849.0,170150.0,704652.71,3188722.68,2014-08-11
+ALD-36-001,26023,Friends of Gilbert Villegas for Alderman,Candidate,A,candidate_sum,isbe_link,267332.967,2026-09-30,219050.0,304849.0,170150.0,704652.71,3220222.68,2014-08-11
 ALD-36-001,39129,Gilbert Villegas for Committeeperson,Candidate,A,candidate_sum,name_only,3292.04,2026-09-30,0.0,0.0,0.0,1000.0,28227.04,2023-01-25
-ALD-37-001,15622,Citizens to Elect Emma Mitts,Candidate,A,candidate_sum,isbe_link,58458.59,2026-09-30,57500.0,92170.0,52760.0,158895.0,1025577.37,2011-01-01
+ALD-37-001,15622,Citizens to Elect Emma Mitts,Candidate,A,candidate_sum,isbe_link,58458.59,2026-09-30,82500.0,92170.0,52760.0,158895.0,1050577.37,2011-01-01
 ALD-37-001,28432,I.M.P.A.C.,Political Action,F,candidate_sum,isbe_link,0.0,2015-07-14,0.0,,,,70000.0,2015-02-11
 ALD-37-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
 ALD-37-002,23100,Citizens to Elect Carmelita P Earls,Candidate,A,candidate_sum,isbe_link,638.25,2026-09-30,2000.0,606.25,606.25,606.25,77824.98999999999,2011-01-01
@@ -126,7 +126,7 @@ ALD-40-001,34524,Neighbors for Andre,Candidate,A,candidate_sum,isbe_link,187216.
 ALD-41-001,26028,Friends of Anthony Napolitano,Candidate,A,candidate_sum,isbe_link,121391.475,2026-09-30,4500.0,94113.45999999999,52763.11,289221.14,1265010.82,2014-08-15
 ALD-42-001,19263,Citizens for Reilly,Candidate,A,candidate_sum,isbe_link,366996.93,2026-09-30,23193.5,2346673.5500000003,124236.42,4447333.25,11384857.959999999,2011-01-01
 ALD-42-002,41411,Friends For Deborah Lane,Candidate,A,candidate_sum,isbe_link,7725.0,2026-09-30,0.0,2625.0,2625.0,2625.0,29125.0,2026-08-28
-ALD-43-001,38596,Friends of Timmy Knudsen,Candidate,A,candidate_sum,isbe_link,376339.956,2026-09-30,6741.9400000000005,190620.52000000002,103848.52,748894.48,1414571.15,2022-07-29
+ALD-43-001,38596,Friends of Timmy Knudsen,Candidate,A,candidate_sum,isbe_link,376339.956,2026-09-30,41741.94,190620.52000000002,103848.52,748894.48,1449571.15,2022-07-29
 ALD-44-001,37259,DORAN FOR ILLINOIS,Candidate,F,candidate_sum,isbe_link,0.0,2023-10-12,0.0,,,0.0,10290.0,2022-03-01
 ALD-44-001,41191,Friends of DJ,Candidate,A,candidate_sum,isbe_link,472.04,2026-09-30,0.0,3595.0,3595.0,3595.0,15935.0,2026-05-21
 ALD-44-002,41257,Pals in for Kalen,Candidate,A,candidate_sum,isbe_link,10042.0,2026-09-30,3000.0,17708.0,17708.0,17708.0,24876.4,2026-07-02
@@ -140,7 +140,7 @@ ALD-46-002,39321,JCUA Votes,Political Action,A,slate_column,isbe_link,0.0,2026-0
 ALD-46-003,41554,Onita Mack for 46th ward,Candidate,A,candidate_sum,isbe_link,,,0.0,,,,0.0,
 ALD-47-001,34345,Friends of Matt Martin,Candidate,A,candidate_sum,isbe_link,361597.32,2026-09-30,17366.9,152361.62,61549.21000000001,498848.36,1329725.57,2018-01-01
 ALD-47-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
-ALD-48-001,38605,Friends of Leni Manaa-Hoppenworth,Candidate,A,candidate_sum,isbe_link,62433.41,2026-09-30,35800.0,98446.13,59265.0,242171.03,486140.97,2022-08-02
+ALD-48-001,38605,Friends of Leni Manaa-Hoppenworth,Candidate,A,candidate_sum,isbe_link,62433.41,2026-09-30,38800.0,98446.13,59265.0,242171.03,489140.97,2022-08-02
 ALD-48-002,41188,Friends of Troy,Candidate,A,candidate_sum,isbe_link,19509.18,2026-09-30,4000.0,19680.0,19555.0,19680.0,46530.78,2026-05-21
 ALD-48-003,41170,Justin Carmien for 48th Ward Alderman,Candidate,A,candidate_sum,isbe_link,217.31,2026-09-30,0.0,973.74,380.0,973.74,973.74,2026-05-01
 ALD-49-001,34862,Friends of Bill Morton,Candidate,A,candidate_sum,isbe_link,174288.678,2026-09-30,0.0,183933.38,84018.08,212567.0,302244.47000000003,2018-10-01
@@ -157,8 +157,8 @@ MAYOR-00-001,41192,Willie Wilson for Mayor 2027,Candidate,A,candidate_sum,isbe_l
 MAYOR-00-002,40942,Citizens for John Kelly,Candidate,A,candidate_sum,isbe_link,2522825.58,2026-09-30,423500.0,1858192.71,546430.0,2282640.6399999997,4324978.13,2025-10-27
 MAYOR-00-003,40800,Friends of Mike Quigley,Candidate,A,candidate_sum,isbe_link,343482.36,2026-09-30,392500.0,729667.39,332333.14,938767.39,1515033.6099999999,2025-08-07
 MAYOR-00-004,41238,Brewer for Chicago,Candidate,A,candidate_sum,isbe_link,239290.34,2026-09-30,91208.5,501108.84,404571.84,501108.84,601867.3400000001,2026-06-25
-MAYOR-00-005,19323,Citizens for Giannoulias,Candidate,A,candidate_sum,isbe_link,19152632.6,2026-09-30,1696787.75,18761251.490000002,3066673.64,24625420.25,36648455.49,2011-01-01
-MAYOR-00-006,34198,Friends of Brandon Johnson,Candidate,A,candidate_sum,isbe_link,379471.57,2026-09-30,586200.0,407638.4,122980.36,1831343.04,16887333.9,2017-10-31
+MAYOR-00-005,19323,Citizens for Giannoulias,Candidate,A,candidate_sum,isbe_link,19152632.6,2026-09-30,1855287.75,18761251.490000002,3066673.64,24625420.25,36806955.49,2011-01-01
+MAYOR-00-006,34198,Friends of Brandon Johnson,Candidate,A,candidate_sum,isbe_link,379471.57,2026-09-30,1111400.0,407638.4,122980.36,1831343.04,17412533.9,2017-10-31
 MAYOR-00-006,39321,JCUA Votes,Political Action,A,slate_column,isbe_link,0.0,2026-09-30,0.0,5492.83,0.0,21145.17,23541.59,2023-01-01
 MAYOR-00-006,41580,Friends to Elect Brandon J. Johnson,Candidate,A,candidate_sum,name_only,,,0.0,,,,0.0,
 MAYOR-00-007,18308,Susana For Chicago,Candidate,A,candidate_sum,isbe_link,1728015.43,2026-09-30,322822.4,541688.43,276931.77,2284197.9,13131947.59,2011-01-01
