@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066253645,
-   "last_modified": "Fri, 25 Dec 2026 14:15:00 GMT",
+   "server_bytes": 1066256763,
+   "last_modified": "Sun, 27 Dec 2026 14:15:08 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1244,12 +1244,12 @@
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-25T20:31:24Z",
-   "kept_lines": 183472
+   "updated_at": "2026-12-27T19:30:28Z",
+   "kept_lines": 183475
   },
   "FiledDocs.txt": {
-   "server_bytes": 143234002,
-   "last_modified": "Fri, 25 Dec 2026 14:13:56 GMT",
+   "server_bytes": 143236910,
+   "last_modified": "Sun, 27 Dec 2026 14:14:03 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1386,24 +1386,24 @@
     "658fa90fbd9f75d9",
     "4360316a4d5769e5",
     "7b64ef9a9de88685",
-    "acda1e16ec1beb93",
-    "e700d6784a1a6ff2",
-    "9b571adb1ffaf0a1",
-    "eaf8fb1872cf4bc2",
-    "c6989b9ae2f8a16a",
-    "f5e8a7c0186d6fcd",
-    "cbb712bdfe161f95",
-    "63c8f7def44f9265",
-    "2ab7261a488abb91"
+    "a2610539d3614b48",
+    "d4b14ab7de2ca89b",
+    "84c0e6b49513902f",
+    "20b93a8bd74ac645",
+    "86b42525e06c7e27",
+    "db802f8233aa9ff0",
+    "5c93674d1008821f",
+    "e9b61e770c718239",
+    "80dbe9e53de70c1f"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-25T20:32:12Z",
-   "kept_lines": 14568
+   "updated_at": "2026-12-27T19:31:39Z",
+   "kept_lines": 14570
   },
   "D2Totals.txt": {
-   "server_bytes": 59206571,
-   "last_modified": "Fri, 25 Dec 2026 14:10:13 GMT",
+   "server_bytes": 59207194,
+   "last_modified": "Sun, 27 Dec 2026 14:10:13 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1462,13 +1462,13 @@
     "2218aadf56c630e8",
     "ff73f05b4a4cf53c",
     "f979b5b1debbaabd",
-    "99023a8a03f5089d",
-    "3c361871d566de11",
-    "cd7cf4a9c39a4fcd"
+    "a717d0c668447881",
+    "fcae079986a6dc67",
+    "5c5458070acc2d4d"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-25T20:32:40Z",
+   "updated_at": "2026-12-27T19:32:13Z",
    "kept_lines": 4368
   }
  },

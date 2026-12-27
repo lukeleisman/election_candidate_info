@@ -183471,3 +183471,6 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6730736	35096	1031720		Kuumba Lynx		2026-01-06 00:00:00	1000	3000	0			4501 N. Clarendon Ave		Chicago	IL	60640     	4A	Reimbursement for expenses of the Back to School Event						  	          	False		False
 6730737	35096	1031720		KNI Communications		2026-03-31 00:00:00	414.12	414.12	0			4802 N. Broadway		Chicago	IL	60640     	5A	Text messaging for fundraising event	KNI Communications		4802 N. Broadway		Chicago	IL	60640     	False		False
 6730738	37143	1031721		Chicago Bike PAC		2026-12-22 00:00:00	3000	0	0			chicagobikepac.org		Chicago	IL	60647     	2A							  	          	False		False
+6730740	22982	1031723		Illinois Hotel-Motel PAC		2026-12-25 00:00:00	1500	0	0			17 E Monroe	Suite 325	Chicago	IL	60603     	2A							  	          	False		False
+6730755	38706	1031736		Chicago Land Operators Joint Labor- Management PAC		2026-12-24 00:00:00	2500	0	0			6200 Joliet Rd.		Countryside	IL	60525     	2A							  	          	False		False
+6730756	38706	1031736		ADDISON MINI MART & GAS, INC. DBA SHELL SUBWAY		2026-12-24 00:00:00	3500	0	0			3700 W Addison St		Chicago	IL	60618     	1A							  	          	False		False
