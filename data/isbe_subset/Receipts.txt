@@ -183474,3 +183474,6 @@ ID	CommitteeID	FiledDocID	ETransID	LastOnlyName	FirstName	RcvDate	Amount	Aggrega
 6730740	22982	1031723		Illinois Hotel-Motel PAC		2026-12-25 00:00:00	1500	0	0			17 E Monroe	Suite 325	Chicago	IL	60603     	2A							  	          	False		False
 6730755	38706	1031736		Chicago Land Operators Joint Labor- Management PAC		2026-12-24 00:00:00	2500	0	0			6200 Joliet Rd.		Countryside	IL	60525     	2A							  	          	False		False
 6730756	38706	1031736		ADDISON MINI MART & GAS, INC. DBA SHELL SUBWAY		2026-12-24 00:00:00	3500	0	0			3700 W Addison St		Chicago	IL	60618     	1A							  	          	False		False
+6730768	40800	1031740		Dinges	George	2026-12-23 00:00:00	1000	0	0			401 E. Adams St.		Springfield	IL	62701     	1A							  	          	False		False
+6730769	40800	1031740		Huzenis	Harry	2026-12-23 00:00:00	1000	0	0	Real Estate	JRG Capital Partners	2123 N Dayton		Chicago	IL	60614     	1A							  	          	False		False
+6730770	40800	1031740		Saltzman	Bettylu	2026-12-23 00:00:00	1000	0	0	Not Employed	Not Employed	415 E North Water St Apt. 605		Chicago	IL	60611     	1A							  	          	False		False

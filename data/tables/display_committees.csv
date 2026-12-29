@@ -16,6 +16,7 @@ ALD-06-003,38991,Friends of William Hall,Candidate,A,candidate_sum,isbe_link,921
 ALD-07-001,22816,Friends of Greg Mitchell,Candidate,A,candidate_sum,isbe_link,178495.71,2026-09-30,34000.0,13800.0,500.0,87982.94,442754.81,2011-01-01
 ALD-07-001,32869,7th Ward New Democratic Organization,Political Party,F,candidate_sum,isbe_link,0.0,2018-08-02,0.0,,,,0.0,2017-04-01
 ALD-07-001,37200,Chicago Aldermanic Black Caucus PAC,Political Action,A,slate_column,isbe_link,35823.37,2026-09-30,1500.0,22750.0,0.0,91518.73,142518.73,2022-02-07
+ALD-07-001,41629,Manor PAC,Political Action,A,slate_column,isbe_link,,,0.0,,,,0.0,
 ALD-07-002,41236,Friends Of Nate Pendleton,Candidate,A,candidate_sum,isbe_link,569.47,2026-09-30,0.0,1775.0,1675.0,1775.0,1995.0,2026-04-01
 ALD-07-003,41219,Sheila for the 7th Ward,Candidate,A,candidate_sum,isbe_link,1056.16,2026-09-30,0.0,1935.9,1295.0,1935.9,3352.48,2026-04-01
 ALD-07-005,41280,Friends & Neighbors for Cher Phillips,Candidate,A,candidate_sum,isbe_link,125.89,2026-09-30,0.0,160.0,160.0,160.0,532.0,2026-07-01
@@ -34,6 +35,7 @@ ALD-09-002,41329,Friends of Cecelia Harrison,Candidate,A,candidate_sum,isbe_link
 ALD-09-003,41021,People 4 Kenny,Candidate,A,candidate_sum,isbe_link,0.0,2026-04-14,0.0,3556.07,,3556.07,3556.07,2026-01-01
 ALD-10-001,38819,Friends of Peter Chico for Alderman,Candidate,A,candidate_sum,isbe_link,469409.401,2026-09-30,41000.0,253278.02,102950.22,821499.0,1115973.8900000001,2022-10-03
 ALD-10-001,41057,10th Ward Democrats,Political Party,A,candidate_sum,isbe_link,1362.74,2026-09-30,11500.0,1500.28,0.17,1500.28,13000.28,2026-01-26
+ALD-10-001,41629,Manor PAC,Political Action,A,slate_column,isbe_link,,,0.0,,,,0.0,
 ALD-11-001,37399,Friends of Nicole Lee,Candidate,A,candidate_sum,isbe_link,311789.45,2026-09-30,66501.0,272765.24,83125.0,830250.37,1518858.71,2022-04-12
 ALD-12-001,38809,Ramirez for 12,Candidate,A,candidate_sum,isbe_link,76648.87,2026-09-30,9000.0,127688.26000000001,57122.26,234180.46,380192.81,2022-09-28
 ALD-12-001,39740,12th Ward Democrats United,Political Action,A,candidate_sum,isbe_link,4451.31,2026-09-30,10000.0,51500.0,0.0,82610.0,93278.78,2024-02-14
@@ -73,7 +75,7 @@ ALD-22-001,39065,Friends of Elianne Bahena,Candidate,A,candidate_sum,isbe_link,4
 ALD-23-001,41359,Friends of Leonardo Rojas-Banda,Candidate,A,candidate_sum,isbe_link,,,1000.0,,,,1000.0,
 ALD-23-002,23775,Friends of Tabares,Candidate,A,candidate_sum,isbe_link,228019.37,2026-09-30,28023.0,67133.0,57750.0,234675.58000000002,2184636.37,2011-08-08
 ALD-24-001,38561,Citizens for Monique Scott,Candidate,A,candidate_sum,isbe_link,159554.12,2026-09-30,8500.0,93406.28,31944.23,251785.87,654195.8300000001,2022-07-12
-ALD-24-004,41335,Kiisha Smith for 24th Ward Alder,Candidate,A,candidate_sum,isbe_link,0.0,2026-09-30,0.0,0.0,0.0,0.0,0.0,2026-08-04
+ALD-24-004,41335,Citizens for Kiisha Smith,Candidate,A,candidate_sum,isbe_link,0.0,2026-09-30,0.0,0.0,0.0,0.0,0.0,2026-08-04
 ALD-25-001,34777,Community For Aida Flores,Candidate,A,candidate_sum,isbe_link,40172.19,2026-09-30,13500.0,45155.0,30105.0,45155.0,456266.43,2018-07-01
 ALD-25-002,41282,Leo for 25,Candidate,A,candidate_sum,isbe_link,11036.68,2026-09-30,0.0,14871.0,14871.0,14871.0,24569.89,2026-07-16
 ALD-25-003,41174,The 25th Ward for Ian Watkins,Candidate,A,candidate_sum,isbe_link,263.55,2026-09-30,0.0,7163.0,2690.0,7163.0,7163.0,2026-05-01
@@ -155,7 +157,7 @@ MAYOR-00-001,27245,Friends of Willie Wilson,Candidate,F,candidate_sum,isbe_link,
 MAYOR-00-001,34509,Willie Wilson for Mayor,Candidate,F,candidate_sum,isbe_link,0.0,2023-03-14,0.0,,,,7747835.66,2018-03-22
 MAYOR-00-001,41192,Willie Wilson for Mayor 2027,Candidate,A,candidate_sum,isbe_link,48453.92,2026-09-30,0.0,10969.0,4407.0,10969.0,1360969.0,2026-05-19
 MAYOR-00-002,40942,Citizens for John Kelly,Candidate,A,candidate_sum,isbe_link,2522825.58,2026-09-30,423500.0,1858192.71,546430.0,2282640.6399999997,4324978.13,2025-10-27
-MAYOR-00-003,40800,Friends of Mike Quigley,Candidate,A,candidate_sum,isbe_link,343482.36,2026-09-30,392500.0,729667.39,332333.14,938767.39,1515033.6099999999,2025-08-07
+MAYOR-00-003,40800,Friends of Mike Quigley,Candidate,A,candidate_sum,isbe_link,343482.36,2026-09-30,395500.0,729667.39,332333.14,938767.39,1518033.6099999999,2025-08-07
 MAYOR-00-004,41238,Brewer for Chicago,Candidate,A,candidate_sum,isbe_link,239290.34,2026-09-30,91208.5,501108.84,404571.84,501108.84,601867.3400000001,2026-06-25
 MAYOR-00-005,19323,Citizens for Giannoulias,Candidate,A,candidate_sum,isbe_link,19152632.6,2026-09-30,1855287.75,18761251.490000002,3066673.64,24625420.25,36806955.49,2011-01-01
 MAYOR-00-006,34198,Friends of Brandon Johnson,Candidate,A,candidate_sum,isbe_link,379471.57,2026-09-30,1111400.0,407638.4,122980.36,1831343.04,17412533.9,2017-10-31

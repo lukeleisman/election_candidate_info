@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066256763,
-   "last_modified": "Sun, 27 Dec 2026 14:15:08 GMT",
+   "server_bytes": 1066259868,
+   "last_modified": "Mon, 28 Dec 2026 14:15:07 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1244,12 +1244,12 @@
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-27T19:30:28Z",
-   "kept_lines": 183475
+   "updated_at": "2026-12-29T21:48:16Z",
+   "kept_lines": 183478
   },
   "FiledDocs.txt": {
-   "server_bytes": 143236910,
-   "last_modified": "Sun, 27 Dec 2026 14:14:03 GMT",
+   "server_bytes": 143238812,
+   "last_modified": "Mon, 28 Dec 2026 14:14:03 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1393,17 +1393,17 @@
     "86b42525e06c7e27",
     "db802f8233aa9ff0",
     "5c93674d1008821f",
-    "e9b61e770c718239",
-    "80dbe9e53de70c1f"
+    "41bb483e46e025c4",
+    "e5691099f48b7908"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-27T19:31:39Z",
-   "kept_lines": 14570
+   "updated_at": "2026-12-29T21:48:48Z",
+   "kept_lines": 14571
   },
   "D2Totals.txt": {
-   "server_bytes": 59207194,
-   "last_modified": "Sun, 27 Dec 2026 14:10:13 GMT",
+   "server_bytes": 59207402,
+   "last_modified": "Mon, 28 Dec 2026 14:10:13 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1464,15 +1464,16 @@
     "f979b5b1debbaabd",
     "a717d0c668447881",
     "fcae079986a6dc67",
-    "5c5458070acc2d4d"
+    "129239e3db2394a7"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-27T19:32:13Z",
+   "updated_at": "2026-12-29T21:49:11Z",
    "kept_lines": 4368
   }
  },
  "partial_committee_ids": [
-  "41617"
+  "41617",
+  "41629"
  ]
 }
