@@ -1,10 +1,10 @@
 {
-  "cboe_page_checked_at": "2026-12-29T21:45:26Z",
-  "list_file": "documents/2026-12/Candidate List_20261222-1.pdf",
-  "list_status_as_of": "12/22/2026",
+  "cboe_page_checked_at": "2026-12-31T21:14:30Z",
+  "list_file": "documents/2026-12/Candidate List_20261231-1.pdf",
+  "list_status_as_of": "12/31/2026",
   "result_counts": {
-    "on_list": 217,
-    "not_on_list": 36
+    "on_list": 213,
+    "not_on_list": 40
   },
   "flag_count": 2
 }

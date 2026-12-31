@@ -13286,7 +13286,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1015600	31907	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 14:27:10	I	IDIS3	Harris	Michelle	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
 1015627	40942	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-15 14:41:43.763000000	I	IDIS3	Chelios	Chris	Hogan	Jack	311 S County Farm Rd	Suite I	Wheaton	IL	60187			True		False
 1015647	40800	  	Quarterly	False		21	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 14:57:57	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
-1015655	34345	  	Quarterly	False		17	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:07:52.900000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1015655	34345	  	Quarterly	False		17	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:07:52	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
 1015697	41238	  	Quarterly	False		8	  	    	2026-06-25 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:23:38	I	IDIS3	Brewer	Matthew	Taetle	Shirley	7800 W Foresthill Ln #207		Palos Heights	IL	60463			False		False
 1015698	26023	  	Quarterly	True		26	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-07-15 15:23:54	I	IDIS3	Villegas	Gilbert										False	Additional election day workers added to expenditures	False
 1015699	26023	  	Quarterly	False		23	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 15:24:18	I	IDIS3	Villegas	Gilbert										False		False
@@ -13310,7 +13310,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1015993	39516	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 19:21:56	I	IDIS3	Villarreal	Alexandra										False		False
 1016016	16892	  	A-1	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-07-15 19:54:49.840000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616			True		False
 1016017	40933	  	Quarterly	False		10	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 19:54:59	I	NGP VAN	Omoniyi-Shoyoola	Richard	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
-1016018	16892	  	Quarterly	False		20	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 19:55:50.827000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616	Dowell	Patricia	False		False
+1016018	16892	  	Quarterly	False		20	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 19:55:50	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616	Dowell	Patricia	False		False
 1016058	34975	  	Quarterly	False		5	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 20:38:02	I	IDIS3	Conyears-Ervin	Melissa										False		False
 1016089	39736	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 21:05:35	I	IDIS3	Lopez	Hugo										False		False
 1016100	39544	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 21:14:51	I	IDIS3	Gilchrist	Rory										False		False
@@ -13322,7 +13322,7 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1016153	39642	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 21:54:00	I	IDIS3	Leon	Bruce										False		False
 1016163	38809	  	Quarterly	False		10	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 21:59:24	I	IDIS3	Ramirez	Julia	Ramirez	Julia	3949 S. Rockwell		Chicago	IL	60632	Ramirez	Julia	False		False
 1016169	25937	  	Quarterly	False		16	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 22:06:08	I	IDIS3	Taliaferro	Christopher										False		False
-1016205	37399	  	Quarterly	False		29	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 22:33:19.267000000	I	IDIS3	Lee	Nicole T.	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1016205	37399	  	Quarterly	False		29	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 22:33:19	I	IDIS3	Lee	Nicole T.	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
 1016210	38748	  	Quarterly	False		11	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 22:40:13	I	IDIS3	Mosley	Ronnie	Dawson	Ebonee	9520 S Lowe Ave		Chicago	IL	60628	Mosley	Ronnie	False		False
 1016224	39740	  	Quarterly	False		1	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 22:58:08	I	IDIS3	Herrera	Andrew	Herrera	Andrew	2114 W Cullerton St		Chicago	IL	60608			False		False
 1016243	34524	  	Quarterly	False		17	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-07-15 23:23:15	I	IDIS3	Vasquez Jr.	Andres										False		False
@@ -14553,20 +14553,72 @@ ID	CommitteeID	FiledDocType	DocName	Amend	Comment	Pages	ElectionType	ElectionYea
 1031646	41290	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-22 19:48:16.190000000	I	IDIS3	Lane	Cynthia	Lane	Cynthia	Redaction Requested							False		True
 1031654	41339	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 04:59:31.017000000	I	IDIS3	MARONTO	JESSICA	MARONTO	JESSICA	155 N HARBOR DRIVE	3606	CHICAGO	IL	60601			False		False
 1031667	15622	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 11:18:10.320000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
-1031680	38605	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 13:56:40.497000000	I	IDIS3	Debner	Jennifer	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
-1031685	41382	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 15:19:43.143000000	I	IDIS3	Egeston	Jarquetta	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
-1031693	38596	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 19:26:18.013000000	I	IDIS3	Knudsen	Timothy "Timmy"	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
-1031696	34198	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 20:40:44.690000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
-1031697	34616	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 22:12:09.067000000	I	IDIS3	La Spata	Daniel	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
-1031700	14556	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 07:42:28.920000000	I	IDIS3	Beale	Anthony	MURRAY	TRACY	10734 S Champlain		Chicago	IL	60628			False		False
-1031703	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 09:58:16.417000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
-1031704	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:09:34.330000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
-1031713	23127	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 13:49:38.850000000	I	IDIS3	burris	steven										False		False
-1031717	41043	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 18:37:47.010000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
-1031718	35096	  	Quarterly	True		0	  	    	2025-07-01 00:00:00	2025-09-30 00:00:00	S	2026-12-24 19:24:56.410000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Corrected Schedule B to show the community organization that was the beneficiary of expenses for the Back to School Bash.	False
-1031719	19323	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 19:32:33.013000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			False		False
-1031720	35096	  	Quarterly	True		0	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-24 19:35:10.220000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Schedule A - Reclassified two receipts that had been erroneously reported as contributions but were reimbursements for some expenses of a cosponsored event.	False
-1031721	37143	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 22:31:06.960000000	I	IDIS3	Brody	Joyce										False		False
-1031723	22982	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-25 14:50:30.253000000	I	IDIS3	Silverstein	Debra	Shapiro	Yisrael	2937 W Lunt		Chicago	IL	60645			False		False
+1031680	38605	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 13:56:40.497000000	I	IDIS3	Debner	Jennifer	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1031685	41382	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 15:19:43.143000000	I	IDIS3	Egeston	Jarquetta	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031693	38596	  	A-1	False		4	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 19:26:18.013000000	I	IDIS3	Knudsen	Timothy "Timmy"	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1031696	34198	  	A-1	False		4	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 20:40:44.690000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
+1031697	34616	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-23 22:12:09.067000000	I	IDIS3	La Spata	Daniel	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031700	14556	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 07:42:28.920000000	I	IDIS3	Beale	Anthony	MURRAY	TRACY	10734 S Champlain		Chicago	IL	60628			False		False
+1031703	26023	  	A-1	False		3	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 09:58:16.417000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
+1031704	26023	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:09:34.330000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
+1031713	23127	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 13:49:38.850000000	I	IDIS3	burris	steven										False		False
+1031717	41043	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 18:37:47.010000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
+1031718	35096	  	Quarterly	True		13	  	    	2025-07-01 00:00:00	2025-09-30 00:00:00	S	2026-12-24 19:24:56.410000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Corrected Schedule B to show the community organization that was the beneficiary of expenses for the Back to School Bash.	False
+1031719	19323	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 19:32:33.013000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			False		False
+1031720	35096	  	Quarterly	True		13	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-24 19:35:10.220000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Schedule A - Reclassified two receipts that had been erroneously reported as contributions but were reimbursements for some expenses of a cosponsored event.	False
+1031721	37143	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 22:31:06.960000000	I	IDIS3	Brody	Joyce										False		False
+1031723	22982	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-25 14:50:30.253000000	I	IDIS3	Silverstein	Debra	Shapiro	Yisrael	2937 W Lunt		Chicago	IL	60645			False		False
 1031736	38706	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-26 20:24:48.717000000	I	IDIS3	Villarreal	Alexandra										False		False
-1031740	40800	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-27 15:13:44.777000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031740	40800	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-27 15:13:44.777000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031749	41335	  	Statement of Organization	True		3	  	    			S	2026-12-28 08:41:55	D													False		False
+1031764	41021	  	Quarterly	False		2	  	    	2026-11-06 00:00:00	2026-12-31 00:00:00	C	2026-12-28 11:50:59	D													False		False
+1031771	41244	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 12:42:42.523000000	I	NGP VAN	Gilsenan	Patrick	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1031773	38925	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 13:01:15.223000000	I	IDIS3	Yancy	Desmon	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031775	19263	  	A-1	False		4	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 13:06:27.090000000	I	NGP VAN	Storino	Donnie	Kearney	Robert	PO Box 10939		Chicago	IL	60610			False		False
+1031776	41442	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 13:24:23.963000000	I	NGP VAN	Burden	Kevin										False		False
+1031779	40933	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 14:05:56.470000000	I	NGP VAN	Omoniyi-Shoyoola	Richard	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1031781	38699	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 14:37:54.807000000	I	IDIS3	Lawson	Bennett	Mitchell	Connor	3132 W North Ave	Apt 2	Chicago	IL	60647			False		False
+1031785	41043	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 14:57:56.960000000	I	IDIS3	Kozonis	Loukas	Kozonis	Loukas	4849 N Milwaukee Ave	Ste 302	Chicago	IL	60630			False		False
+1031790	38788	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 15:13:09.887000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1031801	22816	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 19:08:50.363000000	I	IDIS3	Robinson	Gwendolyn										False		False
+1031803	34894	  	A-1	False		4	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 20:21:41.437000000	I	IDIS3	Gardiner	James	Gardiner	James	5941 N Mobile		Chicago	IL	60646			False		False
+1031807	41169	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 23:01:03.327000000	I	IDIS3	Cardenas	Carlos R	Cardenas	Carlos R	1340 W Chestnut St	PH01	Chicago	IL	60642			False		False
+1031808	23127	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 23:09:56.493000000	I	IDIS3	burris	steven										False		False
+1031809	41290	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-28 23:20:22.733000000	I	IDIS3	Lane	Cynthia	Lane	Cynthia	7015 S. King Drive	Basement	Chicago	IL	60637			False		False
+1031811	41169	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 00:04:30.237000000	I	IDIS3	Cardenas	Carlos R	Cardenas	Carlos R	1340 W Chestnut St	PH01	Chicago	IL	60642			False		False
+1031818	18308	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 08:49:32.030000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
+1031819	17290	  	A-1	False		3	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 09:13:45.107000000	I	IDIS3	Cardenas	Carlos										False		False
+1031820	40876	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 09:58:09.747000000	I	IDIS3	Holberg	Joe										False		False
+1031821	40637	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 10:01:16.007000000	I	IDIS3	Tobon	Daniel	Tobon	Daniel	3524 W Belden Ave		CHICAGO	IL	60647			False		False
+1031824	38925	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 11:16:19.950000000	I	IDIS3	Yancy	Desmon	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031826	34524	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 11:17:41.643000000	I	IDIS3	Vasquez Jr.	Andres										False		False
+1031831	34345	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 12:06:25.507000000	I	NGP VAN	Martin	Matthew	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1031834	34777	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 12:31:43.467000000	I	IDIS3	Flores	Areli										False		False
+1031837	38561	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 13:26:16.287000000	I	IDIS3	Perry	Tiffany	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031855	41637	  	Statement of Organization	False		2	  	    			S	2026-12-29 16:30:04	D													False		False
+1031859	34198	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 19:51:54.440000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
+1031860	34487	  	A-1	False		0	  	    	2026-12-18 00:00:00	2026-12-31 00:00:00	S	2026-12-29 20:20:17.710000000	I	IDIS3	Briguglio	Angelina	Briguglio	Angelina	1 E. Erie Street	Suite 525-2526	Chicago	IL	60611			False		False
+1031862	26000	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 21:28:57.343000000	I	IDIS3	Reyes	Raul										False		False
+1031864	25937	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-29 23:00:06.420000000	I	IDIS3	Taliaferro	Christopher										False		False
+1031868	40876	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 09:32:31.797000000	I	IDIS3	Holberg	Joe										False		False
+1031869	34616	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 09:53:22.257000000	I	IDIS3	La Spata	Daniel	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031873	32034	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 10:20:37	I	IDIS3	Kelly	Amy										False		False
+1031874	41290	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 10:22:19.380000000	I	IDIS3	Lane	Cynthia	Lane	Cynthia	7015 S. King Drive	Basement	Chicago	IL	60637			False		False
+1031875	19898	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 10:26:58.743000000	I	IDIS3	Waguespack	Scott	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031876	41192	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 10:46:43.067000000	I	IDIS3	Boykin	Richard										False		False
+1031877	38788	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 10:52:31.150000000	I	NGP VAN	Valencia	Anna	Murphy	Kelly	1951 W Foster Ave	#1	Chicago	IL	60640			False		False
+1031879	38699	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 11:06:05.710000000	I	IDIS3	Lawson	Bennett	Mitchell	Connor	3132 W North Ave	Apt 2	Chicago	IL	60647			False		False
+1031882	41149	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 11:18:39.723000000	I	IDIS3	Caputo	Joseph										False		False
+1031883	38831	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 11:30:54.623000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
+1031888	38605	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 12:01:04.957000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1031892	34524	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 12:44:51.597000000	I	IDIS3	Vasquez Jr.	Andres	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031899	23775	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 14:10:58.620000000	I	NGP VAN	Tabares	Silvana	Dimakos	Laurie	2728 N Hampden Court	Unit 205	Chicago	IL	60614			False		False
+1031901	41126	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 14:13:00.123000000	I	IDIS3	Rosales	David										False		False
+1031902	15622	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 14:25:30.953000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031904	38561	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 14:53:27.270000000	I	IDIS3	Perry	Tiffany	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031913	41339	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 16:36:16.760000000	I	IDIS3	MARONTO	JESSICA	MARONTO	JESSICA	155 N HARBOR DRIVE	3606	CHICAGO	IL	60601			False		False
+1031914	41238	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 16:46:42.980000000	I	NGP VAN	Brewer	Matt	Coronado	Alexander	3257 W Palmer St	Apt 3	Chicago	IL	60647			False		False
+1031921	18308	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 18:39:08.830000000	I	IDIS3	Mendoza	Susana	Keefe	Louisa	3129 S. Princeton Avenue	Unit 2	Chicago	IL	60616			False		False
+1031922	16892	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 18:52:14.257000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616			False		False
+1031924	38991	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-30 19:12:00.373000000	I	IDIS3	Hall	William E	Mahoney	Grainne	1520 S. Lowell		Springfield	IL	62704			False		False
+1031930	41126	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-31 06:12:58.977000000	I	IDIS3	Rosales	David										False		False

@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066259868,
-   "last_modified": "Mon, 28 Dec 2026 14:15:07 GMT",
+   "server_bytes": 1066400583,
+   "last_modified": "Thu, 31 Dec 2026 14:15:10 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1230,26 +1230,26 @@
     "7d0e54870f79e4a2",
     "35cdef526cc71e63",
     "1dfa0428aa1554a1",
-    "3c1f80bc14ea0c23",
-    "c35466a738391ca3",
-    "7babb045492eca38",
-    "71eaaab6088f8d4e",
-    "5034a7b46745750f",
-    "a6ccfd02a3a1f88f",
-    "3f4102487b54cb7b",
-    "2972aa7b9d3a6164",
-    "d79512c4191e1dfc",
-    "b66cedaf326557f1",
-    "536e176a29359116"
+    "91d75efb30833898",
+    "5e9f156646a91ee9",
+    "e47d7d5ee1b09083",
+    "671c5d8ee17d53e2",
+    "a7e89e65509c2229",
+    "f1e15664a9abee89",
+    "e18306bb780aa8b8",
+    "f466ad1e58f01b78",
+    "9972b913899472df",
+    "7ab409c6eccbdf48",
+    "c1d43c79e401ae2a"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-29T21:48:16Z",
-   "kept_lines": 183478
+   "updated_at": "2026-12-31T21:18:23Z",
+   "kept_lines": 183634
   },
   "FiledDocs.txt": {
-   "server_bytes": 143238812,
-   "last_modified": "Mon, 28 Dec 2026 14:14:03 GMT",
+   "server_bytes": 143271723,
+   "last_modified": "Thu, 31 Dec 2026 14:14:05 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1391,19 +1391,19 @@
     "84c0e6b49513902f",
     "20b93a8bd74ac645",
     "86b42525e06c7e27",
-    "db802f8233aa9ff0",
-    "5c93674d1008821f",
-    "41bb483e46e025c4",
-    "e5691099f48b7908"
+    "91c97d2bf768cfe5",
+    "8b3607bb80bc8f98",
+    "3d3f22fd518d2e2a",
+    "a0cfda428b39fdc1"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-29T21:48:48Z",
-   "kept_lines": 14571
+   "updated_at": "2026-12-31T21:19:07Z",
+   "kept_lines": 14623
   },
   "D2Totals.txt": {
-   "server_bytes": 59207402,
-   "last_modified": "Mon, 28 Dec 2026 14:10:13 GMT",
+   "server_bytes": 59209368,
+   "last_modified": "Thu, 31 Dec 2026 14:10:12 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1464,16 +1464,17 @@
     "f979b5b1debbaabd",
     "a717d0c668447881",
     "fcae079986a6dc67",
-    "129239e3db2394a7"
+    "5df2087bad2972d5"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-29T21:49:11Z",
-   "kept_lines": 4368
+   "updated_at": "2026-12-31T21:19:30Z",
+   "kept_lines": 4369
   }
  },
  "partial_committee_ids": [
   "41617",
-  "41629"
+  "41629",
+  "41637"
  ]
 }
