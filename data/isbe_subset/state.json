@@ -171,8 +171,8 @@
  "sample_bytes": 2000,
  "files": {
   "Receipts.txt": {
-   "server_bytes": 1066400583,
-   "last_modified": "Thu, 31 Dec 2026 14:15:10 GMT",
+   "server_bytes": 1066428425,
+   "last_modified": "Fri, 01 Jan 2027 14:15:05 GMT",
    "fingerprints": [
     "c82991b74ad1e46e",
     "381ccb3d20f12b24",
@@ -1240,16 +1240,16 @@
     "f466ad1e58f01b78",
     "9972b913899472df",
     "7ab409c6eccbdf48",
-    "c1d43c79e401ae2a"
+    "b1617515d8e6f8f2"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:46:21Z",
-   "updated_at": "2026-12-31T21:18:23Z",
-   "kept_lines": 183634
+   "updated_at": "2027-01-01T21:39:18Z",
+   "kept_lines": 183680
   },
   "FiledDocs.txt": {
-   "server_bytes": 143271723,
-   "last_modified": "Thu, 31 Dec 2026 14:14:05 GMT",
+   "server_bytes": 143283562,
+   "last_modified": "Fri, 01 Jan 2027 14:14:02 GMT",
    "fingerprints": [
     "7b2f202fd7d70343",
     "8383003d111e6ea8",
@@ -1394,16 +1394,16 @@
     "91c97d2bf768cfe5",
     "8b3607bb80bc8f98",
     "3d3f22fd518d2e2a",
-    "a0cfda428b39fdc1"
+    "228d4a2b64c9d054"
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:50:08Z",
-   "updated_at": "2026-12-31T21:19:07Z",
-   "kept_lines": 14623
+   "updated_at": "2027-01-01T21:39:42Z",
+   "kept_lines": 14636
   },
   "D2Totals.txt": {
-   "server_bytes": 59209368,
-   "last_modified": "Thu, 31 Dec 2026 14:10:12 GMT",
+   "server_bytes": 59211306,
+   "last_modified": "Fri, 01 Jan 2027 14:10:12 GMT",
    "fingerprints": [
     "6ce7805de74e081a",
     "756c4105e9235b99",
@@ -1468,7 +1468,7 @@
    ],
    "method": "update",
    "full_copy_retrieved_at": "2026-12-02T04:51:14Z",
-   "updated_at": "2026-12-31T21:19:30Z",
+   "updated_at": "2027-01-01T21:39:56Z",
    "kept_lines": 4369
   }
  },
